@@ -2,7 +2,7 @@ backend:
   name: github
   repo: Hylten/OpenClaw-Sverige
   branch: main
-  base_url: https://decap-cms-oauth.onrender.com
+  base_url: https://decap-cms-oauth.fly.dev
 
 # Media-hantering
 media_folder: "public/images"

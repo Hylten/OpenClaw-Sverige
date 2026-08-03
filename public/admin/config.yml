@@ -2,7 +2,8 @@ backend:
   name: github
   repo: Hylten/OpenClaw-Sverige
   branch: main
-  base_url: https://decap-cms-oauth.fly.dev
+  auth_type: implicit
+  client_id: Ov23liI1urBtY703ogVe
 
 # Media-hantering
 media_folder: "public/images"

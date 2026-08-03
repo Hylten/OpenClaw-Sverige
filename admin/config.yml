@@ -2,8 +2,7 @@ backend:
   name: github
   repo: Hylten/OpenClaw-Sverige
   branch: main
-  auth_type: implicit
-  client_id: Ov23liI1urBtY703ogVe
+  base_url: https://cms-oauth-proxy.vercel.app
 
 # Media-hantering
 media_folder: "public/images"

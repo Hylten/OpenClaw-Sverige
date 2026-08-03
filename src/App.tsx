@@ -3,6 +3,7 @@ import { Link, Routes, Route, useNavigate, useLocation, useParams } from 'react-
 import { Helmet, HelmetProvider } from 'react-helmet-async';
 import { blogPosts, BlogPost } from './blogData';
 import { generatedBlogPosts, generatedArticleContent } from './generatedBlogs';
+import { mdPosts, mdContent, mdBySlug, SHOW_DRAFTS, MdPost } from './blogContent';
 
 const WHATSAPP_NUMBER = '46701619978';
 const WHATSAPP_MESSAGE = 'Hej Jonas, jag skulle vilja veta mer om OpenClaw Sverige.';
@@ -455,8 +456,42 @@ Typisk tidsbesparing: 15 till 28 timmar per vecka. Kostnad: 300 till 2000 kronor
 Om du vill veta mer om hur du kan använda AI som egenföretagare är du välkommen att höra av dig via WhatsApp.`,
 };
 
-const allBlogPosts = [...blogPosts, ...generatedBlogPosts];
-const allArticleContent = { ...articleContent, ...generatedArticleContent };
+const legacyPosts: BlogPost[] = [...blogPosts, ...(generatedBlogPosts as BlogPost[])];
+const legacyBySlug = new Map(legacyPosts.map(p => [p.slug, p]));
+
+function mergeMd(md: MdPost): BlogPost {
+  const legacy = legacyBySlug.get(md.slug);
+  return {
+    slug: md.slug,
+    title: md.title || legacy?.title || md.slug,
+    description: md.description || legacy?.description || '',
+    date: md.date || legacy?.date || '',
+    readTime: legacy?.readTime || '',
+    keywords: legacy?.keywords || md.tags,
+  };
+}
+
+// Källa: content/blog/*.md (Decap CMS). Befintlig ordning bevaras
+// (kuraterade först, sedan genererade), nya inlägg läggs sist.
+const allBlogPosts: BlogPost[] = (() => {
+  const result: BlogPost[] = [];
+  const seen = new Set<string>();
+  for (const p of legacyPosts) {
+    const md = mdBySlug[p.slug];
+    if (md) {
+      if (SHOW_DRAFTS || !md.draft) { result.push(mergeMd(md)); seen.add(md.slug); }
+    } else {
+      result.push(p); seen.add(p.slug);
+    }
+  }
+  for (const md of mdPosts) {
+    if (!seen.has(md.slug) && (SHOW_DRAFTS || !md.draft)) {
+      result.push(mergeMd(md)); seen.add(md.slug);
+    }
+  }
+  return result;
+})();
+const allArticleContent: Record<string, string> = { ...articleContent, ...generatedArticleContent, ...mdContent };
 
 /* ═══════════════════════════════════════
    SIMPLE MARKDOWN RENDERER
@@ -490,6 +525,9 @@ function renderMarkdown(md: string): React.ReactNode[] {
       elements.push(<h3 key={key++} style={{ fontSize: '20px', fontWeight: 600, margin: '40px 0 12px', color: '#1a1a1a', letterSpacing: '-0.01em' }}>{line.slice(3)}</h3>);
     } else if (line.startsWith('- ')) {
       listItems.push(line.slice(2));
+    } else if (line.trim() === '---') {
+      flushList();
+      elements.push(<hr key={key++} style={{ border: 'none', borderTop: '1px solid rgba(26,26,26,0.08)', margin: '32px 0' }} />);
     } else if (line.startsWith('![', 0)) {
       flushList();
       const altMatch = line.match(/!\[([^\]]*)\]\(([^)]+)\)/);
@@ -737,6 +775,12 @@ const BlogArticle: React.FC = () => {
   const WHATSAPP_URL = `https://wa.me/46701619978?text=${encodeURIComponent('Hej! Jag läste er artikel om "' + post.title + '" och vill veta mer.')}`;
 
   return (
+    <>
+    <Helmet>
+      <title>{post.title}</title>
+      <meta name="description" content={(mdBySlug[articleSlug]?.metaDescription || post.description).replace(/\s+/g, ' ').trim()} />
+      <link rel="canonical" href={mdBySlug[articleSlug]?.canonicalUrl || `https://hylten.github.io/OpenClaw-Sverige/blogg/${post.slug}`} />
+    </Helmet>
     <div className="page sticky-header-page" style={{ paddingTop: '48px', marginTop: '-48px' }}>
       {/* Site Header */}
       <div className="site-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: '48px', marginTop: '-48px', gap: '48px', flexWrap: 'nowrap', width: '100%', position: 'relative', zIndex: 100, marginBottom: '40px' }}>
@@ -849,6 +893,7 @@ const BlogArticle: React.FC = () => {
         </div>
       </footer>
     </div>
+    </>
   );
 };
 

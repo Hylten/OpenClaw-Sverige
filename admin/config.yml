@@ -1,0 +1,36 @@
+backend:
+  name: github
+  repo: Hylten/OpenClaw-Sverige
+  branch: main
+  base_url: https://decap-cms-oauth.onrender.com
+
+# Media-hantering
+media_folder: "public/images"
+public_folder: "/OpenClaw-Sverige/images"
+
+# Publiceringsläge: Git (commit+push sker direkt mot main via GitHub)
+publish_mode: editorial_workflow
+
+collections:
+  - name: "blog"
+    label: "Blogg"
+    label_singular: "Blogginlägg"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    identifier_field: slug
+    summary: "{{title}} — {{date}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", hint: "URL-vänlig identitet. Ändra ej efter publicering." }
+      - { label: "Beskrivning", name: "description", widget: "text" }
+      - { label: "Datum", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD" }
+      - { label: "Taggar", name: "tags", widget: "list", default: [] }
+      - { label: "Kategorier", name: "categories", widget: "list", default: ["AI-agenter"] }
+      - { label: "Canonical URL", name: "canonical_url", widget: "string", required: false }
+      - { label: "Meta-titel", name: "meta_title", widget: "string", required: false }
+      - { label: "Meta-beskrivning", name: "meta_description", widget: "text", required: false }
+      - { label: "Utvald bild", name: "featured_image", widget: "image", required: false }
+      - { label: "Utkast (draft)", name: "draft", widget: "boolean", default: true }
+      - { label: "Innehåll", name: "body", widget: "markdown" }

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI i svensk sjukvård och medtech"
 meta_description: "Svensk sjukvård befinner sig i ett strukturellt skifte där digitaliseringens möjligheter växer snabbare än de traditionella organisatione"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk sjukvård befinner sig i ett strukturellt skifte där digitaliseringens möjligheter växer snabbare än de traditionella organisationernas förmåga att absorbera dem.

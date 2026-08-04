@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden som ökar lönsamheten för managementkonsulter i Sverige"
 meta_description: "Managementkonsulter står inför ett avgörande skifte där tekniska framsteg, datadriven analys och förväntningar på högre lönsamhet sammanf"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Managementkonsulter står inför ett avgörande skifte där tekniska framsteg, datadriven analys och förväntningar på högre lönsamhet sammanfaller.

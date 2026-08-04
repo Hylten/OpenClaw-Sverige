@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-sn
 meta_title: "OpenClaw och framtiden för snabb affärsautomatisering i svenska företag"
 meta_description: "En fördjupad genomgång av hur OpenClaw och agentiska arbetsflöden kan effektivisera och kvalitetssäkra verksamhetsprocesser i små och medelstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digital transformation har under lång tid varit ett centralt tema inom svenskt näringsliv, men utvecklingen av mer avancerade AI‑system har förändrat förutsättningarna för hur snabbt och precist företag kan effektivisera sina arbetsprocesser. För många små och medelstora företag har kostnaden och komplexiteten tidigare utgjort hinder. Idag har tekniken mognat på ett sätt som gör det möjligt att införa avancerad automatisering utan omfattande infrastruktur eller specialistkompetens.

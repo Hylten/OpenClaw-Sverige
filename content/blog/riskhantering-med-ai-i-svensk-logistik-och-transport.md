@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI i Svensk Logistik och Transport"
 meta_description: "Svensk logistik och transport genomgår en strukturell förändring driven av digitalisering, ökade krav på spårbarhet och en snabbt förände"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk logistik och transport genomgår en strukturell förändring driven av digitalisering, ökade krav på spårbarhet och en snabbt föränderlig riskbild.

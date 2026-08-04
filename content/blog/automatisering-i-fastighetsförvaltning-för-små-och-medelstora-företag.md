@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-i
 meta_title: "Automatisering i fastighetsförvaltning för små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur automatisering och agentiska arbetsflöden kan stärka fastighetsförvaltningen i små och medelstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Fastighetsförvaltning är för många små och medelstora företag en komplex verksamhet med stora krav på precision, kontinuitet och dokumentation. Processerna omfattar allt från drift, underhåll och energioptimering till kommunikation med hyresgäster och samordning av leverantörer. Den ökande mängden data, högre krav på transparens och en mer rörlig marknad gör att allt fler aktörer söker strukturerade, pålitliga sätt att effektivisera sina arbetsflöden.

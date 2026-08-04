@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/slutsats-svenska
 meta_title: "Slutsats: Svenska företag och AI revolutionen 2026"
 meta_description: "Svenskt näringsliv befinner sig i början av en strukturell förändring som sträcker sig bortom tekniska trender och kortsiktiga effektivis"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## Översikt över OpenClaw och den växande vågen av intelligent automatisering

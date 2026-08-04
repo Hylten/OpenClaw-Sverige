@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI‑investeringar i svensk logistik och transport med autonoma agentiska arbetsflöden från Roials Alpha"
 meta_description: "Den svenska logistik- och transportsektorn befinner sig i ett strukturellt skede där krav på snabbare ledtider, högre precision och minsk"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska logistik- och transportsektorn befinner sig i ett strukturellt skede där krav på snabbare ledtider, högre precision och minskade utsläpp sammanfaller med stigande kostnader och pressade marginaler.

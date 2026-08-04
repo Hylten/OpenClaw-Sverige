@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-adm
 meta_title: "Automatisera administration med OpenClaw i svenska redovisningsbyråer"
 meta_description: "Svenska redovisningsbyråer befinner sig i ett skede där både kundernas förväntningar och lagstiftningens komplexitet ökar i snabb takt"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska redovisningsbyråer befinner sig i ett skede där både kundernas förväntningar och lagstiftningens komplexitet ökar i snabb takt.

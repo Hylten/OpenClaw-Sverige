@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i svenska redovisningsbyråer"
 meta_description: "Svenska redovisningsbyråer befinner sig mitt i en strukturell omvandling som pågår i hela den nordiska ekonomisektorn"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska redovisningsbyråer befinner sig mitt i en strukturell omvandling som pågår i hela den nordiska ekonomisektorn.

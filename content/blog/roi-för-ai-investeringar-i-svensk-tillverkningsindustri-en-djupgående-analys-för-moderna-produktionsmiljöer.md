@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI-investeringar i svensk tillverkningsindustri: En djupgående analys för moderna produktionsmiljöer"
 meta_description: "Den svenska tillverkningsindustrin befinner sig i en strukturell omvandling där traditionella driftsmodeller snabbt ersätts av digitalise"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska tillverkningsindustrin befinner sig i en strukturell omvandling där traditionella driftsmodeller snabbt ersätts av digitaliserade, autonoma och skalbara produktionsmiljöer.

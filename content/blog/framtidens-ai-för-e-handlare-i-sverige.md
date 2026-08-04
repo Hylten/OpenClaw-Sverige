@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtidens-ai-f�
 meta_title: "Framtidens AI för e‑handlare i Sverige"
 meta_description: "Fokus på OpenClaw och långsiktigt värdeskapande för förmögna ägare och familjekontor"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Fokus på OpenClaw och långsiktigt värdeskapande för förmögna ägare och familjekontor

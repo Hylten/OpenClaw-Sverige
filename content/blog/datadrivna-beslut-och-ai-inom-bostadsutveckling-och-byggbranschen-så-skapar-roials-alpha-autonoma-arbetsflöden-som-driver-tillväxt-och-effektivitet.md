@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI inom bostadsutveckling och byggbranschen: Så skapar Roials Alpha autonoma arbetsflöden som driver tillväxt och effektivitet"
 meta_description: "Bostadsutveckling och byggproduktion genomgår just nu en strukturell förändring"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Bostadsutveckling och byggproduktion genomgår just nu en strukturell förändring.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i svensk e‑handel: Så förändrar Roials Alpha hela marknadens sätt att växa och konsolideras"
 meta_description: "Svensk e‑handel står inför en strukturell förändring där tillgång till realtidsdata, autonoma system och förutsägbara beslutsflöden har b"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk e‑handel står inför en strukturell förändring där tillgång till realtidsdata, autonoma system och förutsägbara beslutsflöden har blivit en kritisk konkurrensfördel.

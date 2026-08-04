@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i managementkonsultbranschen"
 meta_description: "Managementkonsultbranschen befinner sig i en av sina största omställningar sedan digitaliseringens genombrott"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Managementkonsultbranschen befinner sig i en av sina största omställningar sedan digitaliseringens genombrott.

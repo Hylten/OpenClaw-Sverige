@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden i byggbranschen"
 meta_description: "En djupgående analys av hur agentiska arbetsflöden och AI kan effektivisera processer i små och medelstora byggföretag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En fördjupad genomgång av hur små och medelstora byggföretag i Sverige kan dra nytta av automatiserade beslutssystem

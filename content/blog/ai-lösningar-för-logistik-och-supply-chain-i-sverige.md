@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-lösningar-f�
 meta_title: "AI‑lösningar för logistik och supply chain i Sverige"
 meta_description: "Logistik och supply chain i Sverige befinner sig i ett skede av strukturell omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En strategisk genomlysning med fokus på OpenClaw

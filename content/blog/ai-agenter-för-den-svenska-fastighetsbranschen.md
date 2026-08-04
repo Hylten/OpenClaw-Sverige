@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "Ai agenter för den svenska fastighetsbranschen"
 meta_description: "Dataflöden blir tyngre, transaktioner snabbare, krav på precision hårdare"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Roials Alpha OpenClaw Guide

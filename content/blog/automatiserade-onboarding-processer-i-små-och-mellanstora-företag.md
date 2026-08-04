@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserade-o
 meta_title: "Automatiserade onboarding‑processer i små och mellanstora företag"
 meta_description: "En fördjupad genomgång av hur automatiserade onboarding‑processer och agentiska arbetsflöden kan stärka små och mellanstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering av onboarding har under senare år blivit en central del av hur svenska små och mellanstora företag utvecklar sina interna strukturer. När organisationer strävar efter högre stabilitet, tydligare processer och mer hållbara arbetsformer blir behovet av konsekventa och tillförlitliga introduktioner av nya medarbetare en allt viktigare faktor. Samtidigt ökar den administrativa belastningen i takt med att verksamheterna växer, och behovet av system som avlastar personalen blir tydligt.

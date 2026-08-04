@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/bästa-stegen-f�
 meta_title: "Bästa stegen för implementering av autonoma agentiska arbetsflöden i advokatbyråer och juridiska verksamheter"
 meta_description: "Att införa autonoma och pålitliga agentiska arbetsflöden i en advokatbyrå eller juridisk verksamhet är en av de mest strategiska invester"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att införa autonoma och pålitliga agentiska arbetsflöden i en advokatbyrå eller juridisk verksamhet är en av de mest strategiska investeringar som en organisation kan genomföra under de kommande åren.

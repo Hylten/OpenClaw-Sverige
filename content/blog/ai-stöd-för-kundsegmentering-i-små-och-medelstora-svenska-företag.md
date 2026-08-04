@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-stöd-för-ku
 meta_title: "AI‑stöd för avancerad kundsegmentering i svenska små och medelstora företag"
 meta_description: "En fördjupad, saklig och institutionellt hållen genomgång av hur AI-stöd och agentiska arbetsflöden kan effektivisera kundsegmentering för svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kundsegmentering är en central del av modern affärsanalys. För många mindre och medelstora organisationer i Sverige har arbetet historiskt varit tidskrävande, manuellt och beroende av enskilda analytikers erfarenhet. Under senare år har införandet av AI‑stöd och mer strukturerade agentiska arbetsflöden skapat förutsättningar för en mer datadriven, kontinuerlig och kostnadseffektiv hantering av kundinformation.

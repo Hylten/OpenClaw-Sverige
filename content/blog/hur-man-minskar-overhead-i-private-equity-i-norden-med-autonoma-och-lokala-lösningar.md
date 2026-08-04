@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-man-minskar-
 meta_title: "Hur man minskar overhead i Private Equity i Norden med autonoma och lokala lösningar"
 meta_description: "Private Equity‑landskapet i Norden genomgår en strukturell förändring driven av ökade kostnadskrav, snabbare affärscykler och ett makroek"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Private Equity‑landskapet i Norden genomgår en strukturell förändring driven av ökade kostnadskrav, snabbare affärscykler och ett makroekonomiskt tryck som gör effektivitet till en strategisk kärnkompetens.

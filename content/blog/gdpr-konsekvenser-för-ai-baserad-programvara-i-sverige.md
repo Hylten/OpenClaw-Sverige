@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/gdpr-konsekvense
 meta_title: "GDPR konsekvenser för AI‑baserad programvara i Sverige"
 meta_description: "GDPR förändrade spelplanen för europeisk datahantering"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## Inledning: När AI möter svensk dataskyddsverklighet

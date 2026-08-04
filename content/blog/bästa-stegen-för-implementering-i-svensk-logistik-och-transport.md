@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/bästa-stegen-f�
 meta_title: "Bästa stegen för implementering i svensk logistik och transport"
 meta_description: "Svensk logistik och transport befinner sig i ett skarpt skede där digitalisering, kostnadsoptimering och strukturell integration formar m"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk logistik och transport befinner sig i ett skarpt skede där digitalisering, kostnadsoptimering och strukturell integration formar marknaden på helt nya sätt.

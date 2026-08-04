@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i managementkonsulter genom autonoma agentiska arbetsflöden från Roials Alpha"
 meta_description: "Ledningsgrupper inom managementkonsultbranschen arbetar under hård press"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Ledningsgrupper inom managementkonsultbranschen arbetar under hård press.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-stöd-för-st
 meta_title: "AI-stöd för strategiska beslut i svenska små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden kan stärka strategiskt beslutsfattande i svenska SMB-företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Små och medelstora företag i Sverige verkar i en affärsmiljö som förändras snabbt. Krav på effektivitet, spårbarhet, kostnadskontroll och kontinuerlig omvärldsbevakning gör att allt fler företag söker metoder som stärker deras förmåga att fatta stabila och långsiktiga beslut. Artificiell intelligens har länge diskuterats som ett framtida verktyg för större organisationer, men de senaste årens utveckling har gjort tekniken tillgänglig även för mindre aktörer.

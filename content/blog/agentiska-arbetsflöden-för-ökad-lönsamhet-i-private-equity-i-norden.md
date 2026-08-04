@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden för ökad lönsamhet i Private Equity i Norden"
 meta_description: "Private Equity i Norden befinner sig i ett ekonomiskt och operativt läge där datamängderna ökar snabbt samtidigt som beslutsfönstren krym"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Private Equity i Norden befinner sig i ett ekonomiskt och operativt läge där datamängderna ökar snabbt samtidigt som beslutsfönstren krymper.

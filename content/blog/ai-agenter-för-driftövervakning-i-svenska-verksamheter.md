@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för driftövervakning i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur AI‑agenter och agentiska arbetsflöden kan stödja driftövervakning och automatisering i små och medelstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringens utveckling har tydligt förändrat förutsättningarna för hur svenska företag planerar, övervakar och genomför sin operativa verksamhet. I takt med att processer blir mer datadrivna och affärskritiska system kopplas samman, ökar kraven på stabil drift, snabb incidenthantering och möjligheten att kontinuerligt upptäcka avvikelser innan de leder till driftstörningar. Detta gäller i lika hög grad små och mellanstora företag som ofta saknar dedikerade resurser för strukturerad övervakning.

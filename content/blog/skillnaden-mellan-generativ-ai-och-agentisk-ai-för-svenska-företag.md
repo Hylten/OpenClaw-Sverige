@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/skillnaden-mella
 meta_title: "Skillnaden mellan generativ AI och agentisk AI för svenska företag"
 meta_description: "Generativ AI har snabbt blivit ett verktyg som kan skapa text, bilder och analyser på beställning"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## En ny teknologisk skiljelinje

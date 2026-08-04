@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 i nordisk Private Equity: Analys, effektivitet och autonoma agentiska arbetsflöden med Roials Alpha"
 meta_description: "Den nordiska Private Equity-marknaden går in i 2026 med en ovanligt komplex kombination av möjligheter och utmaningar"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den nordiska Private Equity-marknaden går in i 2026 med en ovanligt komplex kombination av möjligheter och utmaningar.

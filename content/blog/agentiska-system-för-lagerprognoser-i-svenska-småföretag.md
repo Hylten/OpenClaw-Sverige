@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-system
 meta_title: "Agentiska system för lagerprognoser i svenska småföretag"
 meta_description: "En djupgående analys av hur agentiska arbetsflöden och AI-styrda system kan förbättra lagerprognoser och effektivisera svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att arbeta med lagerprognoser är en central del av många svenska små och medelstora företags vardag. Trots detta är processen ofta förknippad med betydande osäkerhet, manuella arbetsmoment och risker för överlager eller bristsituationer. Under lång tid har större företag haft tillgång till avancerade avancerade prognossystem, medan mindre aktörer ofta har förlitat sig på enklare kalkylmodeller eller rentav mänsklig erfarenhet.

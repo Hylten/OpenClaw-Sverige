@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-minskar-sven
 meta_title: "Så minskar svenska redovisningsbyråer sin overhead genom autonoma agentiska arbetsflöden"
 meta_description: "Svenska redovisningsbyråer står inför ett strukturellt skifte där marginalpress, ökade regulatoriska krav och förväntningar på snabbare l"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska redovisningsbyråer står inför ett strukturellt skifte där marginalpress, ökade regulatoriska krav och förväntningar på snabbare leveranser förändrar hela branschlogiken.

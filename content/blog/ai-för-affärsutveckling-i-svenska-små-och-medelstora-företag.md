@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-affärsu
 meta_title: "AI för affärsutveckling i svenska små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden stödjer affärsutveckling i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Utvecklingen inom artificiell intelligens förändrar i snabb takt hur svenska företag planerar, genomför och följer upp sin affärsutveckling. Särskilt tydligt blir detta bland små och medelstora företag där resurser ofta är begränsade, men kraven på effektivitet, precision och anpassningsförmåga är höga.

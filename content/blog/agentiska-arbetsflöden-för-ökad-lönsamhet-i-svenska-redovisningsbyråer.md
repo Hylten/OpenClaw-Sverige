@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden för ökad lönsamhet i svenska redovisningsbyråer"
 meta_description: "Att svenska redovisningsbyråer befinner sig i en strukturellt föränderlig marknad är tydligt för hela branschen"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att svenska redovisningsbyråer befinner sig i en strukturellt föränderlig marknad är tydligt för hela branschen.

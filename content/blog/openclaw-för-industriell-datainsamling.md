@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-in
 meta_title: "OpenClaw och den nya generationens industriell datainsamling"
 meta_description: "En fördjupad genomgång av hur OpenClaw möjliggör datadriven automatisering för små och medelstora industriföretag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Industriell datainsamling befinner sig i en tid av snabb förändring. För många små och medelstora industriföretag i Sverige har frågan om hur data ska samlas in, behandlas och användas blivit central för verksamhetens långsiktiga konkurrenskraft. Samtidigt har den tekniska utvecklingen gjort det möjligt att införa mer avancerade lösningar utan omfattande omställningar eller betydande investeringskostnader.

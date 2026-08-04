@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för riskanalys i svenska små och mellanstora företag"
 meta_description: "En fördjupad genomgång av hur AI‑agenter och agentiska arbetsflöden kan användas för riskanalys i svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Riskhantering utgör en central del av styrningen i alla företag, oavsett storlek. För små och mellanstora företag i Sverige har den historiskt varit både tidskrävande och resursintensiv. Kraven från kunder, leverantörer, banker och myndigheter ökar, samtidigt som många verksamheter saknar egna analytiker eller interna specialistfunktioner. I denna situation framträder en teknologisk utveckling som på kort tid förändrar förutsättningarna: AI‑agenter och strukturerade agentiska arbetsflöden.

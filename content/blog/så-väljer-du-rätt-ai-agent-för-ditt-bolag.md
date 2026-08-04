@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-väljer-du-r
 meta_title: "Så väljer du rätt AI‑agent för ditt bolag"
 meta_description: "OpenClaw Sverige, en strategisk överblick för långsiktiga förvaltare"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 OpenClaw Sverige, en strategisk överblick för långsiktiga förvaltare

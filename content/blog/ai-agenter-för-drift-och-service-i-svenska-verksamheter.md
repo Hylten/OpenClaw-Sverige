@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för drift och service i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur AI‑agenter och agentiska arbetsflöden effektiviserar drift och service i små och medelstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen i svenska företag har på kort tid gått från avgränsade tekniska projekt till att bli en del av den dagliga verksamhetsutvecklingen. I takt med att ekonomiska villkor förändras, arbetskraftsbrist ökar och konkurrensen hårdnar, behöver både små och medelstora företag hitta sätt att arbeta mer effektivt utan att förlora kvalitet, kontroll eller kundfokus.

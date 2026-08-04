@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserade-k
 meta_title: "Automatiserade kundresor för hållbar effektivitet"
 meta_description: "En djupgående genomgång av hur svenska små och medelstora företag kan använda AI och agentiska arbetsflöden för att skapa automatiserade kundresor"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserade kundresor har blivit ett centralt område för svenska företag som strävar efter högre precision, bättre resursutnyttjande och ökad konkurrenskraft. I takt med att artificiell intelligens och avancerade arbetsflöden fortsätter att utvecklas ökar även möjligheterna att skapa mer sammanhängande och förutsägbara upplevelser för kunder genom hela deras kontakt med företaget.

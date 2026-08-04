@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden som driver lönsamhet och autonomi i advokatbyråer och juridiska verksamheter"
 meta_description: "Advokatbranschen befinner sig i en strukturell omvandling där digitalisering, kostnadspress och ökade klientkrav samverkar"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Advokatbranschen befinner sig i en strukturell omvandling där digitalisering, kostnadspress och ökade klientkrav samverkar.

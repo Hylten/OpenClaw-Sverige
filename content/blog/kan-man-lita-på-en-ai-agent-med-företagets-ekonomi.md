@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/kan-man-lita-på
 meta_title: "Kan man lita på en AI‑agent med företagets ekonomi?"
 meta_description: "Att överväga en AI‑agent som stöd eller medförvaltare av ett företags ekonomi kräver en annan sorts eftertanke än att välja ett tradition"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att överväga en AI‑agent som stöd eller medförvaltare av ett företags ekonomi kräver en annan sorts eftertanke än att välja ett traditionellt ekonomisystem.

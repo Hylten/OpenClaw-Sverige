@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i svensk tillverkningsindustri"
 meta_description: "Den svenska tillverkningsindustrin befinner sig i ett teknologiskt skifte som saknar historisk motsvarighet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska tillverkningsindustrin befinner sig i ett teknologiskt skifte som saknar historisk motsvarighet.

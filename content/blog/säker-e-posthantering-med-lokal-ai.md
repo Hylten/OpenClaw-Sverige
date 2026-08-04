@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/säker-e-posthan
 meta_title: "Säker e‑posthantering med lokal AI"
 meta_description: "En pragmatisk genomlysning av risk, struktur och kontroll i en komplex vardag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En pragmatisk genomlysning av risk, struktur och kontroll i en komplex vardag

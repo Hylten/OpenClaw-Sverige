@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-adm
 meta_title: "Automatisera administration med OpenClaw i kommunikationsbyråer"
 meta_description: "Kommunikationsbranschen befinner sig i en period av snabb omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kommunikationsbranschen befinner sig i en period av snabb omvandling.

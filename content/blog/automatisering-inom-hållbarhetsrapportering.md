@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-i
 meta_title: "Automatisering inom hållbarhetsrapportering för svenska små och mellanstora företag"
 meta_description: "En djupgående analys av hur automatisering och agentiska arbetsflöden kan effektivisera hållbarhetsrapportering för svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## Hur svenska små och mellanstora företag kan dra nytta av agentiska arbetsflöden

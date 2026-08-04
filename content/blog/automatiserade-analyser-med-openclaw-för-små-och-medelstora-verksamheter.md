@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserade-a
 meta_title: "Automatiserade analyser med OpenClaw för små och medelstora verksamheter"
 meta_description: "En fördjupad genomgång av hur OpenClaw möjliggör automatiserade analyser och agentiska arbetsflöden för svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringens utveckling har under de senaste åren skapat nya möjligheter för små och medelstora verksamheter i Sverige. De tekniska framstegen har inte enbart förändrat hur organisationer arbetar, utan även hur beslut fattas och hur data används för att förstå komplexa skeenden. I takt med att mängden information ökar ställs allt högre krav på förmågan att tolka, prioritera och agera på data på ett hållbart och strukturerat sätt.

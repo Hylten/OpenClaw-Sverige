@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-bostadsutvec
 meta_title: "Hur bostadsutvecklare och byggbolag kan minska overhead genom autonoma arbetsflöden och lokal teknisk intelligens"
 meta_description: "Bostadsutveckling och byggproduktion befinner sig i en period av snabbt ökande kostnader och hårdare konkurrens"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Bostadsutveckling och byggproduktion befinner sig i en period av snabbt ökande kostnader och hårdare konkurrens.

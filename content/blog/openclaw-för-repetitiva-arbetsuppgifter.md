@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-re
 meta_title: "OpenClaw och framtiden för repetitiva arbetsuppgifter i svenska företag"
 meta_description: "En fördjupad genomgång av hur OpenClaw och agentiska arbetsflöden kan effektivisera repetitiva arbetsuppgifter i små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering har länge varit ett centralt tema i den svenska företagssektorn. Under de senaste åren har utvecklingen tagit betydande kliv framåt, inte minst genom avancerade system för agentiska arbetsflöden och alltmer effektiva modeller för hantering av processer som tidigare krävt manuellt arbete. För små och medelstora företag har dessa verktyg blivit särskilt viktiga, eftersom de erbjuder en möjlighet att minska belastningen på personalen, frigöra tid och skapa bättre förutsättningar för skalbarhet utan att kostnaderna ökar proportionellt.

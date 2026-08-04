@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i managementkonsultbranschen – så driver Roials Alpha nästa generations effektivitet"
 meta_description: "Datadrivna beslut har blivit en av de mest avgörande konkurrensfaktorerna för svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Datadrivna beslut har blivit en av de mest avgörande konkurrensfaktorerna för svenska företag.

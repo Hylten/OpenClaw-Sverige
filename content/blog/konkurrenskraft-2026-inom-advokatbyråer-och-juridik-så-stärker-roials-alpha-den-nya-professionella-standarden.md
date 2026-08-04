@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 inom Advokatbyråer och Juridik: Så stärker Roials Alpha den nya professionella standarden"
 meta_description: "Advokatbyråer i Sverige står inför en av de mest omfattande omställningarna i modern tid"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Advokatbyråer i Sverige står inför en av de mest omfattande omställningarna i modern tid.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i bostadsutvecklare och byggbolag"
 meta_description: "Bostadsutveckling och byggproduktion är traditionellt förknippade med komplexa projektstrukturer, fragmenterade informationsflöden och tu"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Bostadsutveckling och byggproduktion är traditionellt förknippade med komplexa projektstrukturer, fragmenterade informationsflöden och tung manuell administration.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för inköpsprocesser i svenska små och medelstora företag"
 meta_description: "En fördjupad och lugnt hållen genomgång av hur AI‑agenter och agentiska arbetsflöden förbättrar inköpsprocesser i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen av inköpsfunktioner i små och medelstora företag har under lång tid präglats av manuella moment, e‑postbaserad kommunikation och återkommande arbetsuppgifter som binder upp tid för personal som ofta redan arbetar nära kapacitetsgränsen. Parallellt har kraven på kostnadskontroll, riskreducering och ökad transparens i leverantörskedjan blivit betydligt tydligare. I denna kontext framträder AI‑agenter och agentiska arbetsflöden som en metod för att uppnå en mer förutsägbar, stabil och systematiserad inköpsverksamhet.

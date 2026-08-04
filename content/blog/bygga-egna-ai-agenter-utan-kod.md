@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/bygga-egna-ai-ag
 meta_title: "Bygga egna AI‑agenter utan kod: En praktisk vägledning för svenska företag"
 meta_description: "En fördjupad guide om hur svenska små och medelstora företag kan skapa egna AI‑agenter utan kod genom agentiska arbetsflöden och plattformar som OpenClaw"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att bygga egna AI‑agenter utan kod har snabbt gått från att vara en teknisk specialitet till att bli ett praktiskt verktyg för svenska verksamheter som vill effektivisera sin vardag. Den tekniska utvecklingen kring språkteknologi och automatisering gör att även organisationer utan intern mjukvaruutveckling nu kan skapa avancerade agentiska arbetsflöden som tidigare krävde stora investeringar.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden i praktiken för svenska företag"
 meta_description: "En fördjupad genomgång av hur agentiska arbetsflöden kan införas i svenska små och medelstora företag med stöd av OpenClaw"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentiska arbetsflöden har under de senaste åren gått från ett tekniskt koncept till ett konkret verktyg för svenska organisationer som vill uppnå mer stabila, effektiva och förutsägbara processer. Många små och medelstora företag har länge saknat resurser att implementera avancerad automatisering. Men genom plattformar som OpenClaw blir det möjligt att arbeta med agentiska arbetsflöden på ett sätt som är både skalbart och hanterbart i vardagen.

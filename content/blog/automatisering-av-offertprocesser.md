@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-a
 meta_title: "Automatisering av offertprocesser med moderna arbetsflöden"
 meta_description: "En fördjupad genomgång av hur svenska små och medelstora företag kan effektivisera sina offertprocesser med AI och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering av offertprocesser har under senare år utvecklats till ett centralt område för små och medelstora företag som vill öka sin effektivitet, förbättra kundupplevelsen och frigöra tid för mer värdeskapande arbete. I en miljö där konkurrenstrycket är högt, svarstider värderas högt och resurser ofta är begränsade blir behovet av strukturerade och förutsägbara processer alltmer påtagligt. För många verksamheter är offertarbetet fortfarande en manuell och tidskrävande insats, präglad av otydliga rutiner, individuella arbetsmetoder och beroenden av enskilda medarbetares erfarenhet.

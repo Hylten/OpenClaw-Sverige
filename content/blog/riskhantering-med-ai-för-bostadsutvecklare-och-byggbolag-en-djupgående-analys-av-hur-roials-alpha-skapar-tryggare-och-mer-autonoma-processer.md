@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI för bostadsutvecklare och byggbolag: En djupgående analys av hur Roials Alpha skapar tryggare och mer autonoma processer"
 meta_description: "Riskhantering inom bygg- och bostadsutveckling befinner sig i en snabb omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Riskhantering inom bygg- och bostadsutveckling befinner sig i en snabb omvandling.

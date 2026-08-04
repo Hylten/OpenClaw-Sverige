@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i managementkonsultbranschen och hur Roials Alpha formar nästa era av autonom företagsstyrning"
 meta_description: "AI genomgår en snabb förflyttning från experimentell teknologi till strategiskt fundament inom managementkonsulting"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI genomgår en snabb förflyttning från experimentell teknologi till strategiskt fundament inom managementkonsulting.

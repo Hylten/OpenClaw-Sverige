@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI i svensk e‑handel: varför autonoma arbetsflöden kräver trygg, svensk infrastruktur från OpenClaw"
 meta_description: "Svensk e‑handel genomgår en strukturell förändring driven av ökande datamängder, hårdare regulatoriska krav och ett skifte mot autonoma s"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk e‑handel genomgår en strukturell förändring driven av ökande datamängder, hårdare regulatoriska krav och ett skifte mot autonoma system som kan agera, analysera och optimera i realtid.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i svensk tillverkningsindustri"
 meta_description: "AI tillverkning Sverige har länge betraktats som ett tekniskt språng som tillhör världens mest avancerade industrinationer. Men svensk ti"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI tillverkning Sverige har länge betraktats som ett tekniskt språng som tillhör världens mest avancerade industrinationer. Men svensk tillverkningsindustri befinner sig nu i en punkt där frågan inte längre är om tekniken ska införas, utan hur snabbt och hur strategiskt den kan integreras för att skapa uthållig konkurrenskraft.

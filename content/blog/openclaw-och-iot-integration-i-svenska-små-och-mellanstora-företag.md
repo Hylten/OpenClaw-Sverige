@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-och-iot
 meta_title: "OpenClaw och IoT‑integration för svenska verksamheter"
 meta_description: "En fördjupad analys av hur OpenClaw och IoT‑integration skapar möjligheter för automatisering i svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringens utveckling i Sverige har under de senaste åren fått en tydlig riktning mot både datadrivna beslut och automatiserade processer. I detta sammanhang har Internet of Things, ofta kallat IoT, blivit en nyckelteknik som kopplar samman maskiner, sensorer, system och människor. Samtidigt har avancerade plattformar för automatisering, där OpenClaw utgör en framträdande lösning, etablerat sig som centrala verktyg för att skapa struktur, effektivitet och konsekvent kvalitet i verksamheter.

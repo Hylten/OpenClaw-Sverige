@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden inom juridik för svenska små och mellanstora företag"
 meta_description: "En fördjupad genomgång av hur agentiska arbetsflöden och OpenClaw kan effektivisera juridiska processer i svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentiska arbetsflöden börjar etableras som en central del av modern verksamhetsstyrning inom juridik. I takt med att svenska små och mellanstora företag möter ökande regulatoriska krav, snabbare affärscykler och begränsade interna resurser för juridiskt arbete, blir behovet av strukturerade, tillförlitliga och automatiserade lösningar allt större.

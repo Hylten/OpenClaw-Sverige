@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för incidenthantering i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur AI‑agenter och agentiska arbetsflöden kan effektivisera incidenthantering för små och mellanstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Incidenthantering har under lång tid varit en av de mest resurskrävande delarna inom drift, support och säkerhet i många organisationer. För små och mellanstora företag i Sverige innebär det ofta ett återkommande behov av manuellt arbete, reaktiv problemlösning och begränsade resurser. Under de senaste åren har detta område genomgått en betydande förändring genom framväxten av AI‑baserade lösningar som kan stödja eller helt automatisera centrala moment.

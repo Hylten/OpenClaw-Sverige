@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-kun
 meta_title: "Automatisera kundsupport med agenter i svenska företag"
 meta_description: "En fördjupad genomgång av hur svenska små och medelstora företag kan automatisera kundsupport genom agentiska arbetsflöden och trygg användning av OpenClaw"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att hantera kundsupport på ett stabilt och skalbart sätt är en central del av varje verksamhet som arbetar nära kunder. I många små och medelstora företag uppstår ofta en återkommande utmaning: behovet av snabb och korrekt support kolliderar med begränsade resurser. Kundförfrågningar kommer in på olika tider, via olika kanaler och med varierande komplexitet. Detta skapar en belastning som kan vara svår att absorbera utan att öka kostnaderna för personal eller införliva ineffektiva manuella rutiner.

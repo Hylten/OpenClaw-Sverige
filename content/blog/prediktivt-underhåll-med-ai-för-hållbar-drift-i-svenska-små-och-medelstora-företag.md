@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/prediktivt-under
 meta_title: "Prediktivt underhåll med AI för hållbar drift i svenska företag"
 meta_description: "En fördjupad och lågmäld genomgång av hur prediktivt underhåll med AI och agentiska arbetsflöden kan stärka små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Prediktivt underhåll har under de senaste åren utvecklats från en teoretisk möjlighet till en konkret och tillgänglig metod för att förbättra driftsäkerhet, kostnadskontroll och resursanvändning i små och medelstora svenska företag. Den tekniska utvecklingen inom artificiell intelligens, sensorflöden och automatiserad dataanalys har gjort det möjligt att förutsäga maskinbeteenden på ett sätt som tidigare varit förbehållet stora industrikoncerner.

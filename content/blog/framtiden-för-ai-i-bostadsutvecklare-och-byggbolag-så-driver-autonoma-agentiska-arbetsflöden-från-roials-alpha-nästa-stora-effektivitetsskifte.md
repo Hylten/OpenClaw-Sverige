@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i bostadsutvecklare och byggbolag: Så driver autonoma agentiska arbetsflöden från Roials Alpha nästa stora effektivitetsskifte"
 meta_description: "AI har redan förändrat flera branscher, men för bostadsutvecklare och byggbolag befinner sig utvecklingen fortfarande i ett tidigt skede"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI har redan förändrat flera branscher, men för bostadsutvecklare och byggbolag befinner sig utvecklingen fortfarande i ett tidigt skede.

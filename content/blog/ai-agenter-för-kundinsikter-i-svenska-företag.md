@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för fördjupade kundinsikter i svenska verksamheter"
 meta_description: "En omfattande genomgång av hur AI‑agenter och agentiska arbetsflöden ger små och medelstora svenska företag nya möjligheter att automatisera och fördjupa sina kundinsikter"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att förstå kunders beteenden, behov och förändrade förväntningar har alltid varit centralt för svenska företag som vill utveckla sina erbjudanden och konkurrera långsiktigt. Under senare år har automatiserade analysverktyg blivit en allt viktigare del av detta arbete. I takt med att digitala kontaktpunkter ökar och mer information genereras i kundresan, har även kravet på snabbare, mer tillförlitlig och mer sammanhållen analys ökat.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i Advokatbyråer och Juridik: Så driver Roials Alpha den nya eran av autonomi och precision"
 meta_description: "Digitaliseringen av den juridiska sektorn har pågått i flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen av den juridiska sektorn har pågått i flera decennier.

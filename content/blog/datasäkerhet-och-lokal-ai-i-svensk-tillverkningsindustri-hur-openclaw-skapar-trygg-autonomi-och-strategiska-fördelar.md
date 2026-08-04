@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI i svensk tillverkningsindustri: hur OpenClaw skapar trygg autonomi och strategiska fördelar"
 meta_description: "Den svenska tillverkningsindustrin befinner sig i en av sina mest omfattande omställningar på flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska tillverkningsindustrin befinner sig i en av sina mest omfattande omställningar på flera decennier.

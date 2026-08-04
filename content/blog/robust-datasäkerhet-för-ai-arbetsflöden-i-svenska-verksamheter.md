@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/robust-datasäke
 meta_title: "Robust datasäkerhet för AI‑arbetsflöden i svenska verksamheter"
 meta_description: "En fördjupad genomgång av robust datasäkerhet för AI‑drivna agentiska arbetsflöden i små och medelstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska små och medelstora företag befinner sig i en period av snabb digitalisering där automatisering, datadrivna beslut och AI-baserade system får en allt större betydelse. Samtidigt ökar behovet av att säkerställa att dessa teknologiska möjligheter hanteras på ett sätt som värnar om dataintegritet, regeluppfyllnad och långsiktigt hållbar informationshantering.

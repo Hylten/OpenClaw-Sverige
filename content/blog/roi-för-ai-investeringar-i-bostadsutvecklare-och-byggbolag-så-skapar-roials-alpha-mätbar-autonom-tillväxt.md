@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI-investeringar i bostadsutvecklare och byggbolag: Så skapar Roials Alpha mätbar autonom tillväxt"
 meta_description: "AI har gått från ett experiment till en nödvändig del av affärsutvecklingen i svenska bostadsutvecklare och byggbolag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI har gått från ett experiment till en nödvändig del av affärsutvecklingen i svenska bostadsutvecklare och byggbolag.

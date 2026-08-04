@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i svensk logistik och transport"
 meta_description: "Svensk logistik genomgår just nu en av sina mest betydande omvandlingar på flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk logistik genomgår just nu en av sina mest betydande omvandlingar på flera decennier.

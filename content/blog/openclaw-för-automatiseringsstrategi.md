@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-au
 meta_title: "OpenClaw och den strategiska vägen mot hållbar automatisering i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur OpenClaw och AI‑drivna agentiska arbetsflöden kan stärka små och medelstora företags automatiseringsstrategi i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att utveckla en genomtänkt automatiseringsstrategi har under de senaste åren blivit en central fråga för många svenska företag. Särskilt tydligt är detta bland små och medelstora verksamheter, som ofta befinner sig i en situation där resurserna är begränsade, men förväntningarna på effektivitet och konkurrenskraft ändå fortsätter att öka. I denna föränderliga struktur växer behovet av lösningar som inte enbart förenklar enskilda arbetsmoment, utan som även möjliggör långsiktig styrning och uthållighet i organisationens processer. Här har OpenClaw etablerat sig som en plattform för att stödja företag som vill arbeta metodiskt med AI‑driven automatisering.

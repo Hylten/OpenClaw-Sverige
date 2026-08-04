@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-förbät
 meta_title: "AI för förbättrad leveranskedja i svenska små och medelstora företag"
 meta_description: "En fördjupad analys av hur AI och agentiska arbetsflöden från OpenClaw kan stärka leveranskedjor i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Företag i Sverige ställs inför en alltmer komplex leveranskedja där globala störningar, begränsade resurser och ökade kundförväntningar påverkar den dagliga verksamheten. För små och medelstora företag blir detta särskilt tydligt, eftersom de ofta saknar marginalerna och strukturerna som krävs för att hantera variationer i efterfrågan, kostnader och tillgång till komponenter. Samtidigt ökar behovet av bättre beslutsunderlag, mer automatiserade processer och förbättrad förmåga att agera snabbt när situationen förändras.

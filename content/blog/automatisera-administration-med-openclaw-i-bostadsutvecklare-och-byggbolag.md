@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-adm
 meta_title: "Automatisera administration med OpenClaw i bostadsutvecklare och byggbolag"
 meta_description: "Bostadsutveckling och byggproduktion befinner sig i en fas av omfattande förändring"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Bostadsutveckling och byggproduktion befinner sig i en fas av omfattande förändring.

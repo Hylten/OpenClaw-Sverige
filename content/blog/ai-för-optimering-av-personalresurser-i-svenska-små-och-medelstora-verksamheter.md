@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-optimeri
 meta_title: "AI för optimering av personalresurser i svenska små och medelstora verksamheter"
 meta_description: "En djupgående analys av hur AI och agentiska arbetsflöden kan stödja personaloptimering i små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att använda artificiell intelligens som stöd i personaloptimering håller snabbt på att utvecklas från en framtidsvision till en praktisk verklighet för små och medelstora företag i Sverige. Drivkrafterna är tydliga: ökade krav på flexibilitet, en allt mer komplex kompetensbild, större behov av planeringsprecision och samtidigt begränsade administrativa resurser. I denna växande utmaning blir AI inte ett verktyg som ersätter personalen, utan ett systematiskt stöd som gör det möjligt att använda företagens personalresurser mer effektivt och träffsäkert.

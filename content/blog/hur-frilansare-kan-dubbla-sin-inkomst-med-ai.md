@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-frilansare-k
 meta_title: "Hur frilansare kan dubbla sin inkomst med AI"
 meta_description: "Att tala om hur frilansare kan öka sin inkomst med AI handlar sällan om inspiration. Det handlar om struktur, process och en ny arbetsmod"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att tala om hur frilansare kan öka sin inkomst med AI handlar sällan om inspiration. Det handlar om struktur, process och en ny arbetsmodell som påminner mer om hur medelstora bolag hanterar sina carve outs inom vårdsektorn än hur kreatörer brukar sköta sina arbetsflöden.

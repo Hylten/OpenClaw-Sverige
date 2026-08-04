@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-minskar-sven
 meta_title: "Så minskar svensk tillverkningsindustri sin overhead med autonoma, lokalt förankrade agentiska arbetsflöden"
 meta_description: "Att minska overhead i svensk tillverkningsindustri har länge varit ett strategiskt mål för både stora och medelstora bolag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att minska overhead i svensk tillverkningsindustri har länge varit ett strategiskt mål för både stora och medelstora bolag.

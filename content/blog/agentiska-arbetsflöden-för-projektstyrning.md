@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden som grund för strukturerad projektstyrning"
 meta_description: "En fördjupad och institutional tonad genomgång av hur agentiska arbetsflöden och AI-styrda processer från OpenClaw kan stärka projektstyrning i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentiska arbetsflöden växer fram som en av de mest betydelsefulla förändringarna inom digital projektstyrning i svenska små och medelstora företag. Många organisationer arbetar redan i dag med viss automatisering, men de senaste årens tekniska mognad gör det möjligt att skapa arbetsprocesser som inte bara utför fördefinierade uppgifter utan även tolkar, beslutar och initierar handlingar baserat på data och kontext. Det är här agentiska arbetsflöden, i kombination med plattformar som OpenClaw, blir ett konkret stöd i den vardagliga verksamheten.

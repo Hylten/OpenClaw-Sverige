@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserad-do
 meta_title: "Automatiserad dokumenthantering för svenska företag"
 meta_description: "En fördjupad genomgång av hur automatiserad dokumenthantering och agentiska arbetsflöden kan effektivisera verksamheter i små och mellanstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserad dokumenthantering har på kort tid blivit ett centralt område för både små och mellanstora företag i Sverige. Det som tidigare uppfattades som en teknisk nischfunktion har utvecklats till en nödvändig komponent i modern verksamhetsutveckling. Företag som dagligen hanterar stora mängder dokument upplever ofta återkommande problem med manuella processer, tidsödande repetitiva uppgifter, felrisker och låg spårbarhet. Dessa utmaningar påverkar inte bara produktiviteten, utan även arbetsmiljön och organisationens långsiktiga förmåga att växa.

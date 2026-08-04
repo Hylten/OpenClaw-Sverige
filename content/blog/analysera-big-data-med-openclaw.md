@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/analysera-big-da
 meta_title: "Analysera Big Data med OpenClaw"
 meta_description: "Pragmatisk översikt för beslutsfattare i mid-market M&A och vårdtjänster"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Pragmatisk översikt för beslutsfattare i mid-market M&A och vårdtjänster

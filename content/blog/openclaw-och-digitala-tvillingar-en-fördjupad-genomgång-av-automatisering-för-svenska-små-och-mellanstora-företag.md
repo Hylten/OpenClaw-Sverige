@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-och-dig
 meta_title: "OpenClaw och digitala tvillingar för svensk automatisering"
 meta_description: "En fördjupad och systematisk genomgång av hur OpenClaw och digitala tvillingar stärker automatisering för små och mellanstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen inom svenskt näringsliv har gått in i en fas där datadrivna beslut, modellering av processer och samordnad automatisering inte längre betraktas som experimentella verktyg, utan som stabil infrastruktur för daglig verksamhet. I denna utveckling spelar både OpenClaw och digitala tvillingar en allt mer central roll. Tillsammans skapar de en grund där organisationer, särskilt små och mellanstora företag, kan uppnå en mer kontrollerad och förutsägbar drift.

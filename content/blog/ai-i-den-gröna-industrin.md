@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-i-den-gröna-
 meta_title: "AI och agentiska arbetsflöden i den gröna industrins omställning"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden stärker svenska små och medelstora företag inom den gröna industrin"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En fördjupad analys av hur svenska små och mellanstora företag stärker sin omställning genom automatisering och agentiska arbetsflöden

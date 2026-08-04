@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI i advokatbyråer och juridiska verksamheter"
 meta_description: "Riskhantering inom juridiska verksamheter befinner sig i en av de mest genomgripande omvandlingsfaserna i modern tid"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Riskhantering inom juridiska verksamheter befinner sig i en av de mest genomgripande omvandlingsfaserna i modern tid.

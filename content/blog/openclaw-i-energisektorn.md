@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-i-energ
 meta_title: "OpenClaw och den nya möjligheten för energisektorn"
 meta_description: "En djup genomgång av hur OpenClaw och agentiska arbetsflöden skapar praktiska automatiseringar för små och mellanstora företag i den svenska energisektorn"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En genomlysning av hur agentiska arbetsflöden kan omforma vardagen för små och mellanstora företag

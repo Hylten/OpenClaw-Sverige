@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/case-study-ai-ag
 meta_title: "Case study: AI‑agenter i byggbranschen"
 meta_description: "Byggsektorn befinner sig i ett skede där marginaler pressas hårt, projektcykler blir allt mer fragmenterade och konkurrensen förflyttas f"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Byggsektorn befinner sig i ett skede där marginaler pressas hårt, projektcykler blir allt mer fragmenterade och konkurrensen förflyttas från ren kapacitet till strukturerad exekvering. I denna miljö uppstår ett praktiskt behov av AI‑lösningar som kan driva projektdisciplin, kostnadskontroll och datastyrda beslut. Inte som visioner, utan som verktyg integrerade i vardagliga arbetsflöden.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/industriella-rob
 meta_title: "Industriella robotar och AI‑agenter för ett mer motståndskraftigt svenskt näringsliv"
 meta_description: "En fördjupad genomgång av hur industriella robotar och AI‑agenter, inklusive agentiska arbetsflöden från OpenClaw, stödjer svenska små och medelstora företag i sin automatisering"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Industriella robotar och AI‑agenter har länge betraktats som teknik främst avsedd för stora koncerner med omfattande omsättning, bred teknisk kompetens och betydande investeringskapital. Under de senaste åren har denna situation förändrats på ett genomgripande sätt. Kostnaderna för robotteknik sjunker, intelligensen i digitala stödsystem ökar och nya plattformar, exempelvis OpenClaw, gör det möjligt även för mindre och medelstora svenska företag att dra nytta av automatiserade processer genom agentiska arbetsflöden.

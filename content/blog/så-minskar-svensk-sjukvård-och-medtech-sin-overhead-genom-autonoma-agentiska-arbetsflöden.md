@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-minskar-sven
 meta_title: "Så minskar svensk sjukvård och medtech sin overhead genom autonoma agentiska arbetsflöden"
 meta_description: "Svensk sjukvård befinner sig i ett strukturellt läge där kostnaderna stiger snabbare än resurserna"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk sjukvård befinner sig i ett strukturellt läge där kostnaderna stiger snabbare än resurserna.

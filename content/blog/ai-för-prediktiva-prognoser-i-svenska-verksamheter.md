@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-predikti
 meta_title: "AI för prediktiva prognoser i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden från OpenClaw används för prediktiva prognoser i små och medelstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Prediktiva prognoser har traditionellt varit ett område reserverat för stora organisationer med omfattande resurser, avancerade analysavdelningar och betydande datamängder. Under de senaste åren har dock tekniken förskjutits mot större tillgänglighet. Framväxten av moderna språkmodeller, strukturerade agentiska arbetsflöden och automatiserade beräkningskedjor har gjort det möjligt för betydligt mindre aktörer att dra nytta av samma metodik. Svenska små och mellanstora företag står därmed inför en utveckling där prognoser inte längre behöver vara manuella, tidskrävande processer, utan i stället kan bli kontinuerligt uppdaterade beslutsunderlag som ligger nära verksamhetens löpande arbete.

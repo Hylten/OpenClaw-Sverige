@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserad-it
 meta_title: "Automatiserad IT‑support för små och medelstora verksamheter"
 meta_description: "En djupgående genomgång av hur automatiserad IT‑support och agentiska arbetsflöden kan stärka små och medelstora svenska verksamheter"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering av IT‑support har utvecklats från ett tekniskt tillval till en central del av modern drift och digital förvaltning. Den snabba utvecklingen inom artificiell intelligens, beslutsmotorer och dynamiska systemflöden har skapat en ny generation av lösningar där IT‑support inte längre är en reaktiv funktion, utan en kontinuerligt övervakande och självförbättrande del av organisationens infrastruktur. För många svenska små och medelstora verksamheter är automatiserad IT‑support ett sätt att säkerställa stabilitet, kontinuitet och kvalitet i en allt mer komplex teknisk miljö.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-int
 meta_title: "Automatisera internrevision i små och medelstora företag"
 meta_description: "description: \"En djupgående guide om hur svenska företag kan automatisera internrevi"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ---

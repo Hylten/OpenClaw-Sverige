@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för B2B‑försäljning i svenska små och medelstora företag"
 meta_description: "En fördjupad analys av hur AI‑agenter och agentiska arbetsflöden kan effektivisera B2B‑försäljning i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen i svenska företag har under flera år rört sig från manuella arbetssätt till allt mer datadrivna modeller. I takt med att generativ artificiell intelligens mognat har en ny typ av automatisering blivit tillgänglig för företag i alla storlekar. Det handlar om AI‑agenter och agentiska arbetsflöden, där avancerade modeller kan utföra uppgifter självständigt, samordna data mellan system och ta stegvisa beslut i olika försäljningsprocesser.

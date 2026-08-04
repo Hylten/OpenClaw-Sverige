@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/sänk-dina-ai-ko
 meta_title: "Sänk dina AI-kostnader med OpenClaw"
 meta_description: "Praktiska metoder för företag som vill dominera nästa automationsvåg"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Praktiska metoder för företag som vill dominera nästa automationsvåg

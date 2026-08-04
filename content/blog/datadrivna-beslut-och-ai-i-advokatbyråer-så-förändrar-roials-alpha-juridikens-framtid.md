@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i advokatbyråer: Så förändrar Roials Alpha juridikens framtid"
 meta_description: "Datadrivna beslut och AI håller på att omforma den juridiska sektorn på djupet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Datadrivna beslut och AI håller på att omforma den juridiska sektorn på djupet.

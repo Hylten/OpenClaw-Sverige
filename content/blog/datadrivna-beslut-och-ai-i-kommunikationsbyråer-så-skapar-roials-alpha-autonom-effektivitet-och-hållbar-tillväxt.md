@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i kommunikationsbyråer: Så skapar Roials Alpha autonom effektivitet och hållbar tillväxt"
 meta_description: "Kommunikationsbranschen befinner sig i en av sina mest avgörande omvandlingsperioder någonsin"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kommunikationsbranschen befinner sig i en av sina mest avgörande omvandlingsperioder någonsin.

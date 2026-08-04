@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-som-strategis
 meta_title: "AI som strategiskt stöd i svenska exportföretag"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden stödjer automatisering i små och medelstora svenska exportföretag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska exportföretag befinner sig i en period av påtaglig strukturell förändring. Drivkrafterna är globala marknadsförändringar, ökade krav på snabb anpassningsförmåga och en alltmer digitaliserad omvärld. I denna utveckling framträder användningen av avancerad informationsbehandling och automatisering som ett av de mest betydande områdena för förbättrad konkurrenskraft, särskilt för små och medelstora företag med begränsade resurser.

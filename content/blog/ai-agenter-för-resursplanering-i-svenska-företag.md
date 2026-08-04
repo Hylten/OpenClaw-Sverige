@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för resursplanering i svenska företag"
 meta_description: "En djupgående analys av hur AI‑agenter och agentiska arbetsflöden kan effektivisera resursplanering för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Resursplanering är en central funktion i de flesta organisationer, oavsett bransch eller storlek. För små och medelstora företag i Sverige är området ofta både strategiskt viktigt och samtidigt resurskrävande, då många beslut fattas med begränsat underlag, begränsad tid och i en miljö med snabb förändringstakt. Under de senaste åren har användningen av AI‑agenter utvecklats till ett praktiskt verktyg som kan avlasta, förstärka och strukturera den här typen av arbetsprocesser.

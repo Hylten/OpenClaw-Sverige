@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-väljer-du-r
 meta_title: "Så väljer svenska företag rätt AI‑verktyg för hållbar automatisering"
 meta_description: "En fördjupad guide om hur små och mellanstora företag i Sverige kan välja, utvärdera och införa AI‑verktyg och agentiska arbetsflöden på ett tryggt och strukturerat sätt"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att välja rätt AI‑verktyg är en strategisk fråga för många små och mellanstora företag i Sverige. Tekniken utvecklas snabbt och utbudet är brett. Samtidigt förväntas ledningar fatta välgrundade beslut med hänsyn till kvalitet, dataskydd, resurser, arbetsflöden och långsiktig verksamhetsutveckling.

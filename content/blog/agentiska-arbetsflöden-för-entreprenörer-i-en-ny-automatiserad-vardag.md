@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden för entreprenörer i en ny automatiserad vardag"
 meta_description: "En fördjupad genomgång av hur agentiska arbetsflöden och OpenClaw kan effektivisera verksamheter hos svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I takt med att svenska företag möter ökade krav på effektivitet, snabbare leverans och mer precisa beslutsunderlag växer behovet av mer avancerade digitala stödstrukturer. De senaste årens teknikskifte har skapat en möjlighet att bygga arbetsprocesser som inte bara är automatiserade, utan självgående, anpassningsbara och situationsmedvetna. I denna kontext blir agentiska arbetsflöden en central del av framtidens företagsdrivande, särskilt för entreprenörer och verksamheter med begränsade resurser.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserad-le
 meta_title: "Automatiserad lead‑kvalificering med agentiska arbetsflöden"
 meta_description: "En fördjupad genomgång av hur svenska små och medelstora företag kan effektivisera sin lead‑kvalificering genom automatisering och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserad lead‑kvalificering har på kort tid blivit en central del av hur svenska små och medelstora företag organiserar sitt arbete med kundanskaffning. För många verksamheter innebär det inte enbart ett tekniskt skifte, utan även en förändring i hur man strukturerar informationsflöden, kunddialog och interna processer.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i svensk tillverkningsindustri: Strategisk autonomi, lokal förankring och nästa generations konkurrenskraft"
 meta_description: "Svensk tillverkningsindustri befinner sig i en accelererande transformationsfas"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk tillverkningsindustri befinner sig i en accelererande transformationsfas.

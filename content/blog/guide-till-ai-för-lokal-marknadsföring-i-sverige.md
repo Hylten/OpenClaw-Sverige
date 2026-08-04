@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/guide-till-ai-f�
 meta_title: "Guide till AI för lokal marknadsföring i Sverige"
 meta_description: "AI har redan förändrat hur företag driver sin lokala närvaro i Sverige, och förändringen går snabbare än vad många hinner absorbera"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI har redan förändrat hur företag driver sin lokala närvaro i Sverige, och förändringen går snabbare än vad många hinner absorbera.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/risker-med-obepr
 meta_title: "Risker med obeprövad AI för småföretag"
 meta_description: "Minimalistisk analys för långsiktig förvaltning och trygg OpenClaw‑drift"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Minimalistisk analys för långsiktig förvaltning och trygg OpenClaw‑drift

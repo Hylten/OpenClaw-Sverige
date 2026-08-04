@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-och-mas
 meta_title: "OpenClaw och den växande symbiosen mellan artificiell intelligens och maskininlärning i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur OpenClaw och maskininlärning skapar agentiska arbetsflöden för att effektivisera små och mellanstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Utvecklingen inom digital automation har under de senaste åren förändrat hur svenska verksamheter organiserar sitt arbete och fattar beslut. I centrum för denna förändring finns sammankopplingen mellan avancerade metoder för artificiell intelligens och maskininlärning, liksom framväxten av agentiska arbetsflöden som kan driva och övervaka komplexa processer utan att kräva kontinuerlig mänsklig närvaro. OpenClaw har etablerats som ett verktyg som möjliggör denna typ av samverkan och därigenom ger små och mellanstora företag nya förutsättningar att modernisera sina interna system.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-driven-konkur
 meta_title: "AI‑driven konkurrensbevakning för svenska små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur AI‑driven konkurrensbevakning och agentiska arbetsflöden kan stärka svenska små och medelstora företags förmåga att förstå marknaden och fatta bättre beslut"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Konkurrensbevakning har länge varit en central del av strategiskt arbete inom svenska små och medelstora företag. Arbetet har historiskt präglats av manuella moment, tidskrävande informationsinsamling och fragmenterade dataflöden. Under senare år har utvecklingen inom avancerad automation, maskininlärning och särskilt agentiska arbetsflöden skapat en ny typ av förutsättningar. Företag kan nu övergå från reaktiv marknadsanalys till kontinuerlig, systematisk och förutseende bevakning av konkurrenter, trender och marknadsförändringar.

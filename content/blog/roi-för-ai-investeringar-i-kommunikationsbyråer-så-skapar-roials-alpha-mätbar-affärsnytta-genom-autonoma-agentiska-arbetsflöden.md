@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI‑investeringar i kommunikationsbyråer: Så skapar Roials Alpha mätbar affärsnytta genom autonoma agentiska arbetsflöden"
 meta_description: "Kommunikationsbranschen befinner sig i en av sina mest komplexa omvandlingsperioder på flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kommunikationsbranschen befinner sig i en av sina mest komplexa omvandlingsperioder på flera decennier.

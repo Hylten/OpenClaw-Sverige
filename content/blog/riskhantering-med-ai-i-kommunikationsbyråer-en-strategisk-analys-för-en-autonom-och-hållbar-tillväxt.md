@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI i Kommunikationsbyråer: En Strategisk Analys för en Autonom och Hållbar Tillväxt"
 meta_description: "I takt med att kommunikationsbranschen genomgår en strukturell omvandling förändras kraven på hur byråer identifierar, bedömer och åtgärd"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I takt med att kommunikationsbranschen genomgår en strukturell omvandling förändras kraven på hur byråer identifierar, bedömer och åtgärdar risker.

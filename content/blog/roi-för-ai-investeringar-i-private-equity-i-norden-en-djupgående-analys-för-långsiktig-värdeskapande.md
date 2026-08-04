@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI-investeringar i Private Equity i Norden: En djupgående analys för långsiktig värdeskapande"
 meta_description: "Att investera i artificiell intelligens inom nordisk Private Equity har gått från att vara en experimentell satsning till att bli en avgö"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att investera i artificiell intelligens inom nordisk Private Equity har gått från att vara en experimentell satsning till att bli en avgörande komponent i värdeskapande, riskhantering och operationell excellens.

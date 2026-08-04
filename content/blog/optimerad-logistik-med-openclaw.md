@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/optimerad-logist
 meta_title: "Optimerad logistik med OpenClaw"
 meta_description: "Att skapa optimerad logistik med AI är inte längre en framtidsvision. I Sverige utvecklas området snabbt, särskilt när bolag i mellansegm"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att skapa optimerad logistik med AI är inte längre en framtidsvision. I Sverige utvecklas området snabbt, särskilt när bolag i mellansegmentet söker konkreta, mätbara resultat som inte förutsätter riskfyllda omställningar eller romantiserade räddningsplaner. OpenClaw har uppstått ur just den verkligheten, där logistik kostar mer än den borde, där leveranser drar ut på tiden och där lager blir en flaskhals i stället för ett nav för värdeskapande.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-assisterad-f�
 meta_title: "AI‑assisterad försäljning och automatiserade agentiska arbetsflöden för svenska företag"
 meta_description: "En fördjupad och institutionellt hållen genomgång av hur AI‑assisterad försäljning och agentiska arbetsflöden kan effektivisera små och mellanstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Utvecklingen inom datadrivna arbetssätt och automatisering har under de senaste åren påverkat små och mellanstora företag i Sverige på ett sätt som tidigare varit svårt att förutse. Den tekniska mognaden har skapat förutsättningar för mer precisa analyser, snabbare återkoppling i kundprocesser och betydligt mer effektiv handläggning i interna flöden.

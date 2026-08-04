@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/vikten-av-anpass
 meta_title: "Vikten av anpassade AI‑agenter för den svenska marknaden"
 meta_description: "OpenClaw Sverige och den långsiktiga förvaltningen av digitala beslutssystem"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 OpenClaw Sverige och den långsiktiga förvaltningen av digitala beslutssystem

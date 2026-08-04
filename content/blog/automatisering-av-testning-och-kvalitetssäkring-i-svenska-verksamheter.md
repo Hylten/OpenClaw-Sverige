@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-a
 meta_title: "Automatisering av testning och kvalitetssäkring i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden kan effektivisera testning och kvalitetssäkring för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering av testning och kvalitetssäkring har under de senaste åren utvecklats från att vara en teknisk nisch till att bli en strategisk kärnfråga för många svenska företag. Detta gäller i synnerhet små och medelstora verksamheter som står inför allt större krav på snabb utveckling, hög driftsäkerhet och kontinuerlig förbättring. Samtidigt växer komplexiteten i system, integrationer och användarflöden, ofta i en takt som gör det svårt att följa med med manuella processer.

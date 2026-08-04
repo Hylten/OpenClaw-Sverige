@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i Private Equity i Norden: Så skapar Roials Alpha nästa generations konkurrensfördelar"
 meta_description: "Private Equity i Norden befinner sig i en strukturell omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Private Equity i Norden befinner sig i en strukturell omvandling.

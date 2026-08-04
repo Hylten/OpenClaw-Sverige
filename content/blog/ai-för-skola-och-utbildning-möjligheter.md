@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-skola-oc
 meta_title: "AI för skola och utbildning: möjligheter"
 meta_description: "AI utbildning Sverige befinner sig i ett skede där retoriken börjar ge vika för krav på faktiska resultat. Skolor vill inte höra visioner"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI utbildning Sverige befinner sig i ett skede där retoriken börjar ge vika för krav på faktiska resultat. Skolor vill inte höra visioner. Rektorer vill se avlastning. Lärare vill se hur tekniken minskar planeringstid lärare AI utan att skapa nya administrativa sidospår som dränerar deras energi.

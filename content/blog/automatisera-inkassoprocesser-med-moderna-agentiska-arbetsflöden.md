@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-ink
 meta_title: "Automatisera inkassoprocesser med moderna agentiska arbetsflöden"
 meta_description: "En fördjupad vägledning om hur svenska företag kan automatisera inkassoprocesser med AI och agentiska arbetsflöden i OpenClaw"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att hantera sena betalningar och fordringsbevakning är en central del av det ekonomiska flödet i många svenska små och medelstora företag. Samtidigt är det ett område som ofta belastar organisationen med tidskrävande administration, manuella kontroller, uppföljningar och en kontinuerlig behovsbild av dokumentation, rapportering och kommunikation. I en tid där kraven på effektivitet, skalbarhet och riskkontroll ökar blir automatisering en central fråga.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-system
 meta_title: "Agentiska system i transportsektorn: En fördjupad analys för svenska verksamheter"
 meta_description: "En omfattande genomgång av hur agentiska system och agentiska arbetsflöden kan effektivisera transportsektorn för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentiska system har successivt etablerats som ett centralt inslag i den tekniska utveckling som pågår inom den svenska transportsektorn. Denna utveckling drivs av ökade krav på effektivitet, spårbarhet, säkerhet och hållbarhet. I takt med att fler små och medelstora företag söker vägar att minska manuellt arbete och öka intern kontroll blir agentiska arbetsflöden ett relevant och praktiskt verktyg.

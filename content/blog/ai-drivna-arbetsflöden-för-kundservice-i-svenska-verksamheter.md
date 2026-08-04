@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-drivna-arbets
 meta_title: "AI‑drivna arbetsflöden för kundservice i svenska verksamheter"
 meta_description: "En fördjupad guide om hur AI och agentiska arbetsflöden kan effektivisera kundservice för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen går snabbt framåt i svenska företag, oavsett bransch eller storlek. Kundserviceavdelningar, som ofta arbetar under hård tidspress och med höga krav på kvalitet och kontinuitet, befinner sig mitt i denna utveckling. I takt med att kundernas förväntningar ökar blir det allt mer nödvändigt att hantera stora mängder förfrågningar på ett strukturerat och skalbart sätt. Samtidigt måste servicen vara personlig, konsekvent och tillgänglig under dygnets alla timmar.

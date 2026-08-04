@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-i
 meta_title: "Automatisering i kultursektorn: En fördjupad genomgång av möjligheter för svenska verksamheter"
 meta_description: "En omfattande analys av hur AI och agentiska arbetsflöden kan stärka kultursektorns effektivitet och långsiktiga hållbarhet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering i kultursektorn är ett område som har vuxit långsamt men stadigt i Sverige. Under många år har större institutioner varit de primära aktörerna som har haft möjlighet att implementera digitala system, avancerade databaser och tidiga former av automatiserade processer. Idag ser landskapet annorlunda ut. Genom att tekniken har blivit både tillgängligare och mer användarvänlig kan även små och medelstora kulturverksamheter dra nytta av avancerade digitala lösningar.

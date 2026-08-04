@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-arb
 meta_title: "Automatisera arbetsmiljöuppföljning i små och medelstora företag"
 meta_description: "En fördjupande genomgång av hur arbetsmiljöuppföljning kan automatiseras med hjälp av artificiell intelligens och agentiska arbetsflöden, med fokus på svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Arbetsmiljöuppföljning har länge varit en av de mest tidskrävande och administrativa delarna av ett företags systematiska arbetsmiljöarbete. För många små och medelstora företag är detta en återkommande utmaning, präglad av manuella rutiner, svårigheter att samla in relevanta data samt osäkerhet kring hur resultaten ska analyseras och omsättas i konkreta åtgärder.

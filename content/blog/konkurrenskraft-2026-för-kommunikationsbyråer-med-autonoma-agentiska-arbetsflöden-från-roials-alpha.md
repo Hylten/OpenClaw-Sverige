@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 för kommunikationsbyråer med autonoma agentiska arbetsflöden från Roials Alpha"
 meta_description: "Kommunikationsbranschen befinner sig i ett av sina mest omfattande teknikskiften genom tiderna"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kommunikationsbranschen befinner sig i ett av sina mest omfattande teknikskiften genom tiderna.

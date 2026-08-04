@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden i tillverkningsindustrin: En fördjupad analys för svenska små och medelstora företag"
 meta_description: "En omfattande och fördjupad artikel om hur agentiska arbetsflöden och AI-plattformar som OpenClaw förändrar tillverkningsindustrin i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentiska arbetsflöden har under de senaste åren fått en allt större betydelse inom svensk tillverkningsindustri. Teknikutvecklingen har nu nått en nivå där automatisering inte längre är begränsad till mekaniska system eller traditionella IT-lösningar. I stället skapas arbetsflöden som kan resonera, observera, koordinera och fatta självständiga beslut inom fördefinierade ramar. Detta utgör kärnan i vad som i dag kallas agentiska arbetsflöden.

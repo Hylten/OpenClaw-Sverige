@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i Private Equity i Norden"
 meta_description: "Att frigöra tid för ledningsgrupper inom nordisk Private Equity har blivit en strategisk nödvändighet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att frigöra tid för ledningsgrupper inom nordisk Private Equity har blivit en strategisk nödvändighet.

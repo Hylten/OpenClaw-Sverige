@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/conviction-indus
 meta_title: "Conviction Industrialism and the Return of Moral Capital"
 meta_description: "A principal-level briefing on the resurgence of conviction-driven industrial investment as the defining thesis for 2030-oriented family offices rooted in Christian stewardship, European industrial her"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Conviction is capital.

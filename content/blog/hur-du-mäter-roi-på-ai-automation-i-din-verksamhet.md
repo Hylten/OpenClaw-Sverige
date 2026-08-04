@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-du-mäter-ro
 meta_title: "Hur du mäter ROI på AI automation i din verksamhet"
 meta_description: "AI automation har gått från experiment till infrastruktur"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Guide for Roials Alpha

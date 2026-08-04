@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-me
 meta_title: "OpenClaw för media och innehåll i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur OpenClaw och agentiska arbetsflöden stärker svenska små och medelstora verksamheter inom media och innehåll"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska små och medelstora verksamheter står inför en medielandskap där kraven på snabbare produktion, högre kvalitet, fler kanaler och mer datadriven kommunikation ökar för varje år. Samtidigt har resurserna i många företag inte växt i samma takt som behoven. Detta skapar en tydlig och ibland pressande situation där organisationer söker mer hållbara och skalbara sätt att hantera innehållsproduktion, publicering, bevakning och analys.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-kvalitet
 meta_title: "AI för kvalitetskontroll i moderna svenska produktionsmiljöer"
 meta_description: "En fördjupad genomgång av hur små och medelstora företag i Sverige använder AI och agentiska arbetsflöden för att stärka kvalitetskontroll och effektivisera produktion"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen av svensk industri har under de senaste åren fördjupats i snabb takt. Det gäller inte endast större koncerner med omfattande resurser, utan i allt högre grad även små och medelstora företag som aktivt söker stabilare, mer skalbara och mindre personberoende processer. Ett av de områden där utvecklingen blivit mest tydlig är kvalitetskontroll i produktionen. Med framväxten av tillämpad artificiell intelligens och agentiska arbetsflöden har det blivit möjligt att automatisera delar av kontrollkedjan som tidigare varit starkt beroende av manuell hantering och enskilda medarbetares erfarenhet.

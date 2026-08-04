@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäker-lokal
 meta_title: "Datasäker lokal AI för managementkonsulter som kräver precision och autonomi"
 meta_description: "Att driva modern managementkonsulting innebär ett växande beroende av digitala verktyg, avancerad analysförmåga och snabb åtkomst till kr"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att driva modern managementkonsulting innebär ett växande beroende av digitala verktyg, avancerad analysförmåga och snabb åtkomst till kritiska beslutsunderlag.

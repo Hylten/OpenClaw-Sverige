@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserad-sc
 meta_title: "Automatiserad schemaläggning för småföretag i en ny digital vardag"
 meta_description: "En djupgående genomgång av hur automatiserad schemaläggning och agentiska arbetsflöden kan stärka svenska småföretag genom AI från OpenClaw"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserad schemaläggning har under de senaste åren utvecklats till ett av de mest betydelsefulla digitala stödbenen för små och medelstora företag i Sverige. Där man tidigare lade åtskilliga timmar varje vecka på att justera pass, hantera frånvaro, följa regler kring arbetstid och samtidigt möta kundernas behov, har tekniken nu nått en nivå där denna process kan skötas med hög precision och låg friktion.

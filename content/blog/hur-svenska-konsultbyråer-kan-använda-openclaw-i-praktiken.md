@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-svenska-kons
 meta_title: "En strategisk guide till Automation för Svenska Konsultbyråer"
 meta_description: "En fördjupad genomgång av hur svenska konsultbyråer kan använda OpenClaw för att skapa agentiska arbetsflöden och effektivisera verksamheten"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska konsultbyråer står inför en period av strukturell förändring där avancerad automatisering och intelligent processhantering spelar en allt större roll. Samtidigt efterfrågar både små och medelstora företag mer förutsägbara tjänster, kortare ledtider och ökad datakvalitet. I detta sammanhang blir agentiska arbetsflöden ett sätt att ersätta manuellt arbete, minska variationer i leveranser och samtidigt ge konsulter mer tid för analys och rådgivning.

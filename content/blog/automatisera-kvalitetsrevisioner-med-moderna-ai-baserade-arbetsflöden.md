@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-kva
 meta_title: "Automatisera kvalitetsrevisioner med moderna AI-baserade arbetsflöden"
 meta_description: "En fördjupad genomgång av hur små och medelstora företag i Sverige kan automatisera kvalitetsrevisioner med AI och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att upprätthålla en konsekvent och verifierbar kvalitetsnivå är en av de mest grundläggande uppgifterna i både små och medelstora verksamheter i Sverige. Kvalitetsrevisioner har traditionellt varit ett manuellt, tidskrävande och ofta administrativt svåröverskådligt arbete. I takt med att digitala verktyg mognat har det dock blivit möjligt att automatisera delar av eller hela revisionskedjan. Framväxten av avancerade system för språkförståelse och agentiska arbetsflöden gör det möjligt att avlasta människor från repetitivt kvalitetsarbete och säkerställa en stabil och spårbar process från början till slut.

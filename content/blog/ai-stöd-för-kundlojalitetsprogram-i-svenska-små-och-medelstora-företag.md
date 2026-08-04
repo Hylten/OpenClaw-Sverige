@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-stöd-för-ku
 meta_title: "AI‑stöd för kundlojalitetsprogram i svenska små och medelstora företag"
 meta_description: "description: \"En fördjupad genomgång av hur AI och agentis"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ---

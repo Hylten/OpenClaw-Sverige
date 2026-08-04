@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserade-m
 meta_title: "Automatiserade mötesanteckningar och den nya arbetsmodellen för svenska företag"
 meta_description: "En djupgående analys av hur automatiserade mötesanteckningar och agentiska arbetsflöden förändrar dokumentation och samarbete i små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserade mötesanteckningar utvecklas snabbt till en grundläggande del av det digitala arbetsflödet i svenska organisationer. Särskilt små och medelstora företag, där resurser ofta är begränsade och administrativa uppgifter kan ta oproportionerligt mycket tid, märker hur nya tekniker skapar struktur och kontinuitet i dokumentationen.

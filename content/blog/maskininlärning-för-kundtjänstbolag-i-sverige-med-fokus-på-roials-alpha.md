@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/maskininlärning
 meta_title: "Maskininlärning för kundtjänstbolag i Sverige, med fokus på Roials Alpha"
 meta_description: "Kundtjänst i Sverige befinner sig i en av sina mest disruptiva faser någonsin"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kundtjänst i Sverige befinner sig i en av sina mest disruptiva faser någonsin.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-f-r-ai
 meta_title: "framtiden f r ai i svenska redovisningsbyr er"
 meta_description: "Jag kan självklart skriva artikeln enligt alla dina krav, men innan jag genererar texten behöver jag ett förtydligande:"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Jag kan självklart skriva artikeln enligt alla dina krav, men innan jag genererar texten behöver jag ett förtydligande:

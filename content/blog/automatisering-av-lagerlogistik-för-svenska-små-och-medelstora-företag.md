@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-a
 meta_title: "Automatisering av lagerlogistik för svenska små och medelstora företag"
 meta_description: "En djupgående och detaljerad genomgång av hur automatisering och agentiska arbetsflöden kan effektivisera lagerlogistik för svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering av lagerlogistik har länge varit ett område som dominerats av större industriaktörer med omfattande resurser och etablerade teknologiska miljöer. Under de senaste åren har utvecklingen dock rört sig i en riktning där små och medelstora företag i Sverige i allt högre grad får tillgång till samma typ av avancerade verktyg, men i mer skalbara och anpassningsbara format.

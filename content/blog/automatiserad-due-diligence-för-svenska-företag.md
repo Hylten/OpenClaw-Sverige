@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserad-du
 meta_title: "Automatiserad due diligence för svenska företag"
 meta_description: "En fördjupad genomgång av hur automatiserad due diligence och agentiska arbetsflöden kan effektivisera processer för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserad due diligence har under de senaste åren utvecklats till ett område som inte längre endast förknippas med stora finansiella aktörer eller globala koncerner. I takt med att tekniken blivit mer tillgänglig har små och medelstora företag i Sverige fått möjlighet att arbeta med analys, faktainsamling och riskbedömning på ett sätt som tidigare krävde omfattande resurser. Denna utveckling drivs främst av framsteg inom avancerade språkmodeller, strukturerade dataprocesser och agentiska arbetsflöden som gör det möjligt att automatisera delar av eller hela due‑diligence‑processen.

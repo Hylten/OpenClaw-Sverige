@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i svensk sjukvård och medtech: Så skapar Roials Alpha framtidens autonoma, trygga och effektiva arbetsflöden"
 meta_description: "Svensk sjukvård och medtech-branschen befinner sig i en historiskt avgörande punkt"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk sjukvård och medtech-branschen befinner sig i en historiskt avgörande punkt.

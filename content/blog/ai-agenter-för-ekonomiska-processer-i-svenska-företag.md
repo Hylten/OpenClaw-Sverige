@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för ekonomiska processer i svenska företag"
 meta_description: "En fördjupad genomgång av hur AI‑agenter och agentiska arbetsflöden kan effektivisera ekonomiska processer för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitalisering av ekonomifunktioner i små och medelstora företag har länge setts som ett långsiktigt mål, men utvecklingen av intelligenta AI‑agenter gör att denna typ av automatisering snabbt blir mer praktiskt genomförbar även för organisationer utan omfattande tekniska resurser. Samtidigt förändras förväntningarna inom svensk företagsledning och intern styrning. Ekonomifunktionen förväntas inte längre enbart hantera löpande administration, utan även bidra med kontinuerliga insikter, riskbedömningar och mer flexibla analysprocesser.

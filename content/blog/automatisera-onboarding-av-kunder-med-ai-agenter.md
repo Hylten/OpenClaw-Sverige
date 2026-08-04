@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-onb
 meta_title: "Automatisera onboarding av kunder med AI‑agenter"
 meta_description: "En strategisk genomlysning för långsiktiga förvaltare inom HNWI och Family Office"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En strategisk genomlysning för långsiktiga förvaltare inom HNWI och Family Office

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI för bostadsutvecklare och byggbolag i en tid av autonoma agentiska arbetsflöden"
 meta_description: "Digitaliseringen av svensk bygg- och fastighetsutveckling har nått en punkt där datamängderna växer snabbare än organisationernas förmåga"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen av svensk bygg- och fastighetsutveckling har nått en punkt där datamängderna växer snabbare än organisationernas förmåga att hantera dem.

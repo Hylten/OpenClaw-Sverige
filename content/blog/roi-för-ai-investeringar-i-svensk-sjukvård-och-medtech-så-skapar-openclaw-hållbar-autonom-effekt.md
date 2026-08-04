@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI-investeringar i svensk sjukvård och medtech: Så skapar OpenClaw hållbar autonom effekt"
 meta_description: "Svensk sjukvård och medtech befinner sig i ett strukturellt skifte där ökade kostnader, personalbrist, regulatoriska krav och fragmentera"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk sjukvård och medtech befinner sig i ett strukturellt skifte där ökade kostnader, personalbrist, regulatoriska krav och fragmenterade IT‑miljöer gör det nödvändigt att utvärdera varje investering utifrån konkret avkastning.

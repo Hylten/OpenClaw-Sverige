@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-ai-förändr
 meta_title: "Hur AI förändrar småföretagens vardag i Sverige"
 meta_description: "description: \"En djupt fördjupande analys av hur AI och agentiska arbetsflöden förändrar"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ---

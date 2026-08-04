@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för sociala medier i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur AI‑agenter och agentiska arbetsflöden kan effektivisera sociala medier‑hantering för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digital kommunikation förändras snabbt och sociala medier har blivit en central del av hur svenska företag etablerar närvaro, bemöter kunder och bygger långsiktiga relationer. Samtidigt ökar komplexiteten. Fler plattformar, fler kommunikationskanaler och en allt större mängd innehåll gör att arbetet med sociala medier ofta kräver mer tid än vad små och medelstora företag realistiskt kan avsätta.

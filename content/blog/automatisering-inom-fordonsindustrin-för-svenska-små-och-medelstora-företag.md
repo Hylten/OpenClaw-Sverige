@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-i
 meta_title: "Automatisering inom fordonsindustrin för svenska små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur automatisering och AI, inklusive agentiska arbetsflöden via OpenClaw, kan stärka konkurrenskraften i svensk fordonsindustri"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering har länge varit en central del av fordonsindustrins utveckling. Under de senaste åren har uppmärksamheten i allt högre grad riktats mot hur små och medelstora företag i Sverige kan dra nytta av avancerade digitala tekniker som artificiell intelligens, dataanalys och agentiska arbetsflöden. Det gäller inte enbart tillverkning och logistik, utan även organisationens interna processer och samarbetet mellan olika aktörer i värdekedjan.

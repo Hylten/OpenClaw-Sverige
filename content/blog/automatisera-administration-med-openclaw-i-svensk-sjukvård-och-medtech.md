@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-adm
 meta_title: "Automatisera administration med OpenClaw i svensk sjukvård och medtech"
 meta_description: "Svensk sjukvård genomgår en omfattande strukturell förändring där krav på ökad effektivitet, högre transparens och snabbare implementerin"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk sjukvård genomgår en omfattande strukturell förändring där krav på ökad effektivitet, högre transparens och snabbare implementering av medicinsk teknologi intensifieras.

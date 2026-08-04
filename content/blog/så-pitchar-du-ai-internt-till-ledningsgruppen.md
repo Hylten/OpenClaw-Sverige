@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-pitchar-du-a
 meta_title: "Så pitchar du AI internt till ledningsgruppen"
 meta_description: "En strategisk vägledning för långsiktigt värdeskapande"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En strategisk vägledning för långsiktigt värdeskapande

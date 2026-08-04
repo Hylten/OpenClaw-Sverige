@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-detaljh
 meta_title: "OpenClaw i detaljhandeln: Automatisering och agentiska arbetsflöden för svenska små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur OpenClaw kan effektivisera detaljhandeln i Sverige genom automatisering och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## OpenClaw och detaljhandelns förändrade förutsättningar

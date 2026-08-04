@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i svensk e‑handel med autonoma och lokala agentiska arbetsflöden"
 meta_description: "I svensk e‑handel förändras ledningens arbetsbörda i snabb takt"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I svensk e‑handel förändras ledningens arbetsbörda i snabb takt.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-i
 meta_title: "Automatisering i svensk industri med AI och agentiska arbetsflöden"
 meta_description: "En fördjupad genomgång av hur svenska små och mellanstora företag kan använda AI och agentiska arbetsflöden för att effektivisera produktion, kvalitetssäkring och industriell verksamhet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering är inte längre en fråga om enbart maskiner, robotceller eller traditionell produktionsoptimering. I dagens svenska industri har digitaliseringens nästa steg blivit ett centralt tema för företag i alla storlekar. Särskilt tydligt är detta hos små och mellanstora företag som behöver öka effektiviteten samtidigt som resurserna ofta är begränsade.

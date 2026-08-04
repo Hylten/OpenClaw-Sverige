@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i kommunikationsbyråer: så skapar Roials Alpha nästa generations agentiska arbetsflöden"
 meta_description: "Kommunikationsbranschen befinner sig i en av sina mest omfattande omställningar någonsin"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kommunikationsbranschen befinner sig i en av sina mest omfattande omställningar någonsin.

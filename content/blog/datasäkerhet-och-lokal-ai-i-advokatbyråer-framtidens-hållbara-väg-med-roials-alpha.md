@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI i Advokatbyråer: Framtidens hållbara väg med Roials Alpha"
 meta_description: "I den svenska juridiska sektorn pågår en snabb omvandling driven av digitalisering, ökade säkerhetskrav och höjda förväntningar på operat"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I den svenska juridiska sektorn pågår en snabb omvandling driven av digitalisering, ökade säkerhetskrav och höjda förväntningar på operativ effektivitet.

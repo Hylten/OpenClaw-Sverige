@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden som grund för modern konsultverksamhet"
 meta_description: "En fördjupad genomgång av hur agentiska arbetsflöden och AI-teknik från OpenClaw kan effektivisera svenska konsultföretag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen fortsätter att omforma konsultbranschen i Sverige. I takt med att organisationer efterfrågar snabbare beslutsfattande, minskad administration och ökad transparens, växer behovet av tekniska lösningar som kan avlasta och effektivisera verksamheten. Ett område som särskilt vinner mark är användningen av agentiska arbetsflöden, där olika systematiska och självständiga processer samverkar för att utföra återkommande arbetsuppgifter med hög grad av säkerhet och kvalitet.

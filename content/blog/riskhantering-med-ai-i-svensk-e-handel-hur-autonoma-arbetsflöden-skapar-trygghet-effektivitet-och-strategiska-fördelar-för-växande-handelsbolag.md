@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI i svensk e‑handel: Hur autonoma arbetsflöden skapar trygghet, effektivitet och strategiska fördelar för växande handelsbolag"
 meta_description: "Svensk e‑handel befinner sig i ett strukturellt skifte"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk e‑handel befinner sig i ett strukturellt skifte.

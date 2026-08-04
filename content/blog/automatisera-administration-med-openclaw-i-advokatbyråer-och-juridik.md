@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-adm
 meta_title: "Automatisera administration med OpenClaw i advokatbyråer och juridik"
 meta_description: "Digitaliseringen inom juridisk verksamhet har under lång tid rört sig framåt, men i ett försiktigt tempo. De senaste åren har dock utveck"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen inom juridisk verksamhet har under lång tid rört sig framåt, men i ett försiktigt tempo. De senaste åren har dock utvecklingen accelererat och skapat ett tydligt skifte i hur moderna advokatbyråer arbetar. Effektivitet, skalbarhet och riskkontroll har blivit centrala konkurrensfaktorer. Samtidigt har kraven på säkerhet, lokalt dataskydd och förtroende skärpts markant.

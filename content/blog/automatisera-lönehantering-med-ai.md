@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-lö
 meta_title: "Automatisera lönehantering med AI"
 meta_description: "Att automatisera lönehantering är inte längre en fråga om innovation, det är en fråga om driftssäkerhet och skalbarhet. I Sverige ser vi"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att automatisera lönehantering är inte längre en fråga om innovation, det är en fråga om driftssäkerhet och skalbarhet. I Sverige ser vi att allt fler bolag inom vård, omsorg och teknikdriven tjänsteproduktion börjar pressas av ökande krav på transparens, kortare ledtider och en allt mer fragmenterad arbetsstyrka.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-man-minskar-
 meta_title: "Hur man minskar overhead i svensk logistik och transport genom autonoma processer och agentiska arbetsflöden"
 meta_description: "Den svenska logistiksektorn befinner sig i ett skede av strukturell omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska logistiksektorn befinner sig i ett skede av strukturell omvandling.

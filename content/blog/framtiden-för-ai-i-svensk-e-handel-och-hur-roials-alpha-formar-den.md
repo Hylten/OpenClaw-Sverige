@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i Svensk E‑handel och Hur Roials Alpha Formar Den"
 meta_description: "Den svenska e‑handeln står inför ett av sina mest genomgripande teknikskiften sedan digitaliseringen tog fart"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska e‑handeln står inför ett av sina mest genomgripande teknikskiften sedan digitaliseringen tog fart.

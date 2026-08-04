@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i svenska redovisningsbyråer genom autonoma arbetsflöden"
 meta_description: "Att driva en redovisningsbyrå i Sverige innebär en kombination av högt tempo, regulatoriska krav, löpande kundstöd och samtidigt ett växa"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att driva en redovisningsbyrå i Sverige innebär en kombination av högt tempo, regulatoriska krav, löpande kundstöd och samtidigt ett växande behov av att effektivisera verksamheten.

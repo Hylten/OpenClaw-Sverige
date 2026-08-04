@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden som driver lönsamhet och strukturell effektivitet i svensk sjukvård och medtech"
 meta_description: "Agentiska arbetsflöden har på kort tid blivit en central komponent i digitalt avancerade verksamheter"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentiska arbetsflöden har på kort tid blivit en central komponent i digitalt avancerade verksamheter.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/sänk-företaget
 meta_title: "Sänk företagets elkostnader med smart AI"
 meta_description: "Att optimera energiförbrukningen har blivit en av de mest strategiskt viktiga frågorna för svenska företag, särskilt för verksamheter som"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att optimera energiförbrukningen har blivit en av de mest strategiskt viktiga frågorna för svenska företag, särskilt för verksamheter som värnar om långsiktig stabilitet och kapitalbevarande.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI i Svenska Redovisningsbyråer: Hur Roials Alpha Skapar Trygg, Autonom och Skalbar Kontroll"
 meta_description: "Svenska redovisningsbyråer befinner sig i en kraftfull omställning där riskhantering inte längre är en passiv kontrollfunktion, utan en k"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska redovisningsbyråer befinner sig i en kraftfull omställning där riskhantering inte längre är en passiv kontrollfunktion, utan en kontinuerlig och datadriven disciplin.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI‑investeringar i Advokatbyråer och Juridik: Så maximerar Roials Alpha värdet genom autonoma och agentiska arbetsflöden"
 meta_description: "Advokatbyråer befinner sig i ett strukturellt skifte"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Advokatbyråer befinner sig i ett strukturellt skifte.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-och-fra
 meta_title: "OpenClaw och framtiden för autonomt arbete i svenska företag"
 meta_description: "En fördjupad analys av hur OpenClaw och agentiska arbetsflöden förändrar möjligheterna för små och medelstora företag i Sverige att automatisera och effektivisera verksamheten"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen har under många år förskjutit gränserna för hur företag organiserar sitt arbete. I Sverige har små och medelstora företag ofta varit tidiga med att ta till sig ny teknik, men steget till full autonomi har hittills varit begränsat av komplexa system, höga kostnader och brist på expertis. Genombrott inom avancerad automatisering, i synnerhet lösningar baserade på agentiska arbetsflöden, håller nu på att förändra spelplanen i grunden.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/lokal-ai-drift-m
 meta_title: "Lokal AI drift mot molnbaserad AI"
 meta_description: "Svenska företag befinner sig i en tid där artificiell intelligens inte längre är ett val. Det är en nödvändig del av modern konkurrenskra"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## En strategisk jämförelse för svenska VD ar

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-i-svensk-logi
 meta_title: "AI i svensk logistik: Strategier för effektivisering i små och medelstora företag"
 meta_description: "En genomgripande och lugnt hållen genomgång av hur AI och agentiska arbetsflöden förändrar svensk logistik och ger små och medelstora företag nya verktyg för automatisering"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska logistiksektorn befinner sig i ett skede av gradvis men tydlig omvandling. Förändringen drivs inte främst av snabba tekniska skiften, utan av ett ökande behov av stabilitet, förutsägbarhet och digital motståndskraft. I denna utveckling har AI fått en särskilt framträdande roll. I synnerhet gäller detta små och medelstora företag, där resurserna ofta är begränsade men flexibilitetskraven höga.

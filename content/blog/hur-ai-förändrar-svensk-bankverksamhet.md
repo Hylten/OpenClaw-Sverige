@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-ai-förändr
 meta_title: "Hur AI förändrar svensk bankverksamhet"
 meta_description: "AI har gått från att vara en teknisk fotnot till att bli en strategisk kärnfråga inom svensk bankverksamhet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI har gått från att vara en teknisk fotnot till att bli en strategisk kärnfråga inom svensk bankverksamhet.

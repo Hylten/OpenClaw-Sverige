@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-i-svenska-tj�
 meta_title: "AI i svenska tjänsteföretag: strukturerad automatisering för hållbar effektivitet"
 meta_description: "En djupgående genomgång av hur svenska tjänsteföretag kan använda AI och agentiska arbetsflöden för att skapa hållbar automatisering och operativ stabilitet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Utvecklingen inom modern digital automatisering har under de senaste åren tagit betydande steg framåt. För svenska tjänsteföretag, både små och medelstora, har denna utveckling skapat en rad nya möjligheter. En central del i denna omställning är användningen av avancerade AI‑system som kan utföra arbetsuppgifter med precision, upprepningsbarhet och hög tillförlitlighet. Samtidigt efterfrågar svenska företag en realistisk och stabil användning av tekniken. Målet är inte att överge mänsklig kompetens, utan att komplettera den med automatiserade strukturer som ger långsiktigt värde.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i svensk logistik och transport: Hur Roials Alpha formar nästa generations konkurrenskraft"
 meta_description: "Svensk logistik och transport befinner sig i ett skifte där datadrivna beslut, autonoma arbetsflöden och avancerad AI inte längre är tekn"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk logistik och transport befinner sig i ett skifte där datadrivna beslut, autonoma arbetsflöden och avancerad AI inte längre är tekniska visioner utan operativa realiteter.

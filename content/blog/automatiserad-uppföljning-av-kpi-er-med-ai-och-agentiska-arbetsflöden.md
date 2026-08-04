@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserad-up
 meta_title: "Automatiserad uppföljning av KPI:er med AI och agentiska arbetsflöden"
 meta_description: "En fördjupad genomgång av hur svenska små och medelstora företag kan effektivisera sin KPI‑uppföljning genom automatisering och AI‑drivna agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att följa upp centrala nyckeltal har alltid varit en grundläggande del av styrningen i svenska organisationer. Oavsett bransch krävs en löpande förståelse för hur verksamheten utvecklas i relation till målsättningar och strategiska prioriteringar. I små och medelstora företag, där resurser ofta är begränsade och beslutsvägar korta, blir behovet av tydlig, pålitlig och regelbunden uppföljning särskilt betydelsefullt.

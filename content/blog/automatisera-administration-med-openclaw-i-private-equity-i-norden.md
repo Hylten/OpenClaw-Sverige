@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-adm
 meta_title: "Automatisera administration med OpenClaw i Private Equity i Norden"
 meta_description: "Private Equity i Norden befinner sig i en accelererande förändringsfas"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Private Equity i Norden befinner sig i en accelererande förändringsfas.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/bästa-stegen-f�
 meta_title: "Bästa stegen för implementering i bostadsutvecklare och byggbolag"
 meta_description: "Att implementera nya digitala strukturer, autonoma system och agentiska arbetsflöden inom bostadsutveckling och byggproduktion kräver en"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att implementera nya digitala strukturer, autonoma system och agentiska arbetsflöden inom bostadsutveckling och byggproduktion kräver en kombination av teknisk förståelse, organisatorisk disciplin och långsiktig strategisk planering.

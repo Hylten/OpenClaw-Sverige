@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 för svenska managementkonsulter och den autonoma fördelen med OpenClaw"
 meta_description: "Konkurrenskraften inom managementkonsultbranschen förändras snabbare än på flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Konkurrenskraften inom managementkonsultbranschen förändras snabbare än på flera decennier.

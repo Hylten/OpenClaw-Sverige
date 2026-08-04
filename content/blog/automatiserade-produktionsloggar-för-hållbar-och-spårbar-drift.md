@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserade-p
 meta_title: "Automatiserade produktionsloggar för hållbar och spårbar drift"
 meta_description: "En fördjupad genomgång av hur automatiserade produktionsloggar och AI-baserade arbetsflöden kan stärka svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserade produktionsloggar har under de senaste åren utvecklats från att vara en frivillig förbättring till att bli en central del av modern industridrift. För små och mellanstora företag i Sverige kan de spela en avgörande roll i att möta krav på spårbarhet, kvalitetssäkring, arbetsmiljö och effektivisering. Den digitala transformation som sker i svensk industri resulterar i allt mer sammanhängande informationsflöden, och det blir naturligt att låta produktionen generera sina loggar automatiskt i stället för att lita på manuella rutiner.

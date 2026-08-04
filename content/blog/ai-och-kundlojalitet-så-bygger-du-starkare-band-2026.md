@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-och-kundlojal
 meta_title: "AI och kundlojalitet: Så bygger du starkare band 2026"
 meta_description: "Kundlojalitet har aldrig varit en stabil grund att luta sig mot, särskilt inte i segment där transaktioner är komplexa och relationerna o"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## Inledning

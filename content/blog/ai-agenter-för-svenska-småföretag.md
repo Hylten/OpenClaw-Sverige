@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter och agentiska arbetsflöden för svenska småföretag"
 meta_description: "En djupgående analys av hur svenska småföretag kan använda AI‑agenter och agentiska arbetsflöden för att effektivisera verksamhet, sänka kostnader och stärka konkurrenskraften"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En fördjupad genomgång av möjligheter, risker och praktisk tillämpning i ett svenskt näringsliv i förändring

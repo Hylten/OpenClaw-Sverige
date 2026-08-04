@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserade-u
 meta_title: "Automatiserade utbildningsflöden för hållbar verksamhetsutveckling"
 meta_description: "En fördjupad genomgång av hur automatiserade utbildningsflöden och agentiska arbetsflöden kan effektivisera lärandeprocesser i svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserade utbildningsflöden har på kort tid blivit en central komponent i hur svenska små och mellanstora företag organiserar och genomför sin kompetensutveckling. I takt med att arbetslivet förändras, kravbilden skärps och kunskapsbehoven växer, ökar även behovet av mer sammanhållna, tillförlitliga och skalbara system för lärande internt. Traditionella utbildningsmodeller behöver ofta stöpas om för att passa en mer komplex och digitaliserad vardag.

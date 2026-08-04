@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI för Managementkonsulter: Hur Roials Alpha skapar trygg, autonom och skalbar styrning"
 meta_description: "Riskhantering har alltid varit kärnan i professionell managementrådgivning"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Riskhantering har alltid varit kärnan i professionell managementrådgivning.

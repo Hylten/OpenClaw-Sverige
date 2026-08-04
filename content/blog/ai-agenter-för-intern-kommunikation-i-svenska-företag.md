@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för intern kommunikation i svenska företag"
 meta_description: "En fördjupad analys av hur AI‑agenter och agentiska arbetsflöden kan stärka intern kommunikation i små och mellanstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En fördjupad genomgång av möjligheter, strukturer och agentiska arbetsflöden

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden i skolmiljö och deras betydelse för svenska verksamheter"
 meta_description: "En fördjupad analys av hur agentiska arbetsflöden i skolmiljö kan tillämpas av små och medelstora företag genom stöd från artificiell intelligens och OpenClaw"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentiska arbetsflöden i skolmiljö är ett begrepp som beskriver hur digitala, självständiga och regelstyrda processer kan avlasta personal, effektivisera administration och skapa mer tid för kärnverksamhet. I en skolkontext handlar detta ofta om att låta tekniska system initiera, genomföra och slutföra uppgifter efter tydliga instruktioner, utan att personalen behöver genomföra varje steg manuellt.

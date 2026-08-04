@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i Private Equity i Norden: Hur autonoma agentiska arbetsflöden omformar värdeskapandet"
 meta_description: "I Norden pågår just nu en genomgripande omvandling av private equity‑branschen"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I Norden pågår just nu en genomgripande omvandling av private equity‑branschen.

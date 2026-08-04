@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-in
 meta_title: "OpenClaw och framtiden för industriell automation i svenska företag"
 meta_description: "En fördjupad genomgång av hur OpenClaw och moderna agentiska arbetsflöden kan stärka industriell automation för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En fördjupad analys av möjligheterna för små och medelstora svenska företag

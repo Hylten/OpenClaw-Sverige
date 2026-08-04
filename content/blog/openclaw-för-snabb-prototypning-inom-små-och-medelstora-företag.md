@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-sn
 meta_title: "OpenClaw för snabb prototypning inom små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur OpenClaw kan stödja snabb prototypning och agentiska arbetsflöden i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitalisering och automatisering blir allt viktigare för att svenska små och medelstora företag ska kunna bibehålla konkurrenskraft och effektivitet. Kraven på att snabbt kunna utveckla nya funktioner, testa idéer, bygga interna verktyg och hantera ökande administrativ komplexitet har intensifierats. I denna utveckling uppstår en tydlig efterfrågan på verktyg som möjliggör snabb prototypning och flexibla lösningar utan att kräva omfattande utvecklingsresurser.

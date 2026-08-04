@@ -21,7 +21,7 @@ export interface MdPost {
 
 // Sätt till false när utkasten (draft: true) är granskade — då visas
 // bara validerade inlägg på sajten. Standard: bevara nuvarande beteende.
-export const SHOW_DRAFTS = true;
+export const SHOW_DRAFTS = false;
 
 const mdFiles = import.meta.glob('../content/blog/*.md', {
   query: '?raw',

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatiserade-a
 meta_title: "Automatiserade arbetsflöden i vårdsektorn för små och mellanstora aktörer"
 meta_description: "En omfattande genomgång av hur agentiska arbetsflöden och AI kan effektivisera administrativa och kliniska processer inom svensk vård"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering inom vårdsektorn har under lång tid utvecklats i en försiktig takt, ofta präglad av regulatoriska ramar, komplexa dataflöden och höga krav på säkerhet. Under senare år har små och mellanstora vårdverksamheter i Sverige börjat efterfråga tydligare och mer praktiska metoder för att effektivisera vardagliga uppgifter som traditionellt krävt omfattande manuellt arbete. Framväxten av agentiska arbetsflöden och avancerade AI‑system, inklusive plattformar som OpenClaw, har skapat nya förutsättningar för att stegvis införa automatisering utan att kompromissa med vårdkvalitet, integritet eller patientsäkerhet.

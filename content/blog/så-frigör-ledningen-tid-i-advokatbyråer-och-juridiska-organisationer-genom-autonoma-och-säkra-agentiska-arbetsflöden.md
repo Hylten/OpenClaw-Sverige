@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i advokatbyråer och juridiska organisationer genom autonoma och säkra agentiska arbetsflöden"
 meta_description: "Att frigöra ledningens tid är en av de mest avgörande faktorerna för att en modern advokatbyrå eller juridisk verksamhet ska kunna växa,"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att frigöra ledningens tid är en av de mest avgörande faktorerna för att en modern advokatbyrå eller juridisk verksamhet ska kunna växa, bibehålla sin kvalitet och samtidigt möta kraven från en marknad som blir alltmer digitaliserad och konkurrensutsatt.

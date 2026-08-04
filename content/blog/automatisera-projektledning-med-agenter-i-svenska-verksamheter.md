@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-pro
 meta_title: "Automatisera projektledning med agenter i svenska verksamheter"
 meta_description: "description: \"En fördjupad genomgång av hur svenska små och medelstora för"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ---

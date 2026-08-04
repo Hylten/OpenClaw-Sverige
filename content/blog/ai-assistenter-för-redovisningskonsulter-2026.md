@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-assistenter-f
 meta_title: "AI‑assistenter för redovisningskonsulter 2026"
 meta_description: "AI har redan brutit sönder den gamla redovisningsmodellen"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Roials‑Alpha och Roials Alpha

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/en-praktisk-guid
 meta_title: "En praktisk guide till datahantering och AI för svensk handel"
 meta_description: "En strategisk väg framåt med OpenClaw för långsiktiga ägare"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En strategisk väg framåt med OpenClaw för långsiktiga ägare

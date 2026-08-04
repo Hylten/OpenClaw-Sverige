@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-driven-markna
 meta_title: "AI‑driven marknadsföring för svenska små och mellanstora företag"
 meta_description: "En fördjupad och institutionellt hållen genomgång av hur AI‑driven marknadsföring och agentiska arbetsflöden kan effektivisera svenska små och mellanstora företags verksamhet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI‑driven marknadsföring håller på att omforma hur svenska företag planerar, genomför och utvärderar sina marknadsstrategier. I en tid där digitala kanaler växer snabbare än interna resurser har många små och mellanstora företag svårt att upprätthålla en stabil och systematisk marknadsföringsprocess. Saknade möjligheter till analys, tidsbrist och beroende av manuella rutiner begränsar ofta både räckvidd och resultat.

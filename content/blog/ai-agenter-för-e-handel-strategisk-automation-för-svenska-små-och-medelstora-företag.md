@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-för-
 meta_title: "AI‑agenter för e‑handel: Strategisk automation för svenska små och medelstora företag"
 meta_description: "En fördjupad, lågmäld och professionell genomgång av hur AI‑agenter och agentiska arbetsflöden kan effektivisera e‑handel för svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska e‑handeln har under flera år präglats av en stabil, men kravfylld, utveckling. Konsumenternas förväntningar på snabbhet, tillgänglighet, tydlighet och precision har ökat i takt med att konkurrensen intensifierats. För många små och medelstora företag innebär detta att manuella processer inte längre räcker till för att möta behovet av skala, kvalitet och kostnadseffektivitet.

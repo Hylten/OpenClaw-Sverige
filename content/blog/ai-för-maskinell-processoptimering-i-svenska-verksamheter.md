@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-maskinel
 meta_title: "AI för maskinell processoptimering i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden stödjer små och medelstora företag i Sverige med maskinell processoptimering"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att arbeta med maskinell processoptimering innebär för många svenska verksamheter att steg för steg skapa mer förutsägbara, tillförlitliga och resurssnåla flöden. Under lång tid har detta i första hand hanterats med traditionella styrsystem, manuella rutiner och specialiserad ingenjörskompetens. I dag förändras förutsättningarna genom utvecklingen av avancerade algoritmer, datadrivna strukturer och agentiska arbetsflöden som kan ta över en stor del av det som tidigare krävt många manuella beslut.

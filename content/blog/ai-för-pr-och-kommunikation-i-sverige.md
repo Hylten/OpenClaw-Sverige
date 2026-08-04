@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-pr-och-k
 meta_title: "AI för PR och kommunikation i Sverige"
 meta_description: "AI kommunikation Sverige har rört sig bort från hypefasen. I dag handlar det inte om att experimentera planlöst utan om att införa system"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI kommunikation Sverige har rört sig bort från hypefasen. I dag handlar det inte om att experimentera planlöst utan om att införa system som verkligen avlastar organisationer som arbetar under tidspress, regulatoriska krav och återkommande förvärv eller avknoppningar.

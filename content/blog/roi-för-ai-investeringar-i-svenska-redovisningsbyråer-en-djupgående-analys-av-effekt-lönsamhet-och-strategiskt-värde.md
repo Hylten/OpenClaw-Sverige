@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI-investeringar i Svenska Redovisningsbyråer: En Djupgående Analys av Effekt, Lönsamhet och Strategiskt Värde"
 meta_description: "Svenska redovisningsbyråer står inför ett strukturellt skifte där arbetsflöden, kundförväntningar och konkurrenssituationen förändras sna"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska redovisningsbyråer står inför ett strukturellt skifte där arbetsflöden, kundförväntningar och konkurrenssituationen förändras snabbt.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-smartare
 meta_title: "AI för smartare inköp i svenska små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden från OpenClaw kan effektivisera inköpsprocesser i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att skapa en mer förutsägbar, hållbar och transparent inköpsfunktion är en av de mest betydelsefulla utmaningarna för svenska små och medelstora företag. Många organisationer strävar efter att förbättra sitt beslutsunderlag, få bättre kontroll över sina leverantörer och reducera tidskrävande manuellt arbete. I denna kontext har AI blivit en allt viktigare komponent. Med lösningar som bygger på agentiska arbetsflöden, där smarta automatiserade system koordinerar inköpsprocessens olika steg, blir det möjligt att uppnå en stabilare och mer datadriven inköpsfunktion.

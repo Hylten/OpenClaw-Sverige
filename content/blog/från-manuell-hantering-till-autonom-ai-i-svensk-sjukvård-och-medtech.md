@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i svensk sjukvård och medtech"
 meta_description: "Svensk hälso- och sjukvård genomgår en strukturell förändring där kraven på effektivitet, patientsäkerhet och informationsspårbarhet ökar"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk hälso- och sjukvård genomgår en strukturell förändring där kraven på effektivitet, patientsäkerhet och informationsspårbarhet ökar snabbare än traditionella arbetsflöden kan hantera.

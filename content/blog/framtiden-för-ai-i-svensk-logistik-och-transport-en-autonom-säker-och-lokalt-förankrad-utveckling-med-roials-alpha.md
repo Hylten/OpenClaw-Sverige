@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i Svensk Logistik och Transport: En Autonom, Säker och Lokalt Förankrad Utveckling med Roials Alpha"
 meta_description: "Svensk logistik befinner sig i ett av sina mest omvälvande skeden sedan digitaliseringens början"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk logistik befinner sig i ett av sina mest omvälvande skeden sedan digitaliseringens början.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-adm
 meta_title: "Automatisera administration med OpenClaw i managementkonsultbolag"
 meta_description: "Att effektivisera administrativa processer har blivit en avgörande strategisk fråga för svenska managementkonsulter"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att effektivisera administrativa processer har blivit en avgörande strategisk fråga för svenska managementkonsulter.

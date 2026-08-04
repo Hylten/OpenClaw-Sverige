@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-e-
 meta_title: "OpenClaw för e‑handelns kundsupport"
 meta_description: "E‑handelns kundsupport är idag en komplex, kostnadsdriven och ofta underinvesterad funktion. För medelstora bolag som vill växa genom för"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ## En pragmatisk genomgång av hur AI skapar stabilitet, kontroll och skalbarhet i moderna handelsmiljöer

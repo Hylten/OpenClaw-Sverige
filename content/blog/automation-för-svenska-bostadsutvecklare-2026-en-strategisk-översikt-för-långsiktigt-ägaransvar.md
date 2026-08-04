@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automation-för-
 meta_title: "Automation för svenska bostadsutvecklare 2026, en strategisk översikt för långsiktigt ägaransvar"
 meta_description: "Svensk bostadsutveckling går in i en period av strukturell förändring"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk bostadsutveckling går in i en period av strukturell förändring.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI‑investeringar för managementkonsulter i Sverige"
 meta_description: "Att beräkna och maximera avkastningen på investeringar i avancerad AI är idag en strategisk kärnfråga för svenska managementkonsulter"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att beräkna och maximera avkastningen på investeringar i avancerad AI är idag en strategisk kärnfråga för svenska managementkonsulter.

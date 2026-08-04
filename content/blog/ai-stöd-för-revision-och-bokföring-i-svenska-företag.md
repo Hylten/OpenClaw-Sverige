@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-stöd-för-re
 meta_title: "AI‑stöd för revision och bokföring i svenska företag"
 meta_description: "En fördjupad analys av hur AI‑baserade arbetsflöden och automatisering kan stödja revision och bokföring för små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen har på kort tid förändrat förutsättningarna för hur svenska företag hanterar bokföring, löpande redovisning och revision. Från att tidigare ha varit manuella och personalintensiva processer ses nu en stegvis förflyttning mot automatisering, algoritmisk analys och självgående agentiska arbetsflöden som kan integreras i befintliga ekonomisystem. Denna utveckling är särskilt aktuell för små och medelstora företag, där resurserna ofta är begränsade och där administrativa processer kan ta oproportionerligt mycket tid och skapa risk för fel.

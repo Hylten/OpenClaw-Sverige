@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i bostadsutvecklare och byggbolag genom autonoma arbetsflöden"
 meta_description: "I svenska bostadsutvecklare och byggbolag har ledningar under många år levt med ett växande operativt tryck"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I svenska bostadsutvecklare och byggbolag har ledningar under många år levt med ett växande operativt tryck.

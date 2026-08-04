@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-kun
 meta_title: "Automatisera kunders supportärenden under nätter"
 meta_description: "Att bygga en långsiktig och stabil förvaltningsstruktur för digitala tillgångar kräver en lika genomtänkt strategi för kundinteraktion. I"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En strategisk OpenClaw guide för OpenClaw Sverige

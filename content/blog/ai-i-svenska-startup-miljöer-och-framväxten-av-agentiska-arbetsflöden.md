@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-i-svenska-sta
 meta_title: "AI i svenska startup‑miljöer och framväxten av agentiska arbetsflöden"
 meta_description: "En fördjupad analys av hur AI och agentiska arbetsflöden används av svenska startup‑miljöer för att skapa effektivisering och automatisering"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska startup‑sektorn kännetecknas av höga kompetensnivåer, starkt teknikfokus och en tradition av strukturerad innovationsutveckling. Under de senaste åren har en tydlig förskjutning skett från traditionella digitaliseringsinitiativ till mer avancerade tillämpningar av artificiell intelligens. Detta gäller inte enbart stora teknikbolag, utan i lika hög grad små och mellanstora företag som nu aktivt söker lösningar för att automatisera, effektivisera och skala sina verksamheter utan att belasta sina organisationer med alltför stora personalstyrkor.

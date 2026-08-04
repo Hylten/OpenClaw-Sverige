@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 i svensk tillverkningsindustri: Strategier, teknologier och autonoma arbetsflöden som formar framtiden"
 meta_description: "Svensk tillverkningsindustri befinner sig i en av sina mest omvälvande perioder på flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk tillverkningsindustri befinner sig i en av sina mest omvälvande perioder på flera decennier.

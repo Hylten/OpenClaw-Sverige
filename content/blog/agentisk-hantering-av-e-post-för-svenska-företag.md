@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentisk-hanteri
 meta_title: "Agentisk hantering av e‑post för svenska företag"
 meta_description: "En fördjupad genomgång av hur agentiska arbetsflöden och AI kan användas för att effektivisera och stabilisera e‑posthantering i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 E‑post har under flera decennier varit en av de mest centrala kommunikationskanalerna för svenska företag. Trots detta är e‑posthantering fortfarande en av de processer som tar störst tid, kräver mest manuella insatser och ofta skapar störst organisatorisk friktion. I takt med att företagens totala mängd digital kommunikation ökar blir det allt tydligare att traditionella manuella modeller inte räcker till.

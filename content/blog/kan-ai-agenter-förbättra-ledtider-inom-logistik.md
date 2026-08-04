@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/kan-ai-agenter-f
 meta_title: "Kan AI‑agenter förbättra ledtider inom logistik"
 meta_description: "Ledtider har blivit den mest kritiska konkurrensparametern i modern logistik"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 OpenClaw fallstudie

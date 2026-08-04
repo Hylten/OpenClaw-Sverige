@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-rap
 meta_title: "Automatisera rapportgenerering med moderna agentiska arbetsflöden"
 meta_description: "En fördjupad genomgång av hur svenska små och medelstora företag kan automatisera rapportgenerering med hjälp av OpenClaw och moderna agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatiserad rapportgenerering har på kort tid gått från att betraktas som ett framtidsområde till att bli en nödvändig del av många svenska organisationers digitala infrastruktur. För små och medelstora företag innebär detta en möjlighet att avlasta administrativt arbete, minska beroendet av manuella rutiner och skapa en mer sammanhållen informationsmiljö. I takt med att datamängderna växer och beslutstempo ökar blir även förväntningarna högre på att rapporter ska vara korrekta, dagsaktuella och anpassade till mottagarens behov.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 i Svensk E‑handel: Autonomi, M&A och Lokala Beslutsmotorer från Roials Alpha"
 meta_description: "Den svenska e‑handeln går in i 2026 med ett fundamentalt skifte i hur konkurrens skapas, mäts och försvaras"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska e‑handeln går in i 2026 med ett fundamentalt skifte i hur konkurrens skapas, mäts och försvaras.

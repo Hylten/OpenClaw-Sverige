@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/vilka-processer-
 meta_title: "Vilka processer bör du automatisera med AI först"
 meta_description: "En vägledning för långsiktig förvaltning och beslutsro för HNWI och Family Offices"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En vägledning för långsiktig förvaltning och beslutsro för HNWI och Family Offices

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-driven-produk
 meta_title: "AI‑driven produktutveckling för svenska små och medelstora företag"
 meta_description: "En fördjupad analys av hur AI‑driven produktutveckling och agentiska arbetsflöden hjälper svenska små och medelstora företag att automatisera och effektivisera sin innovationsprocess"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 AI‑driven produktutveckling har under de senaste åren gått från att vara en framtidsvision till att bli ett etablerat verktyg för verklig affärsnytta. För många små och medelstora företag i Sverige innebär utvecklingen en möjlighet att effektivisera arbetsflöden, korta ledtider, förbättra kvaliteten i beslut och på ett mer systematiskt sätt ta sig an innovationsprocessen. Tekniken bygger inte enbart på maskininlärning och automatisering i traditionell mening, utan på mer avancerade agentiska arbetsflöden där flera AI‑komponenter samspelar och driver utvecklingscykeln framåt.

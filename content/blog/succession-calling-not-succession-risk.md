@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/succession-calli
 meta_title: "Succession as Covenant, Not Contingency"
 meta_description: "A principal-level examination of generational transfer, succession conviction, and the moral architecture of Christian stewardship within industrial families"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Succession collapses when treated as risk.

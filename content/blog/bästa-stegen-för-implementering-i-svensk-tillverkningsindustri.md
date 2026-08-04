@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/bästa-stegen-f�
 meta_title: "Bästa stegen för implementering i svensk tillverkningsindustri"
 meta_description: "Att införa nya digitala system i svensk tillverkningsindustri har historiskt sett varit en process präglad av försiktighet"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att införa nya digitala system i svensk tillverkningsindustri har historiskt sett varit en process präglad av försiktighet.

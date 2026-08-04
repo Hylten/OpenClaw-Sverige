@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i svensk e‑handel: En strategisk vägledning för nästa tillväxtfas"
 meta_description: "Under två decennier har branschen drivits av effektiv logistik, breddat sortiment och en konsumentmarknad som snabbt anammat digitala köp"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk e‑handel står i en historisk brytpunkt.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisering-i
 meta_title: "Automatisering i livsmedelsindustrin: En fördjupad genomgång av möjligheter för mindre svenska företag"
 meta_description: "En ingående och lugnt hållen analys av hur AI och OpenClaw kan stödja små och medelstora aktörer i livsmedelsindustrin med automatisering och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Automatisering inom livsmedelsindustrin har länge förknippats med stora aktörer som har haft resurser att investera i avancerad teknik och omfattande integrationsprojekt. Under de senaste åren har utvecklingen dock förskjutits mot mer tillgängliga och modulära lösningar, vilket öppnar helt nya möjligheter för små och medelstora svenska livsmedelsföretag. Digitaliseringens framsteg gör att även verksamheter med begränsade budgetar kan dra nytta av skalbara system, datadrivna beslut och kontinuerligt förbättrade arbetsflöden.

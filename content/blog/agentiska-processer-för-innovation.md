@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-proces
 meta_title: "Agentiska processer för innovation i svenska verksamheter"
 meta_description: "En fördjupad genomgång av hur agentiska processer och agentiska arbetsflöden kan främja innovation och automatisering i små och medelstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Innovation har länge betraktats som en central drivkraft för konkurrenskraft i svenska små och mellanstora företag. Under de senaste åren har teknikskiftet inom artificiell intelligens introducerat nya möjligheter för att utveckla och förfina arbetssätt, inte minst genom användningen av agentiska processer och strukturerade agentiska arbetsflöden. Dessa system erbjuder företag en möjlighet att automatisera komplexa uppgifter, integrera dataflöden och skapa nya former av operativ effektivitet.

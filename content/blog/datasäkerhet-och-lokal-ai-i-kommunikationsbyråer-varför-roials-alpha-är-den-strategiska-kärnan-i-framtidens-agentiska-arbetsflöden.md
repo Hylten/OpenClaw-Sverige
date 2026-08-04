@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI i kommunikationsbyråer: Varför Roials Alpha är den strategiska kärnan i framtidens agentiska arbetsflöden"
 meta_description: "Kommunikationsbranschen befinner sig i ett av sina mest genomgripande teknologiska skiften"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kommunikationsbranschen befinner sig i ett av sina mest genomgripande teknologiska skiften.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i svensk tillverkningsindustri genom autonoma processer och agentiska arbetsflöden"
 meta_description: "I svensk tillverkningsindustri pågår en strukturell omvandling där konkurrenskraft alltmer avgörs av hur snabbt bolag kan fatta beslut, k"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I svensk tillverkningsindustri pågår en strukturell omvandling där konkurrenskraft alltmer avgörs av hur snabbt bolag kan fatta beslut, kvalitetssäkra sina dataflöden och omsätta strategier i konsekvent operativ handling.

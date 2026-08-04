@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i svensk sjukvård och medtech: En strukturell omvandling ledd av autonoma lösningar från Roials Alpha"
 meta_description: "Den svenska sjukvården genomgår en av sina mest genomgripande förändringar sedan införandet av nationell digital journalföring"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska sjukvården genomgår en av sina mest genomgripande förändringar sedan införandet av nationell digital journalföring.

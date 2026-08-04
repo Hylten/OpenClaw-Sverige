@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-i-offen
 meta_title: "OpenClaw i offentlig sektor och dess roll för svenska små och medelstora företag"
 meta_description: "En fördjupad genomgång av hur OpenClaw och agentiska arbetsflöden kan stödja automation och effektivisering i offentlig sektor och hos små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska digitaliseringsutvecklingen har under senare år tagit tydliga steg framåt, inte minst genom en allt mer normaliserad användning av avancerad AI. Samtidigt står såväl offentliga aktörer som små och medelstora företag inför återkommande utmaningar. Resursbegränsningar, krav på ökad transparens, behovet av stabila arbetsrutiner och ett växande tryck på att leverera snabbare och mer tillgänglig service skapar en miljö där digital automation blir en central komponent.

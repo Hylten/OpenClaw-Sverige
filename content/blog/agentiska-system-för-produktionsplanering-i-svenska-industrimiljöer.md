@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-system
 meta_title: "Agentiska system för produktionsplanering i svenska industrimiljöer"
 meta_description: "En fördjupad analys av hur agentiska arbetsflöden och artificiell intelligens kan stödja produktionsplanering i små och mellanstora svenska företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Produktionsplanering i små och mellanstora företag utgör en av de mest komplexa och resurskrävande delarna av det operativa arbetet. Många industriella aktörer hanterar dagligen föränderliga orderflöden, bristande materialsynkronisering, över- eller underbelastade maskiner och svårigheter att förutse störningar i kedjan. Samtidigt förväntas verksamheten upprätthålla konkurrenskraft, leveransprecision och kostnadseffektivitet.

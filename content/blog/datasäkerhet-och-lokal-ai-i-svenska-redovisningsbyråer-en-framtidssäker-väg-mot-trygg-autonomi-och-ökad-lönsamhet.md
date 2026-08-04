@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI i svenska redovisningsbyråer: En framtidssäker väg mot trygg autonomi och ökad lönsamhet"
 meta_description: "Datasäkerhet i svenska redovisningsbyråer förändras snabbt"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Datasäkerhet i svenska redovisningsbyråer förändras snabbt.

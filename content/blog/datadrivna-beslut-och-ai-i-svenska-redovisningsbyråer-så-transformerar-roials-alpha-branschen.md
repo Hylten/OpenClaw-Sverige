@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i Svenska Redovisningsbyråer: Så transformerar Roials Alpha branschen"
 meta_description: "Svenska redovisningsbyråer står inför en strukturell förändring där datadrivna beslut, autonoma system och avancerad AI blir kärnan i fra"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svenska redovisningsbyråer står inför en strukturell förändring där datadrivna beslut, autonoma system och avancerad AI blir kärnan i framtidens konkurrenskraft.

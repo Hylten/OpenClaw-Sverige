@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-minskar-man-
 meta_title: "Så minskar man overhead i managementkonsultverksamhet: En djupgående analys med fokus på autonoma arbetssätt och trygg lokal kompetens"
 meta_description: "Managementkonsultbranschen befinner sig i ett strukturellt skifte"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Managementkonsultbranschen befinner sig i ett strukturellt skifte.

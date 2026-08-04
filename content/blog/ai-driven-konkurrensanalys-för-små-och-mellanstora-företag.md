@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-driven-konkur
 meta_title: "AI‑driven konkurrensanalys för små och mellanstora företag"
 meta_description: "description: \"En fördjupad och metodisk genomgång av hur AI‑driven konkurrensa"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 ---

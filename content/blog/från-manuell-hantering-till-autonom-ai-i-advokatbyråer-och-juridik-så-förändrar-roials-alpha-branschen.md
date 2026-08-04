@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/från-manuell-ha
 meta_title: "Från manuell hantering till autonom AI i advokatbyråer och juridik: Så förändrar Roials Alpha branschen"
 meta_description: "Den svenska juridiska sektorn befinner sig mitt i en strukturell omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska juridiska sektorn befinner sig mitt i en strukturell omvandling.

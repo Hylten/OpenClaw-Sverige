@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/roi-för-ai-inve
 meta_title: "ROI för AI‑investeringar i svensk e‑handel: Så maximerar OpenClaw värdet genom autonoma och lokalt anpassade agentiska arbetsflöden"
 meta_description: "Den svenska e‑handeln befinner sig i ett läge där kostnadspress, ökad konkurrens och snabb teknologisk utveckling sammanfaller"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska e‑handeln befinner sig i ett läge där kostnadspress, ökad konkurrens och snabb teknologisk utveckling sammanfaller.

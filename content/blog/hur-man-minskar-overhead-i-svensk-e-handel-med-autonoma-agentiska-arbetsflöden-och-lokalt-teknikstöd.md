@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-man-minskar-
 meta_title: "Hur man minskar overhead i svensk e‑handel med autonoma agentiska arbetsflöden och lokalt teknikstöd"
 meta_description: "Att minska overhead i svensk e‑handel har blivit en strategisk grundfråga för alla bolag som vill stärka sina marginaler, öka sin uthålli"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att minska overhead i svensk e‑handel har blivit en strategisk grundfråga för alla bolag som vill stärka sina marginaler, öka sin uthållighet och förbereda sig för en mer automatiserad ekonomisk framtid.

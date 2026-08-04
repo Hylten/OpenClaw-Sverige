@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-för-energief
 meta_title: "AI för energieffektivisering i små och medelstora företag"
 meta_description: "En djupgående genomgång av hur AI och agentiska arbetsflöden kan användas för energieffektivisering i svenska små och medelstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Energieffektivisering har under lång tid varit en central fråga för svenska verksamheter, inte minst inom små och medelstora företag som ofta påverkas särskilt tydligt av ökade energikostnader och skärpta regelverk. I takt med att nya teknologiska lösningar får fäste i näringslivet öppnas möjligheter för mer systematiska och automatiserade arbetssätt som tidigare varit svåra att uppnå utan betydande resurser.

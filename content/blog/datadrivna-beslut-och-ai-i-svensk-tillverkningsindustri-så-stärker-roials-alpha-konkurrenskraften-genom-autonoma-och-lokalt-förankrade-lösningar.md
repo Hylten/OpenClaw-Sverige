@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslu
 meta_title: "Datadrivna beslut och AI i svensk tillverkningsindustri: Så stärker Roials Alpha konkurrenskraften genom autonoma och lokalt förankrade lösningar"
 meta_description: "Den svenska tillverkningsindustrin befinner sig i ett av sina mest omvälvande skeden på flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska tillverkningsindustrin befinner sig i ett av sina mest omvälvande skeden på flera decennier.

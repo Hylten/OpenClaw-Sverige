@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-f�
 meta_title: "OpenClaw för företagare – en grundläggande introduktion"
 meta_description: "En fördjupad genomgång av hur OpenClaw kan stödja svenska små och mellanstora företag med automatisering och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen i svenska företag fortsätter att fördjupas och breddas, inte som en hastig trend, utan som en långsiktig omställning där tekniska plattformar integreras i vardagliga processer. I denna utveckling har AI vuxit fram som ett område med särskilt hög relevans, inte minst för små och mellanstora företag som söker strukturerade arbetssätt för att reducera manuella moment och öka driftsäkerheten i sina interna flöden.

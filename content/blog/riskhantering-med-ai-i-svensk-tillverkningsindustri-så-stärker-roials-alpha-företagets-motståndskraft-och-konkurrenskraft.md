@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/riskhantering-me
 meta_title: "Riskhantering med AI i svensk tillverkningsindustri: Så stärker Roials Alpha företagets motståndskraft och konkurrenskraft"
 meta_description: "Den svenska tillverkningsindustrin genomgår en av sina mest genomgripande förändringsperioder på flera decennier"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska tillverkningsindustrin genomgår en av sina mest genomgripande förändringsperioder på flera decennier.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-i-skogsindust
 meta_title: "AI i skogsindustrin: Automatisering och agentiska arbetsflöden för svenska små och medelstora företag"
 meta_description: "En djupgående analys av hur AI och agentiska arbetsflöden kan stärka skogsindustrins små och medelstora företag genom effektivisering, datadrivna beslut och automatisering"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska skogsindustrin befinner sig i ett teknologiskt skifte där digitaliseringens tredje fas, den intelligenta automatiseringen, håller på att etableras som ett nytt normaltillstånd. För små och medelstora företag inom skogsbruk, skogstjänster, virkeslogistik och träförädling innebär detta en möjlighet att höja precision, produktivitet och uthållighet i sina verksamheter utan att behöva göra omfattande investeringar i komplexa system eller specialiserad IT-infrastruktur.

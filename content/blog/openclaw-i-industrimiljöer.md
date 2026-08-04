@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-i-indus
 meta_title: "OpenClaw i industrimiljöer: Automatisering för små och medelstora företag"
 meta_description: "En fördjupad analys av hur OpenClaw stärker automatisering, datastruktur och agentiska arbetsflöden i svenska industrimiljöer"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I svenska industrimiljöer pågår en omfattande omställning där digitalisering, strukturerad databehandling och automatiserade processer spelar en allt större roll. Många små och medelstora företag befinner sig i en situation där de behöver öka sin effektivitet, förbättra sin kvalitetssäkring och samtidigt behålla en rimlig kostnadsnivå. I denna utveckling har AI-baserade system blivit ett tydligt stöd, särskilt när dessa system är utformade för att vara begripliga, flexibla och anpassningsbara.

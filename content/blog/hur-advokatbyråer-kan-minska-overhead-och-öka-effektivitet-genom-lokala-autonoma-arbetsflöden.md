@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-advokatbyrå
 meta_title: "Hur advokatbyråer kan minska overhead och öka effektivitet genom lokala autonoma arbetsflöden"
 meta_description: "Att minimera overhead i advokatbyråer har blivit en central fråga i en bransch där marginaler pressas, kompetenskraven ökar och klientern"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att minimera overhead i advokatbyråer har blivit en central fråga i en bransch där marginaler pressas, kompetenskraven ökar och klienternas förväntningar skiftar från traditionell rådgivning till snabb, skalbar och tekniskt understödd problemlösning.

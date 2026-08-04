@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/använd-ai-för-
 meta_title: "Använd AI för att granska legala dokument och avtal"
 meta_description: "En strategi för långsiktig förvaltning inom OpenClaw Sveriges ekosystem"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En strategi för långsiktig förvaltning inom OpenClaw Sveriges ekosystem

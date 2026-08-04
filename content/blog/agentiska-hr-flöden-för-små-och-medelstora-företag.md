@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-hr-fl�
 meta_title: "Agentiska HR‑flöden för svenska verksamheter"
 meta_description: "En fördjupande genomgång av hur agentiska arbetsflöden kan stärka HR‑funktioner i små och medelstora företag genom AI‑driven automatisering"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En fördjupning i metodik, tillämpning och organisatoriskt värde

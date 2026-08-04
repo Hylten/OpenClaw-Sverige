@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 inom Svensk Logistik och Transport: Hur Roials Alpha Driver Autonomi, Effektivitet och Strategisk Sammanhållning"
 meta_description: "Svensk logistik och transport går in i 2026 med betydande strukturella skiften"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk logistik och transport går in i 2026 med betydande strukturella skiften.

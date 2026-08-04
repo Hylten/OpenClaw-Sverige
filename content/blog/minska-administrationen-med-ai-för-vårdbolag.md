@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/minska-administr
 meta_title: "Minska administrationen med AI för vårdbolag"
 meta_description: "Att driva ett vårdbolag i Sverige innebär en vardag fylld av krav, regulatoriska förändringar och en administrativ tyngd som växer snabba"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att driva ett vårdbolag i Sverige innebär en vardag fylld av krav, regulatoriska förändringar och en administrativ tyngd som växer snabbare än intäkterna. Många midsize aktörer befinner sig i en situation där marginalerna pressas av ökad rapporteringsbörda, fragmenterade journalsystem och en personalstyrka som ägnar mer tid åt formulär än åt patienter.

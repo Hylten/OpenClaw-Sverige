@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-mycket-tid-s
 meta_title: "Hur mycket tid sparar en AI‑agent i veckan"
 meta_description: "I svenska småföretag är tiden ofta den mest underskattade tillgången"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 En strategisk analys för svenska småföretag

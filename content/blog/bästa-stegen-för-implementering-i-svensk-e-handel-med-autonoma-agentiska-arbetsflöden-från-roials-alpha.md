@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/bästa-stegen-f�
 meta_title: "Bästa stegen för implementering i svensk e‑handel med autonoma agentiska arbetsflöden från Roials Alpha"
 meta_description: "Svensk e‑handel befinner sig i ett skede av strukturell omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk e‑handel befinner sig i ett skede av strukturell omvandling.

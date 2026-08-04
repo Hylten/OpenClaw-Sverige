@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-agenter-som-d
 meta_title: "AI‑agenter som digitala kollegor i svenska företag"
 meta_description: "En fördjupad analys av hur AI‑agenter och agentiska arbetsflöden fungerar som digitala kollegor och skapar strukturerad automatisering för små och mellanstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 I takt med att digitaliseringens tempo fortsätter att öka befinner sig allt fler små och mellanstora företag i Sverige i en situation där resursbrist och komplexa administrativa processer riskerar att bromsa utvecklingen. Krav på snabbare beslutsfattande, ökad datakvalitet och en mer kostnadseffektiv organisation ställer press på ledningar och medarbetare. I detta landskap växer intresset för AI‑agenter och agentiska arbetsflöden fram som en stabil och pålitlig form av automatisering. Inte som ett spekulativt tekniksprång, utan som en konkret och pragmatisk resurs i vardagen.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden som driver lönsamhet för bostadsutvecklare och byggbolag"
 meta_description: "Inom svensk bygg- och bostadsutvecklingssektor pågår ett av de snabbaste teknikskiftena i modern tid"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Inom svensk bygg- och bostadsutvecklingssektor pågår ett av de snabbaste teknikskiftena i modern tid.

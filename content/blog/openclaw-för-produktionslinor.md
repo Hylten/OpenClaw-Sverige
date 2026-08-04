@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/openclaw-för-pr
 meta_title: "OpenClaw för produktionslinor: En fördjupad genomgång av automatisering för svenska industriföretag"
 meta_description: "En omfattande genomgång av hur OpenClaw och agentiska arbetsflöden kan effektivisera produktionslinor hos små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Digitaliseringen inom svensk industri har under de senaste åren genomgått en betydande förskjutning. Från tidigare manuellt centrerade processer till alltmer datadrivna och automatiserade flöden har behovet av stabila, anpassningsbara och skalbara system vuxit. Många små och medelstora företag står inför en konkret utmaning: att modernisera sina produktionslinor utan att förlora driftstabilitet, utan att generera onödig komplexitet och utan att genomföra teknikinvesteringar som riskerar att bli svårhanterliga över tid.

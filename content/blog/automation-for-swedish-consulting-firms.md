@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automation-for-s
 meta_title: "Automation for Swedish Consulting Firms"
 meta_description: "A strategic guide to OpenClaw for consultants in Sweden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 A strategic guide to OpenClaw for consultants in Sweden

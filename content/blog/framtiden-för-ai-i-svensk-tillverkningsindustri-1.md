@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-för-a
 meta_title: "Framtiden för AI i svensk tillverkningsindustri"
 meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden omformar svensk tillverkningsindustri, med särskilt fokus på små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska tillverkningsindustrin befinner sig i en period av gradvis och strukturerad omvandling. Denna förändring drivs av ett växande behov av automatisering, högre precision, snabbare produktionscykler och mer hållbara processer. Samtidigt upplever många företag, särskilt små och mellanstora aktörer, en allt större press att följa med i utvecklingen för att inte tappa konkurrenskraft. I detta sammanhang växer intresset för artificiell intelligens som ett verktyg för både effektivisering och strategisk förnyelse.

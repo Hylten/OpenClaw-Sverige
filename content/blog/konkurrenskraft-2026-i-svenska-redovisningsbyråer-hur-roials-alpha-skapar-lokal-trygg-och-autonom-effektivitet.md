@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 i Svenska Redovisningsbyråer: Hur Roials Alpha Skapar Lokal, Trygg och Autonom Effektivitet"
 meta_description: "Den svenska redovisningsbranschen går in i en period av ovanligt snabb omvandling"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska redovisningsbranschen går in i en period av ovanligt snabb omvandling.

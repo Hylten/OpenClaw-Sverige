@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datasäkerhet-oc
 meta_title: "Datasäkerhet och lokal AI i svensk logistik och transport"
 meta_description: "Inom svensk logistik och transport förändras förutsättningarna snabbt"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Inom svensk logistik och transport förändras förutsättningarna snabbt.

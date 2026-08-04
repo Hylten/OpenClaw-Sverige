@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/hur-kommunikatio
 meta_title: "Hur kommunikationsbyråer kan minska sin overhead och öka lönsamheten genom autonoma agentiska arbetsflöden"
 meta_description: "Kommunikationsbranschen befinner sig i ett strukturellt skifte"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Kommunikationsbranschen befinner sig i ett strukturellt skifte.

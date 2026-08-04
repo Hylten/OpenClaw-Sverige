@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "Agentiska arbetsflöden för forskning inom svenska små och mellanstora företag"
 meta_description: "En fördjupad genomgång av hur agentiska arbetsflöden och AI kan stärka forskningsprocesser i svenska små och mellanstora företag"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Att bedriva forskning inom små och mellanstora företag i Sverige innebär ofta en balansgång mellan resurser, tid, kompetens och långsiktig strategisk utveckling. Många av dessa företag arbetar i komplexa miljöer där kontinuerlig kunskapsinhämtning och snabb problemlösning är nödvändiga för att upprätthålla konkurrenskraft. Samtidigt saknar de ofta de resurser som större företag har tillgång till, såsom dedikerade forskningsavdelningar, omfattande datateam eller avancerade tekniska plattformar.

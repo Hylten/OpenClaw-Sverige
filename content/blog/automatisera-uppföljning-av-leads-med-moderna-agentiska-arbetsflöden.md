@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-upp
 meta_title: "Automatisera uppföljning av leads med moderna agentiska arbetsflöden"
 meta_description: "En fördjupad genomgång av hur svenska företag kan automatisera lead-uppföljning med AI och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Effektiv uppföljning av leads är en av de mest avgörande processerna för små och mellanstora företag i Sverige. Trots detta är hanteringen av inkommande intresseförfrågningar, formulär, telefonsamtal och mötesbokningar ofta präglad av manuella rutiner, informationsglapp och en hög administrativ belastning. För många organisationer leder detta till att värdefulla affärsmöjligheter går förlorade.

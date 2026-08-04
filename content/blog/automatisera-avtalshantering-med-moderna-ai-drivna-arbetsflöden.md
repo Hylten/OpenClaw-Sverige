@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/automatisera-avt
 meta_title: "Automatisera avtalshantering med moderna AI‑drivna arbetsflöden"
 meta_description: "En fördjupad genomgång av hur svenska företag kan effektivisera och säkra sina avtal genom AI och agentiska arbetsflöden"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Avtal är en grundläggande del av alla verksamheter, oavsett bransch eller storlek. I små och medelstora svenska företag blir hanteringen av dessa dokument ofta en tidskrävande och administrativt komplex process. Många organisationer upplever att avtal ligger utspridda i mappar, mejltrådar eller förråd av äldre dokumentversioner. Detta skapar inte bara onödig friktion utan kan även innebära risker kopplade till efterlevnad, förnyelser som missas eller otillräcklig insyn i avtalsvillkor.

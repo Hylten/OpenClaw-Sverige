@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentbaserad-fak
 meta_title: "Agentbaserad fakturering för moderna svenska verksamheter"
 meta_description: "En fördjupad analys av hur agentbaserad fakturering och agentiska arbetsflöden kan effektivisera ekonomiprocesser i små och medelstora företag i Sverige"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Agentbaserad fakturering innebär att faktureringsprocessen hanteras av automatiserade digitala agenter som självständigt kan tolka information, vidta åtgärder och initiera beslut inom fördefinierade ramar. För svenska små och medelstora företag är detta en möjlighet att ersätta manuella och tidskrävande moment med stabila, pålitliga och skalbara digitala rutiner.

@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/konkurrenskraft-
 meta_title: "Konkurrenskraft 2026 för Bostadsutvecklare och Byggbolag: Så skapas framtidens marknadsposition med autonoma agentiska arbetsflöden från Roials Alpha"
 meta_description: "Den svenska bostads- och byggsektorn befinner sig inför ett avgörande strukturskifte år 2026"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Den svenska bostads- och byggsektorn befinner sig inför ett avgörande strukturskifte år 2026.

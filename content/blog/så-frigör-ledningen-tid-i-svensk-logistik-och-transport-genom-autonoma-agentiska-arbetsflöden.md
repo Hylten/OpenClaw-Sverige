@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/så-frigör-ledn
 meta_title: "Så frigör ledningen tid i svensk logistik och transport genom autonoma agentiska arbetsflöden"
 meta_description: "Svensk logistik och transport står inför en paradox"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Svensk logistik och transport står inför en paradox.

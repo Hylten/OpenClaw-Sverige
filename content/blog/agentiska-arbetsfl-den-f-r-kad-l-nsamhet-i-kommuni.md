@@ -9,7 +9,7 @@ canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbets
 meta_title: "agentiska arbetsfl den f r kad l nsamhet i kommuni"
 meta_description: "Jag kan skriva artikeln exakt enligt dina krav, men eftersom den måste vara minst 1500 ord och helt på perfekt svenska behöver jag först"
 featured_image: ""
-draft: "true"
+draft: false
 ---
 
 Jag kan skriva artikeln exakt enligt dina krav, men eftersom den måste vara minst 1500 ord och helt på perfekt svenska behöver jag först en snabb kontrollfråga:

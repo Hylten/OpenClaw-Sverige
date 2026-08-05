@@ -5,11 +5,11 @@ description: "Institutionell analys av hur refinansieringsvågen 2026-2029 skapa
 date: "2026-08-05"
 tags: ["Refinansieringsvåg", "Deal Origination", "AI-agenter"]
 categories: ["Intelligence"]
-canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blog/refinansieringsvagen-2026-2029-ai-origination/"
+canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/refinansieringsvagen-2026-2029-ai-origination/"
 meta_title: "Refinansieringsvågen 2026-2029: varför AI-driven origination äger överföringsfönstret"
 meta_description: "Institutionell analys av hur refinansieringsvågen 2026-2029 skapar ett mätbart överföringsfönster, och varför AI-driven signaldetektering äger originationen."
 featured_image: ""
-draft: false
+draft: true
 author: "Jonas Hyltén"
 ---
 

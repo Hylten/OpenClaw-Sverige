@@ -43,7 +43,7 @@ Driften är API-anrop och modellkostnad per utförd uppgift. Uppföljningen är 
 
 Driftkostnaden är förvånansvärt låg. Ett API-anrop som utför en strukturerad uppgift kostar några ören till några kronor. En agent som hanterar femtio uppgifter om dagen kan drivas för några tusenlappar i månaden.
 
-Uppföljningen är den kostnad folk glömmer. En agent utan kontroll skapar fel och fel kostar mer än timmarna sparade. Räkna med 10 till 20 procent av den sparade tiden i granskning, åtminstone i början.
+Uppföljningen är den kostnad folk glömmer. En agent utan kontroll skapar fel och fel kostar mer än timmarna sparade. Räkna med 10 till 20 procent av den sparade tiden i granskning som en tumregel, åtminstone i början.
 
 ## Brytpunkten
 

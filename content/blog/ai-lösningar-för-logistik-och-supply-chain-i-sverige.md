@@ -74,7 +74,7 @@ Ramverket integreras i:
 
 ---
 
-Under 2025–2026 har användningen av AI i svensk logistik gått från pilotprojekt till real drift.
+Under 2025-2026 har användningen av AI i svensk logistik gått från pilotprojekt till real drift.
 
 Tre tillämpningar syns tydligast.
 

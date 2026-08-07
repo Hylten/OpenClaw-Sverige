@@ -104,7 +104,6 @@ Nedan följer centrala steg i ett typiskt arbetsflöde för managementkonsulter:
 Agenter samlar in underlag från definierade källor och strukturerar informationen.
 
 2. Analytisk bearbetning Materialet analyseras, kategoriseras och kontrolleras för kvalitet och relevans.
-
 3. Generering av arbetsmaterial
 Rapportutkast, beslutsunderlag, presentationsstrukturer och sammanfattningar skapas helt autonomt.
 

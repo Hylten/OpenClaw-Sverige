@@ -26,7 +26,7 @@ Hur minskar man den utan att försämra kvalitet, säkerhet eller regelefterlevn
 
 Hur kan ett byggbolag eller en bostadsutvecklare bibehålla kontroll och trygghet samtidigt som administration, rapportering och samordning automatiseras.
 
-Och hur kan lokalt förankrad teknisk autonomi – i form av avancerade agentiska arbetsflöden – skapa en stabil grund för skalbarhet och förvärv, där varje del av organisationen förstärks istället för att belastas.
+Och hur kan lokalt förankrad teknisk autonomi - i form av avancerade agentiska arbetsflöden - skapa en stabil grund för skalbarhet och förvärv, där varje del av organisationen förstärks istället för att belastas.
 
 Denna artikel går igenom strukturerade, datadrivna och operationellt beprövade metoder för att minska overhead i bostadsutvecklings‑ och byggsektorn, med fokus på hur Roials Alpha fungerar som en lokal och trygg katalysator för autonom effektivisering och M&A‑stöd.
 
@@ -48,7 +48,7 @@ Resultatet blir att ledningsnivå, projektkontor och administrativa team belasta
 
 ## Varför traditionell effektivisering inte längre räcker
 
-Historiska metoder för att minska overhead – outsourcad administration, standardiserade mallar, lean‑processer – har gett viss effekt.
+Historiska metoder för att minska overhead - outsourcad administration, standardiserade mallar, lean‑processer - har gett viss effekt.
 
 Men bygg- och bostadsutveckling är en bransch där variation är en del av grundförutsättningen.
 

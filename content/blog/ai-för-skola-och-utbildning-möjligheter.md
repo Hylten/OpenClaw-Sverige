@@ -224,7 +224,7 @@ Det skapar trygghet både för personal och för huvudman.
 
 Tekniken förändras snabbt men verksamhetens behov ligger kvar. Leverantörer som klarar kontinuerlig anpassning och leverans är mer värdefulla än de som fokuserar på snabba lanseringar.
 
-## Slutsats
+## Sammanfattning
 
 AI utbildning Sverige är inne i ett skifte från vision till operativ nytta. Den verkliga styrkan ligger inte i avancerade modeller utan i hur de används för att avlasta lärare, stabilisera organisationer och skapa förutsättningar för kvalitet som håller även under press.
 

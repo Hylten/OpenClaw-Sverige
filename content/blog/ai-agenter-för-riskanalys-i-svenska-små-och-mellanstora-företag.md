@@ -14,7 +14,7 @@ draft: false
 
 Riskhantering utgör en central del av styrningen i alla företag, oavsett storlek. För små och mellanstora företag i Sverige har den historiskt varit både tidskrävande och resursintensiv. Kraven från kunder, leverantörer, banker och myndigheter ökar, samtidigt som många verksamheter saknar egna analytiker eller interna specialistfunktioner. I denna situation framträder en teknologisk utveckling som på kort tid förändrar förutsättningarna: AI‑agenter och strukturerade agentiska arbetsflöden.
 
-Denna artikel beskriver hur dessa system kan implementeras i praktiken, hur de fungerar och vilka fördelar de kan ge. Fokus ligger på företag i intervallet 5–200 anställda, där behovet av effektivisering är stort men resurserna ofta begränsade. Artikeln bygger på ett svenskt, institutionellt och professionellt tonläge utan onödig teknisk eller kommersiell retorik.
+Denna artikel beskriver hur dessa system kan implementeras i praktiken, hur de fungerar och vilka fördelar de kan ge. Fokus ligger på företag i intervallet 5-200 anställda, där behovet av effektivisering är stort men resurserna ofta begränsade. Artikeln bygger på ett svenskt, institutionellt och professionellt tonläge utan onödig teknisk eller kommersiell retorik.
 
 ---
 

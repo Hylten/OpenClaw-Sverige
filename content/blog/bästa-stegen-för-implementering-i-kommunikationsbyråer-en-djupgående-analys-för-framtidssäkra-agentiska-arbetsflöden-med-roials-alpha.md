@@ -222,7 +222,7 @@ Detta gör att systemet successivt blir mer effektivt och mer anpassat till byr�
 
 Resultatet blir en stabil och framtidssäkrad processarkitektur.
 
-## Steg 10: M&A-perspektivet – hur autonoma arbetsflöden ökar byråns värde
+## Steg 10: M&A-perspektivet - hur autonoma arbetsflöden ökar byråns värde
 
 Kommunikationsbyråer som implementerar autonoma processer ökar sitt marknadsvärde.
 

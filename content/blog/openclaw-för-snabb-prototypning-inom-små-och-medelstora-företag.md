@@ -38,7 +38,7 @@ I takt med att fler verksamheter vill arbeta mer datadrivet och värdera interna
 
 OpenClaw erbjuder ett sätt att bygga strukturerade agentiska arbetsflöden, där olika steg automatiseras och kan samverka. Ramverket används för att skapa modulariserade lösningar där funktioner kan kombineras, justeras eller bytas ut utan att den övergripande arbetsprocessen störs.
 
-Detta gör det möjligt att bygga första versioner av interna verktyg på relativt kort tid. När organisationen har identifierat ett behov – exempelvis för att hantera kunddata, automatisera dokumentation eller analysera inkommande ärenden – kan en prototyp byggas genom att:
+Detta gör det möjligt att bygga första versioner av interna verktyg på relativt kort tid. När organisationen har identifierat ett behov - exempelvis för att hantera kunddata, automatisera dokumentation eller analysera inkommande ärenden - kan en prototyp byggas genom att:
 
 - definiera arbetsflödets steg
 - beskriva hur olika komponenter ska kommunicera

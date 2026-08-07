@@ -14,7 +14,7 @@ draft: false
 
 Avtal är en grundläggande del av alla verksamheter, oavsett bransch eller storlek. I små och medelstora svenska företag blir hanteringen av dessa dokument ofta en tidskrävande och administrativt komplex process. Många organisationer upplever att avtal ligger utspridda i mappar, mejltrådar eller förråd av äldre dokumentversioner. Detta skapar inte bara onödig friktion utan kan även innebära risker kopplade till efterlevnad, förnyelser som missas eller otillräcklig insyn i avtalsvillkor.
 
-Under de senaste åren har utvecklingen inom AI skapat möjligheter att radikalt förbättra dessa arbetsprocesser. Med hjälp av agentiska arbetsflöden – där självkörande digitala agenter metodiskt hanterar olika steg i avtalsflödet – kan företag både minska risken för fel och frigöra tid för mer kvalificerat arbete. Plattformar som OpenClaw har gjort denna typ av automatisering tillgänglig för företag utan avancerade tekniska resurser.
+Under de senaste åren har utvecklingen inom AI skapat möjligheter att radikalt förbättra dessa arbetsprocesser. Med hjälp av agentiska arbetsflöden - där självkörande digitala agenter metodiskt hanterar olika steg i avtalsflödet - kan företag både minska risken för fel och frigöra tid för mer kvalificerat arbete. Plattformar som OpenClaw har gjort denna typ av automatisering tillgänglig för företag utan avancerade tekniska resurser.
 
 Den här artikeln går igenom hur automatiserad avtalshantering fungerar, vilka steg i processen som lämpar sig bäst för AI, hur agentiska arbetsflöden struktureras och vilka konkreta fördelar som svenska verksamheter kan uppnå.
 
@@ -32,7 +32,7 @@ Många företag har under lång tid arbetat med manuella eller halvmanuella proc
 
 Problemställningen uppstår när dokumentvolymen ökar och beroendet av manuell hantering gör processen både långsam och svår att kontrollera. Risken för fel blir större, och organisationen får svårt att upprätthålla en enhetlig standard.
 
-Det är mot denna bakgrund som automatisering – speciellt med hjälp av AI – får en allt mer central roll i avtalshantering. När tekniken kan utföra arbetsmoment som tidigare krävde mänsklig noggrannhet, uppstår möjligheten att skapa mer robusta, spårbara och transparenta processer.
+Det är mot denna bakgrund som automatisering - speciellt med hjälp av AI - får en allt mer central roll i avtalshantering. När tekniken kan utföra arbetsmoment som tidigare krävde mänsklig noggrannhet, uppstår möjligheten att skapa mer robusta, spårbara och transparenta processer.
 
 ---
 

@@ -256,7 +256,7 @@ Det ger ökad kapacitet utan ökad resursförbrukning.
 
 En realistisk ROI‑plan brukar följa tre faser.
 
-### Fas 1: Omedelbara effekter (0–3 månader)
+### Fas 1: Omedelbara effekter (0-3 månader)
 
 - Minskad administration
 - Snabbare dokumentation
@@ -265,7 +265,7 @@ En realistisk ROI‑plan brukar följa tre faser.
 
 Här syns de första konkreta vinsterna.
 
-### Fas 2: Operationell stabilisering (3–12 månader)
+### Fas 2: Operationell stabilisering (3-12 månader)
 
 - Förbättrad kvalitet
 - Minskad personalbelastning

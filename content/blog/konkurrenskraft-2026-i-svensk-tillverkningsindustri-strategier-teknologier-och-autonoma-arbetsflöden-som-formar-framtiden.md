@@ -101,7 +101,7 @@ Detta gör kompetensförskjutningen hanterbar, inte hindrande.
 
 ## Leveranskedjorna 2026: flexibilitet som överlevnadsfråga
 
-Under perioden 2020–2025 blev leveranskedjor plötsligt volatila system.
+Under perioden 2020-2025 blev leveranskedjor plötsligt volatila system.
 
 Det som tidigare var optimering för kostnad blev istället optimering för kontinuitet.
 

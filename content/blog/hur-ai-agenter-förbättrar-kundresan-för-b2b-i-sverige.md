@@ -168,7 +168,6 @@ Förtroende skapar stabil tillväxt.
 Det finns tre steg som fungerar för både större företag och mindre ägarledda strukturer.
 
 1. Kartlägg befintlig kundresa och identifiera var AI‑agenter ger störst effekt.
-
 2. Implementera små agentkedjor i OpenClaw som förbättrar data, kommunikation eller analys.
 
 3. Utöka långsamt och metodiskt, med fokus på stabilitet och kontroll.

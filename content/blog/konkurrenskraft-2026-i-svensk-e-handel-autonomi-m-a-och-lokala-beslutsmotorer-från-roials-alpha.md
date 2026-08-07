@@ -78,7 +78,7 @@ Detta gör att företaget frigör operativt utrymme som annars skulle vara bunde
 
 ### 2. Lokal kontroll av data och processer
 
-En av de starkaste trenderna under 2025–2026 är att svenska e‑handelsbolag i allt högre grad kräver att deras data stannar i Sverige.
+En av de starkaste trenderna under 2025-2026 är att svenska e‑handelsbolag i allt högre grad kräver att deras data stannar i Sverige.
 
 Detta drivs av:
 

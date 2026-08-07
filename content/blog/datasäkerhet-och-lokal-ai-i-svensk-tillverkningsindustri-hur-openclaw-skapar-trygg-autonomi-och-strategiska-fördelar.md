@@ -37,7 +37,6 @@ När datan både avslöjar nycklar till effektivisering och samtidigt innehålle
 Svenska industriföretag står inför tre tydliga krav.
 
 1. De måste kunna köra avancerade AI‑modeller lokalt, utan att affärskritisk information lämnar den egna infrastrukturen.
-
 2. De måste kunna automatisera inte bara enstaka steg, utan hela arbetsflöden, för att realisera vinster som tidigare krävde manuell koordinering, planering och uppföljning.
 
 3. De måste kunna göra detta i en miljö där konkurrenskraft och cybersäkerhet förstärker varandra.
@@ -59,7 +58,6 @@ Det handlar om att maximera värde genom att lyfta datan utan att exponera den.
 När företag implementerar molnbaserad AI uppstår ofta två problem.
 
 1. Datan måste flyttas ut ur den kontrollerade miljön, vilket för vissa företag är otänkbart av både juridiska och konkurrensmässiga skäl.
-
 2. Molnbaserade modeller skapar en långsiktig inlåsning där leverantören äger utvecklingstakten.
 
 Lokal AI vänder på hela logiken.

@@ -86,7 +86,7 @@ Det kan handla om:
 
 - Löpande kvalitetskontroll av material mot varumärkesmanualer.
 
-När dessa arbetsflöden körs lokalt – på hårdvara under byråns egen kontroll eller via svensk drift – uppstår en rad fördelar som publika AI‑tjänster inte kan matcha.
+När dessa arbetsflöden körs lokalt - på hårdvara under byråns egen kontroll eller via svensk drift - uppstår en rad fördelar som publika AI‑tjänster inte kan matcha.
 
 Fördelar som:
 
@@ -257,7 +257,6 @@ Det skapar en mer stabil affärsmodell och en starkare ekonomisk struktur.
 Kommunikationsbyråernas framgång de kommande åren kommer att avgöras av två faktorer:
 
 1. Hur väl de kontrollerar sina data.
-
 2. Hur snabbt och effektivt de kan automatisera sina interna flöden.
 
 Publika AI‑tjänster kan erbjuda snabbhet, men endast lokala lösningar kan erbjuda kontroll.

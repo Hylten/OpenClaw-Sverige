@@ -1,12 +1,12 @@
 ---
-title: "Datadrivna beslut och AI i managementkonsultbranschen – så driver Roials Alpha nästa generations effektivitet"
+title: "Datadrivna beslut och AI i managementkonsultbranschen - så driver Roials Alpha nästa generations effektivitet"
 slug: "datadrivna-beslut-och-ai-i-managementkonsultbranschen-så-driver-roials-alpha-nästa-generations-effektivitet"
 description: "Datadrivna beslut har blivit en av de mest avgörande konkurrensfaktorerna för svenska företag"
 date: "2026-02-13"
 tags: []
 categories: ["AI-agenter"]
 canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/datadrivna-beslut-och-ai-i-managementkonsultbranschen-så-driver-roials-alpha-nästa-generations-effektivitet"
-meta_title: "Datadrivna beslut och AI i managementkonsultbranschen – så driver Roials Alpha nästa generations effektivitet"
+meta_title: "Datadrivna beslut och AI i managementkonsultbranschen - så driver Roials Alpha nästa generations effektivitet"
 meta_description: "Datadrivna beslut har blivit en av de mest avgörande konkurrensfaktorerna för svenska företag"
 featured_image: ""
 draft: false
@@ -74,7 +74,7 @@ Det är här Roials Alpha positionerar sig.
 
 Företaget kombinerar lokal marknadsförståelse med avancerade AI-lösningar, och bygger system som både ledning och operativa team kan använda i vardagen.
 
-## Agentiska arbetsflöden – nästa steg efter traditionell automatisering
+## Agentiska arbetsflöden - nästa steg efter traditionell automatisering
 
 Automatisering har länge varit målet för verksamheter som vill effektivisera processer.
 
@@ -126,7 +126,7 @@ AI-system kräver inte traditionellt underhåll, men de behöver övervakning oc
 
 OpenClaw erbjuder därför långsiktig rådgivning och finjusteringar baserat på ny data.
 
-## AI och M&A – en ny era för företagsförvärv
+## AI och M&A - en ny era för företagsförvärv
 
 Ett av de områden där datadrivna beslut och AI gör störst skillnad är inom M&A.
 

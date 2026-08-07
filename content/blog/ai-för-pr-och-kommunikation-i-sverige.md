@@ -222,7 +222,7 @@ Tekniken går från generell assistans till specialiserade arbetsroller. Det fö
 
 
 
-## Slutsats
+## Sammanfattning
 
 AI i svensk PR och kommunikation utvecklas snabbt, men inte på ett spektakulärt sätt. Det sker genom vardagliga förbättringar av processer som tidigare varit för långsamma, för manuella och för sårbara.
 

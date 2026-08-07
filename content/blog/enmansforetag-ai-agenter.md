@@ -85,7 +85,7 @@ Med AI‑agenter går det att sammanfatta hundratals sidor, skapa marknadsbilder
 
 Nedan följer ett exempel på hur en svensk egenföretagare använder OpenClaw‑inspirerade arbetsflöden för att effektivisera sin vardag.
 
-### 07.30 – Morgonrapport
+### 07.30 - Morgonrapport
 
 En rapport levereras automatiskt med:
 
@@ -94,7 +94,7 @@ En rapport levereras automatiskt med:
 - ekonomisk status från bokföringssystemet
 - rekommendationer för dagens fokusområden
 
-### 10.00 – Försäljningsunderlag färdigt
+### 10.00 - Försäljningsunderlag färdigt
 
 Försäljningsagenten presenterar:
 
@@ -104,7 +104,7 @@ Försäljningsagenten presenterar:
 
 Du läser igenom och trycker godkänn.
 
-### 13.00 – Kundprojekt stött av AI
+### 13.00 - Kundprojekt stött av AI
 
 AI hjälper dig med:
 
@@ -115,7 +115,7 @@ AI hjälper dig med:
 
 Det innebär att ett projekt som brukade ta fem timmar nu kanske tar två.
 
-### 17.30 – Dagens sammanfattning
+### 17.30 - Dagens sammanfattning
 
 En agent skickar en kvällsrapport som innehåller:
 
@@ -135,12 +135,12 @@ Priserna för AI‑agenter varierar beroende på plattform, användning och data
 
 Typisk tidsbesparing för en enskild firma med tjänstefokus:
 
-- administration: 5–10 timmar per vecka
-- försäljning och prospektering: 3–6 timmar
-- kundservice: 2–4 timmar
-- research: 3–8 timmar
+- administration: 5-10 timmar per vecka
+- försäljning och prospektering: 3-6 timmar
+- kundservice: 2-4 timmar
+- research: 3-8 timmar
 
-Totalt: 15–28 timmar per vecka beroende på typ av företag.
+Totalt: 15-28 timmar per vecka beroende på typ av företag.
 
 ### Kostnad
 
@@ -254,7 +254,7 @@ Det är denna kontinuerliga förbättring som gör att soloprenörer når krafti
 
 ---
 
-## Slutsats
+## Sammanfattning
 
 AI‑agenter har gjort det möjligt att driva effektivare företag utan att anställa. För svenska soloprenörer och enskilda firmor är detta kanske det största lyftet på flera decennier. Genom att automatisera rätt delar av verksamheten kan du frigöra tid, öka din försäljning och minska stressen, samtidigt som du levererar ännu bättre till dina kunder.
 

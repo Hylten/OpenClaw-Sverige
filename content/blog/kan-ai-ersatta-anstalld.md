@@ -44,7 +44,7 @@ En AI-agent kan tränas att utföra detta med hög precision, dygnet runt och ut
 
 ### Praktiskt exempel från OpenClaw erfarenhet
 
-Flera kunder använder AI för att hantera kundsupport på första linjen. Det innebär att AI sorterar och klassar ärenden, ger standardiserade svar och skickar vidare endast de frågor som kräver mänsklig behandling. Resultatet är att företagets personal slipper 60–80 procent av de enklaste förfrågningarna och kan ägna sig åt mer värdeskapande arbete.
+Flera kunder använder AI för att hantera kundsupport på första linjen. Det innebär att AI sorterar och klassar ärenden, ger standardiserade svar och skickar vidare endast de frågor som kräver mänsklig behandling. Resultatet är att företagets personal slipper 60-80 procent av de enklaste förfrågningarna och kan ägna sig åt mer värdeskapande arbete.
 
 ## Repetitiva arbetsflöden med fasta regler
 
@@ -150,11 +150,11 @@ Total kostnad: cirka 48 000 kronor per månad
 
 Ett typiskt upplägg för småföretag (baserat på OpenClaws erfarenhet):
 
-- Grundsystem: 3 000–7 000 kronor per månad
-- Anpassning och underhåll: 1 000–4 000 kronor per månad
-- API-kostnader: 200–900 kronor per månad
+- Grundsystem: 3 000-7 000 kronor per månad
+- Anpassning och underhåll: 1 000-4 000 kronor per månad
+- API-kostnader: 200-900 kronor per månad
 
-Total kostnad: 4 200–11 900 kronor per månad
+Total kostnad: 4 200-11 900 kronor per månad
 
 ## Vad siffrorna betyder i praktiken
 

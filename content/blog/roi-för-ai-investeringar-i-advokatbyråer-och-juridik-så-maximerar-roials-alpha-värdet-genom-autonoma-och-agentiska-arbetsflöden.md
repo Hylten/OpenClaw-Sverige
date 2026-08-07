@@ -179,7 +179,7 @@ Med autonoma arbetsflöden i OpenClaw kan systemet:
 - lyfta fram juridiskt relevanta anomalier
 
 Tidsbesparing: upp till 65 procent
-Kvalitetshöjning: 30–50 procent Riskreduktion: signifikant mätbar genom identifierade klausuler och avvikelser
+Kvalitetshöjning: 30-50 procent Riskreduktion: signifikant mätbar genom identifierade klausuler och avvikelser
 
 ROI: mycket hög redan vid den första transaktionen.
 
@@ -192,7 +192,7 @@ För arbetsflöden inom kommersiella avtal kan OpenClaw:
 - skapa struktur för förhandling
 - logga argument och motargument
 
-Tidsbesparing: 40–70 procent Förbättrad konsekvens: cirka 90 procent
+Tidsbesparing: 40-70 procent Förbättrad konsekvens: cirka 90 procent
 ROI: tydligt mätbar efter bara några veckor.
 
 ### Scenario 3: Processförberedelse

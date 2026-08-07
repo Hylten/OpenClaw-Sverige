@@ -137,7 +137,6 @@ Agentlagret består av tre typer:
 De analyserar, skriver, beräknar och organiserar.
 
 2. Kontrollagenter De granskar, validerar och godkänner.
-
 3. Policyagenter De ser till att allt följer regler och interna processer.
 
 ### Skikt 3. Orkestreringsmotorn

@@ -189,7 +189,6 @@ Det här är impossible mode för manuella operationer.
 Det finns tre fundamentala orsaker.
 
 1. Agenter förstår kontext, inte bara triggers.
-
 2. Agenter hanterar komplexitet, inte bara flöden.
 
 3. Agenter optimerar i realtid, inte i batch.

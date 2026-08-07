@@ -189,31 +189,31 @@ När autonoma arbetsflöden implementeras på ett nordiskt anpassat sätt kan le
 
 För många PE‑ägda bolag är resultaten mätbara inom veckor snarare än månader.
 
-### CFO: 25–40 procents tidsreduktion
+### CFO: 25-40 procents tidsreduktion
 
 Finansiella team får mindre manuell datakvalitetssäkring och fler automatiserade rapporter.
 
 Även kassaflödesanalys och scenarioarbete blir snabbare och mer systematiskt.
 
-### COO: 20–35 procents effektiviseringsvinst
+### COO: 20-35 procents effektiviseringsvinst
 
 Drift, nyckeltalsuppföljning, operativa risker och processoptimering kan övervakas kontinuerligt.
 
 Det frigör tid för strategiska operativa initiativ.
 
-### CEO: 10–20 timmar per månad i ren beslutsstödsvinst
+### CEO: 10-20 timmar per månad i ren beslutsstödsvinst
 
 Scenarioanalys, strategiutvärdering och operativ koordinering blir mindre administrativt.
 
 Det gör att CEO kan fokusera på externa relationer, ledarskap och tillväxt.
 
-### M&A‑team: 30–50 procents tidsvinst i analysfasen
+### M&A‑team: 30-50 procents tidsvinst i analysfasen
 
 Screening, initial due diligence och marknadsanalys automatiseras i stor utsträckning.
 
 Det gör att teamen kan fokusera på kvalitativa insikter och förhandlingar i stället för att sammanställa data.
 
-## Varför detta är särskilt viktigt för nordiska PE‑portföljer 2024–2028
+## Varför detta är särskilt viktigt för nordiska PE‑portföljer 2024-2028
 
 De kommande åren kommer värdeskapande i Norden att drivas av faktorer som kräver ett nytt sätt att arbeta.
 

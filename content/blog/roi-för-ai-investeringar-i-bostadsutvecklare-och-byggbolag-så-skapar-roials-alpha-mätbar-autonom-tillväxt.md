@@ -22,11 +22,11 @@ Nu befinner sig branschen i den tredje vågen, där autonoma och strategiska sys
 
 Denna artikel analyserar i detalj hur AI skapar avkastning i bygg- och bostadsutvecklingssektorn, varför traditionella digitala verktyg når sina begränsningar, samt hur Roials Alpha fungerar som ett tryggt, lokalt och självständigt AI-lager som genererar mätbar ROI i både projektverksamhet och M&A-strategier.
 
-Syftet är att ge en konkret och ekonomiskt förankrad förståelse för hur AI-investeringar betalar sig – och vilka aktörer som bäst kan realisera värdet.
+Syftet är att ge en konkret och ekonomiskt förankrad förståelse för hur AI-investeringar betalar sig - och vilka aktörer som bäst kan realisera värdet.
 
 ---
 
-## ROI är inte tekniken – ROI är den strukturella förändringen
+## ROI är inte tekniken - ROI är den strukturella förändringen
 
 Den största missuppfattningen i branschen är att AI-investeringar primärt handlar om programvara.
 
@@ -44,7 +44,7 @@ All avkastning är därför direkt kopplad till hur väl AI integreras i kärnfl
 
 Det är här agentiska arbetsflöden får sin tyngd.
 
-När AI inte bara analyserar utan även genomför uppgifter, hanterar iterationer och föreslår nästa steg – då uppstår autonoma processer som driver ROI på en helt annan nivå än traditionell automatisering.
+När AI inte bara analyserar utan även genomför uppgifter, hanterar iterationer och föreslår nästa steg - då uppstår autonoma processer som driver ROI på en helt annan nivå än traditionell automatisering.
 
 ---
 
@@ -58,7 +58,7 @@ Tre orsaker sticker ut:
 Små procentuella förbättringar i tidsplan, riskminskning eller materialoptimering ger miljonbesparingar.
 
 2. **Tunga administrativa flöden**
-En stor del av projekttiden går åt till dokumentation, kommunikation, samordning, upphandling och uppföljning – områden där AI snabbt ger utväxling.
+En stor del av projekttiden går åt till dokumentation, kommunikation, samordning, upphandling och uppföljning - områden där AI snabbt ger utväxling.
 
 3. **Fragmenterad kedja av aktörer**
 AI minskar koordinationskostnader och missförstånd genom att samla all projektrelaterad information i autonoma arbetsflöden.
@@ -84,7 +84,7 @@ AI förbättrar projektgenomförande genom att:
 
 Detta minskar personalkostnader, ökar precisionen och frigör tid för mer värdeskapande beslut.
 
-ROI-effekt: Mätbar inom 3–6 månader.
+ROI-effekt: Mätbar inom 3-6 månader.
 
 ---
 
@@ -102,7 +102,7 @@ Detta ger:
 
 I många fall är ROI här större än i själva projektgenomförandet, eftersom besluten påverkar hela bolagets kapitalstruktur.
 
-ROI-effekt: Mätbar inom 6–12 månader.
+ROI-effekt: Mätbar inom 6-12 månader.
 
 ---
 
@@ -120,7 +120,7 @@ I detta skifte blir AI en strategisk motor för:
 
 ROI-effekten här är djup och långsiktig eftersom AI möjliggör att varje nytt dotterbolag omedelbart integreras i samma autonoma processer.
 
-ROI-effekt: Mätbar inom 12–24 månader.
+ROI-effekt: Mätbar inom 12-24 månader.
 
 ---
 
@@ -207,7 +207,7 @@ Resultat:
 - 65 procent snabbare kalkylarbete
 - 40 procent färre avvikelseincidenter
 - 10 procent högre prognosprecision
-- 1–3 miljoner kronor sparade per projekt beroende på storlek
+- 1-3 miljoner kronor sparade per projekt beroende på storlek
 
 ROI skapas både i projektbudgeten och i minskade personalresurser.
 
@@ -249,7 +249,7 @@ När ett bolag vill expandera genom förvärv samlar OpenClaw automatiskt in och
 
 Resultat:
 
-- 50–70 procent snabbare due diligence
+- 50-70 procent snabbare due diligence
 - Lägre konsultkostnader
 - Mer precisa värderingar
 - Snabbare integration efter förvärv

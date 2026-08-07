@@ -141,9 +141,9 @@ Ju tydligare mål och gränser du sätter, desto mer pålitligt arbetar agenten.
 
 OpenClaw Sverige erbjuder en plattform där svenska yrkesverksamma kan skapa och driva egna AI-agenter utan tekniska förkunskaper. Fokus ligger på tre delar:
 
-- **Enkelhet** — Kom igång snabbt, ingen kodning krävs
-- **Kontroll** — Du bestämmer exakt vad agenten får göra
-- **Anpassning** — Skräddarsy agenten för just din arbetsvardag
+- **Enkelhet** ,  Kom igång snabbt, ingen kodning krävs
+- **Kontroll** ,  Du bestämmer exakt vad agenten får göra
+- **Anpassning** ,  Skräddarsy agenten för just din arbetsvardag
 
 ---
 

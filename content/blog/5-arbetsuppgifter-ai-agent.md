@@ -24,7 +24,7 @@ Många företagare beskriver mejl som en av de mest tidskrävande delarna av arb
 
 ### Problemet
 
-En konsultbyrå i Göteborg uttryckte det på ett typiskt sätt: varje morgon började med att sortera igenom 40–60 mejl. Det tog ofta en timme innan arbetsdagen egentligen kom igång. Det är tid som inte faktureras, men som ändå måste göras.
+En konsultbyrå i Göteborg uttryckte det på ett typiskt sätt: varje morgon började med att sortera igenom 40-60 mejl. Det tog ofta en timme innan arbetsdagen egentligen kom igång. Det är tid som inte faktureras, men som ändå måste göras.
 
 För småföretag med begränsade resurser blir detta en återkommande nackdel. Många upplever dessutom stress över att missa viktiga meddelanden.
 
@@ -42,7 +42,7 @@ Hos OpenClaw kan man dessutom styra agentens beteende, ordval och prioriteringar
 
 ### Realistiskt resultat
 
-De flesta svenska användare rapporterar att de minskar sin tid i inkorgen med 30–60 procent. Det betyder kanske inte att AI:n ersätter allt, men att arbetsdagen blir lugnare och mer fokuserad. Färre fel, färre missade mejl och bättre struktur.
+De flesta svenska användare rapporterar att de minskar sin tid i inkorgen med 30-60 procent. Det betyder kanske inte att AI:n ersätter allt, men att arbetsdagen blir lugnare och mer fokuserad. Färre fel, färre missade mejl och bättre struktur.
 
 ---
 
@@ -134,7 +134,7 @@ Nästan varje företag behöver ta fram rapporter. Det kan vara ekonomiska samma
 
 ### Problemet
 
-En projektledare inom byggsektorn beskrev att veckorapporter tog 1–2 timmar att sammanställa, ofta sent på fredagen. Det var nödvändigt för att hålla alla informerade, men processen saknade struktur.
+En projektledare inom byggsektorn beskrev att veckorapporter tog 1-2 timmar att sammanställa, ofta sent på fredagen. Det var nödvändigt för att hålla alla informerade, men processen saknade struktur.
 
 Andra företag brottas med att data finns utspridd i olika system, vilket gör rapportering till en återkommande frustrationspunkt.
 
@@ -156,7 +156,7 @@ Rapporteringen går från att vara ett manuellt återkommande moment till att i 
 
 ---
 
-## En AI-agent är inte magi – men den sparar tid
+## En AI-agent är inte magi - men den sparar tid
 
 Det finns en tendens att överskatta AI som teknik och samtidigt underskatta dess praktiska nytta. För svenska företag handlar det sällan om futuristiska lösningar, utan om att frigöra tid och minska avbrott i arbetsdagen. När man kan automatisera arbete med AI i de här fem områdena frigörs ofta flera timmar per vecka.
 

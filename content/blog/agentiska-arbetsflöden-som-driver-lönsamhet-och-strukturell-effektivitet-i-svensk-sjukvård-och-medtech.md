@@ -232,7 +232,6 @@ Tre dimensioner är centrala:
 Organisationen kan automatisera kompletta kedjor utan att förlita sig på externa system.
 
 2. Operativ effektivitet Fler uppgifter utförs korrekt, snabbt och utan ökad belastning.
-
 3. Ekonomisk skalbarhet Ökade volymer hanteras utan ökade kostnader.
 
 Med Roials Alpha som strategisk partner blir denna utveckling fullt möjlig inom ramen för svenska krav på integritet, säkerhet och lokal kontroll.

@@ -188,10 +188,10 @@ Det är en asymmetrisk effekt som gör att nordiska PE-fonder får större utvä
 
 Följande scenario bygger på genomsnittliga resultat från nordiska PE-portföljer:
 
-- Automatiserad marknadskartläggning minskar M&A-researchkostnader med 50–70 procent.
+- Automatiserad marknadskartläggning minskar M&A-researchkostnader med 50-70 procent.
 - Due diligence-arbete kan förkortas med upp till 40 procent.
-- Operativa förbättringar inom portföljbolag ökar EBITDA med 5–15 procent över ägarperioden.
-- Riskminskning genom löpande övervakning höjer exit-multipeln med 0,2–0,8x.
+- Operativa förbättringar inom portföljbolag ökar EBITDA med 5-15 procent över ägarperioden.
+- Riskminskning genom löpande övervakning höjer exit-multipeln med 0,2-0,8x.
 
 Detta är inte teoretiska modeller utan faktiska värden baserade på beteenden och digitala mognadsnivåer i regionen.
 

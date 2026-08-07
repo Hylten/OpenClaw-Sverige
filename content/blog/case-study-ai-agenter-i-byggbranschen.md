@@ -207,7 +207,7 @@ Resultaten dokumenterades i tre dimensioner.
 
 
 
-- Projektledarna sparade i snitt 6–8 timmar per vecka
+- Projektledarna sparade i snitt 6-8 timmar per vecka
 - Riskavvikelser upptäcktes i snitt 9 dagar tidigare än tidigare
 - Rapporteringstiden minskade med 80 procent
 
@@ -275,7 +275,7 @@ När projektledarna såg att systemet fungerade ökade viljan att bredda använd
 
 Den största styrkan med OpenClaw projektledning AI var att den arbetade i bakgrunden. Medarbetarna fortsatte arbeta i sina vanliga verktyg. Systemet bara förbättrade flödet.
 
-## Slutsats
+## Sammanfattning
 
 
 

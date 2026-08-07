@@ -54,7 +54,6 @@ Tre faktorer driver spiralen:
 Sverige har en av världens högsta lönekostnader per timme och varje manuellt moment multiplicerar sig därför snabbt.
 
 2. Regulatorisk komplexitet Svensk och europeisk datalagstiftning skapar behov av mer dokumentation, fler processer och fler kontroller.
-
 3. Systemfragmentering Många e‑handelsbolag använder mellan 8 och 25 separata system i sin vardag. Varje överlappande funktion skapar både ekonomisk och logistisk kostnad.
 
 När overhead växer minskar handlingsutrymmet.
@@ -69,7 +68,7 @@ Det är denna spiraleffekt som svenska e‑handelsbolag måste bryta för att ku
 
 Det som nu förändrar hela logiken är framväxten av autonoma agentiska arbetsflöden.
 
-Till skillnad från traditionell automatisering – där enskilda moment scriptas eller triggersätts – kan agentiska arbetsflöden analysera data, fatta beslut och genomföra åtgärder utifrån målbilder, inte bara instruktioner.
+Till skillnad från traditionell automatisering - där enskilda moment scriptas eller triggersätts - kan agentiska arbetsflöden analysera data, fatta beslut och genomföra åtgärder utifrån målbilder, inte bara instruktioner.
 
 Det innebär att arbetsflöden som tidigare krävde:
 

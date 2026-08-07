@@ -123,7 +123,7 @@ I ett HNWI‑ eller förvaltningsperspektiv är detta centralt.
 Det handlar inte om att springa snabbare.
 Det handlar om att skapa en verksamhet som håller i många år utan att äta upp ägarens tid.
 
-## Vad 8–18 timmar per vecka betyder i kronor
+## Vad 8-18 timmar per vecka betyder i kronor
 
 Ett svenskt småföretag värderar normalt sin ägartid mellan 900 och 2 500 kronor per timme, beroende på bransch.
 Även om vi tar den lägre nivån blir effekten tydlig.
@@ -175,4 +175,4 @@ Det är tid som kan flyttas från administration till värdeskapande arbete, kun
 Det är tid som bygger ett företag med lägre risk och högre kvalitet.
 Och framför allt är det tid som frigör ägaren, så att verksamheten kan styras med lugn och långsiktighet.
 
-##
+## 

@@ -16,7 +16,7 @@ Svensk logistik och transport går in i 2026 med betydande strukturella skiften.
 
 Digitaliseringens acceleration, ökade krav på leveransprecision, och förändrad reglering har skapat en situation där traditionella arbetssätt inte längre är tillräckliga.
 
-Detta innebär både risker och möjligheter för svenska aktörer som vill behålla eller stärka sin konkurrenskraft under perioden 2026–2030.
+Detta innebär både risker och möjligheter för svenska aktörer som vill behålla eller stärka sin konkurrenskraft under perioden 2026-2030.
 
 Mitt i denna utveckling positionerar sig Roials Alpha som en lokal och operativt förankrad partner som inte bara tillhandahåller tekniska lösningar, utan även möjliggör autonoma driftsmodeller och sammanhållna agentiska arbetsflöden som kan integreras direkt i verksamheternas dagliga processer.
 

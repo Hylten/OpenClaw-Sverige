@@ -82,13 +82,13 @@ AI kan öka produktionstakten utan att investeringskostnaden i maskinparken öka
 
 Det handlar ofta om förbättrade schemaläggningsmodeller, smart belastningsfördelning och färre oplanerade stopp.
 
-Ökningarna ligger typiskt på 5–20 procent beroende på systemets komplexitet.
+Ökningarna ligger typiskt på 5-20 procent beroende på systemets komplexitet.
 
 ### 2. Anläggningstillgänglighet Genom prediktivt underhåll kan nedtid reduceras kraftigt.
 
 AI analyserar kontinuerligt vibrationer, temperaturer, energiförbrukning och mikromönster som mänskliga operatörer inte kan upptäcka.
 
-Detta kan minska oplanerade stopp med upp till 30–40 procent.
+Detta kan minska oplanerade stopp med upp till 30-40 procent.
 
 ### 3. Kassationsgrad och kvalitetsvariation
 
@@ -96,7 +96,7 @@ En produkt med konsekvent kvalitet innebär både högre marginaler och färre r
 
 AI upptäcker mikroskopiska avvikelser, korrigerar processparametrar och ger en stabil produktion oavsett skift och yttre variationer.
 
-Företag som implementerat autonoma kvalitetsmodeller rapporterar sänkta kassationsgrader med 10–25 procent.
+Företag som implementerat autonoma kvalitetsmodeller rapporterar sänkta kassationsgrader med 10-25 procent.
 
 ### 4. Administrativ och operativ kostnadsreduktion
 
@@ -108,7 +108,7 @@ AI kan idag automatisera stora delar av:
 - Månadsbokslut
 - Produktionsuppföljning
 
-Det innebär ofta att 5–15 procent av indirekta kostnader kan reduceras utan personalneddragningar, enbart genom omallokering av arbetsuppgifter.
+Det innebär ofta att 5-15 procent av indirekta kostnader kan reduceras utan personalneddragningar, enbart genom omallokering av arbetsuppgifter.
 
 ---
 
@@ -118,7 +118,7 @@ En vanlig uppfattning är att AI kräver långa projekt och hög komplexitet inn
 
 Det stämmer inte längre.
 
-Med moderna agentiska arbetsflöden börjar värdet visas inom 30–90 dagar.
+Med moderna agentiska arbetsflöden börjar värdet visas inom 30-90 dagar.
 
 Tidslinjen kan beskrivas i tre steg:
 
@@ -169,9 +169,9 @@ Kostnaderna omfattar huvudsakligen:
 
 Många företag ligger i intervallet:
 
-- Mindre anläggningar: 200 000–600 000 kronor
-- Medelstora fabriker: 600 000–2,5 miljoner kronor
-- Stora koncerner: 2,5–10 miljoner kronor
+- Mindre anläggningar: 200 000-600 000 kronor
+- Medelstora fabriker: 600 000-2,5 miljoner kronor
+- Stora koncerner: 2,5-10 miljoner kronor
 
 När ROI beräknas blir den totala återbetalningstiden i majoriteten av fallen mellan 4 och 18 månader.
 

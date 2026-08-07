@@ -159,7 +159,7 @@ Det ger både utvecklare och ledare en enkel referensram.
 Det sista steget är att låta OpenClaw ingå i utvecklingskedjan.
 När förändringar mäts löpande blir förbättringarna stabila, även om team eller leverantörer byts ut.
 
-## Slutsats
+## Sammanfattning
 
 OpenClaw är inte en snabb lösning utan en strukturerad metod för att bygga kvalitetskontroll i en miljö som präglas av förvärv, effektiviseringar och höga regulatoriska krav.
 Det passar organisationer som behöver tydliga svar och som vill arbeta metodiskt snarare än reaktivt.

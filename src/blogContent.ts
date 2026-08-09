@@ -63,7 +63,9 @@ function parseMdFile(raw: string): MdPost | null {
     if (m) fm[m[1]] = m[2];
   }
   const body = lines.slice(i + 1).join('\n').replace(/^\n+|\n+$/g, '');
-  const slug = String(fm.slug || '').trim();
+  // Slug måste gå genom parseValue — annars behålls citattecken från
+  // frontmatter (`slug: "x"` → `"x"`) och URL:en blir /blogg/%22x%22/.
+  const slug = String(parseValue(fm.slug ?? '') || '').trim();
   if (!slug) return null;
 
   const draftRaw = (fm.draft ?? 'true').trim();

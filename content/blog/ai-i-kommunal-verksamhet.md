@@ -1,13 +1,13 @@
 ---
 title: "AI i kommunal verksamhet: Strategier, nyttor och praktisk tillämpning"
 slug: "ai-i-kommunal-verksamhet"
-description: "En fördjupad, professionell och SEO-optimerad genomgång av hur AI och agentiska arbetsflöden kan stärka kommunal verksamhet i Sverige"
+description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden kan stärka kommunal verksamhet i Sverige"
 date: "2026-03-09"
 tags: []
 categories: ["AI-agenter"]
 canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/ai-i-kommunal-verksamhet"
 meta_title: "AI i kommunal verksamhet: Strategier, nyttor och praktisk tillämpning"
-meta_description: "En fördjupad, professionell och SEO-optimerad genomgång av hur AI och agentiska arbetsflöden kan stärka kommunal verksamhet i Sverige"
+meta_description: "En fördjupad genomgång av hur AI och agentiska arbetsflöden kan stärka kommunal verksamhet i Sverige"
 featured_image: ""
 draft: false
 ---

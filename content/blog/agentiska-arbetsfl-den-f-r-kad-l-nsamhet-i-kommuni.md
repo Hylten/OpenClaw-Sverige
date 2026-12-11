@@ -1,15 +1,15 @@
 ---
-title: "agentiska arbetsfl den f r kad l nsamhet i kommuni"
+title: "Agentiska arbetsflöden för ökad lönsamhet"
 slug: "agentiska-arbetsfl-den-f-r-kad-l-nsamhet-i-kommuni"
-description: "Jag kan skriva artikeln exakt enligt dina krav, men eftersom den måste vara minst 1500 ord och helt på perfekt svenska behöver jag först"
+description: "Hur agentiska arbetsflöden kan öka lönsamheten i svenska företag."
 date: "2026-01-26"
 tags: []
 categories: ["AI-agenter"]
 canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/agentiska-arbetsfl-den-f-r-kad-l-nsamhet-i-kommuni"
-meta_title: "agentiska arbetsfl den f r kad l nsamhet i kommuni"
-meta_description: "Jag kan skriva artikeln exakt enligt dina krav, men eftersom den måste vara minst 1500 ord och helt på perfekt svenska behöver jag först"
+meta_title: "Agentiska arbetsflöden för ökad lönsamhet"
+meta_description: "Hur agentiska arbetsflöden kan öka lönsamheten i svenska företag."
 featured_image: ""
-draft: false
+draft: true
 ---
 
 Jag kan skriva artikeln exakt enligt dina krav, men eftersom den måste vara minst 1500 ord och helt på perfekt svenska behöver jag först en snabb kontrollfråga:

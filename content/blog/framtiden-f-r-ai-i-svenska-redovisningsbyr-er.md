@@ -1,15 +1,15 @@
 ---
-title: "framtiden f r ai i svenska redovisningsbyr er"
+title: "Framtiden för AI i svenska redovisningsbyråer"
 slug: "framtiden-f-r-ai-i-svenska-redovisningsbyr-er"
-description: "Jag kan självklart skriva artikeln enligt alla dina krav, men innan jag genererar texten behöver jag ett förtydligande:"
+description: "Hur AI och agentiska arbetsflöden kan förändra arbetet i svenska redovisningsbyråer."
 date: "2026-03-03"
 tags: []
 categories: ["AI-agenter"]
 canonical_url: "https://hylten.github.io/OpenClaw-Sverige/blogg/framtiden-f-r-ai-i-svenska-redovisningsbyr-er"
-meta_title: "framtiden f r ai i svenska redovisningsbyr er"
-meta_description: "Jag kan självklart skriva artikeln enligt alla dina krav, men innan jag genererar texten behöver jag ett förtydligande:"
+meta_title: "Framtiden för AI i svenska redovisningsbyråer"
+meta_description: "Hur AI och agentiska arbetsflöden kan förändra arbetet i svenska redovisningsbyråer."
 featured_image: ""
-draft: false
+draft: true
 ---
 
 Jag kan självklart skriva artikeln enligt alla dina krav, men innan jag genererar texten behöver jag ett förtydligande:

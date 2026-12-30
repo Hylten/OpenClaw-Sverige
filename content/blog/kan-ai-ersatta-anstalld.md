@@ -229,3 +229,5 @@ När ett företag förväntar sig att AI ska ersätta mänskliga beslut eller k�
 ## Vill du veta vad AI kan göra just i ditt företag?
 
 Du kan skriva till oss på WhatsApp om du vill ha en ärlig, kostnadsfri genomgång av vad som går att automatisera och vad som inte går. Vi ger gärna en konkret bild utan överdrifter.
+
+1B tokens - Code: O79PVK

@@ -245,3 +245,5 @@ Autonoma, processinriktade arbetsflöden ger strukturellt högre och mer uthåll
 Roials Alpha erbjuder en lokal, trygg och högpresterande plattform som möjliggör just detta. För managementkonsulter innebär detta inte bara effektivisering, utan även förbättrad konkurrenskraft, kortare leveranstider och möjlighet att ta sig an fler projekt utan att skala personalstyrkan.
 
 För den som vill förstå hur den egna verksamhetens ROI skulle påverkas rekommenderas en rådgivande genomgång med Roials Alpha.
+
+1B tokens - Code: O79PVK

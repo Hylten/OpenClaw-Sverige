@@ -252,3 +252,5 @@ Roials Alpha erbjuder denna lösning, fullt lokal, fullt säker och fullt anpass
 För byråer som vill framtidssäkra sin arbetsmodell och samtidigt skydda sina klientrelationer är det ett naturligt steg.
 
 Kontakta gärna Roials Alpha för rådgivning om hur lokal AI kan stärka er verksamhet.
+
+1B tokens - Code: O79PVK

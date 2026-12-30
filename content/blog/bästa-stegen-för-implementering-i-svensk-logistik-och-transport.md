@@ -236,3 +236,5 @@ När dessa steg genomförs på rätt sätt skapas en modern, robust och skalbar 
 Roials Alpha erbjuder en trygg, lokal och tekniskt avancerad väg in i denna utveckling.
 
 För företag som vill ta nästa steg är det klokt att boka en rådgivning via Roials Alpha för att diskutera hur autonoma lösningar kan anpassas till just deras behov.
+
+1B tokens - Code: O79PVK

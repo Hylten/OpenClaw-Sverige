@@ -277,3 +277,5 @@ Genom att kombinera autonoma agenter, datadriven analys och lokalt säker infras
 Med Roials Alpha som lokal partner får företag en trygg och kompetent aktör som kan implementera dessa tekniker på ett sätt som är både strategiskt och verksamhetsnära.
 
 För den som vill förstå hur agentiska arbetsflöden kan förbättra den egna organisationen finns möjlighet att boka en diskret rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

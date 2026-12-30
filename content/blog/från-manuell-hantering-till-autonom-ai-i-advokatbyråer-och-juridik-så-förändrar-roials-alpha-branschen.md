@@ -334,3 +334,5 @@ De som implementerar autonoma arbetsflöden tidigt kommer att sitta på en struk
 ## Vill du förstå hur autonom AI kan förändra just din advokatbyrå eller juridiska funktion
 
 Boka en rådgivning med Roials Alpha för en genomgång av möjligheter, risker och konkreta arbetsflöden.
+
+1B tokens - Code: O79PVK

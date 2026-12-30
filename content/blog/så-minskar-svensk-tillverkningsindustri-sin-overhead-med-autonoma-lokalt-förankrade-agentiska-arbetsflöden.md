@@ -237,3 +237,5 @@ Roials Alpha erbjuder en unik, lokalt kontrollerad och fullt autonom lösning so
 Det är ett strategiskt steg för företag som vill kombinera kostnadsreduktion med teknologisk och organisatorisk förnyelse.
 
 Vill du förstå hur autonomi konkret kan minska overhead i din verksamhet kan du boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

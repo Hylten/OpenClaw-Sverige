@@ -283,3 +283,5 @@ Roials Alpha erbjuder just denna kombination.
 Genom lokal expertis och autonoma arbetsflöden skapas en trygg, effektiv och framtidssäker grund för konsultverksamheter som vill växa utan att tappa lönsamhet.
 
 För organisationer som vill minska overhead och stärka sin strategiska kapacitet rekommenderas en rådgivande genomgång med Roials Alpha.
+
+1B tokens - Code: O79PVK

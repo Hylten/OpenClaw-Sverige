@@ -279,3 +279,5 @@ Företag som investerar i AI idag blir morgondagens vinnare.
 Roials Alpha erbjuder den lokala, autonoma och långsiktiga lösningen som krävs för att skapa både direkt och strategisk ROI.
 
 För företag som vill förstå sin egen potential och skapa en konkret plan för AI-driven värdetillväxt går det att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

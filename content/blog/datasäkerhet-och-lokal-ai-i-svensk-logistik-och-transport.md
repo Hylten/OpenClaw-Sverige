@@ -291,3 +291,5 @@ Roials Alpha befinner sig i mitten av detta skifte och erbjuder lösningar som k
 Det gör att logistik- och transportföretag kan ta kontroll över framtiden och samtidigt öka sin lönsamhet, servicegrad och operativa stabilitet.
 
 För organisationer som vill ta nästa steg finns möjligheten att boka en rådgivning med Roials Alpha och utvärdera hur lokal AI kan stärka deras verksamhet.
+
+1B tokens - Code: O79PVK

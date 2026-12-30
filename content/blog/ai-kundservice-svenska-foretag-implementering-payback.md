@@ -82,3 +82,5 @@ Skala sedan stegvis. En frågetyp som fungerar blir två. Två blir fyra. Föret
 ## Sammanfattning
 
 Payback-kalkylen för en AI-kundservice-agent bygger på tre siffror: kundservicetiden i veckan, timkostnaden i agentens månadskostnad. Redan vid tio timmar i veckan på en administrativ uppgift blir kalkylen positiv. En kundservice på 520 000 SEK i år kontra 66 000 SEK i agentkostnad ger payback inom två månader. Testa först på en frågetyp, mät med siffror och kräv payback inom tolv månader. Skala stegvis fråga för fråga.
+
+1B tokens - Code: O79PVK

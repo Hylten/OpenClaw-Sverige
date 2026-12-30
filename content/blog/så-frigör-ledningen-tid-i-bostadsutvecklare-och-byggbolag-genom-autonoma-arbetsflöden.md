@@ -365,3 +365,5 @@ Och det är just denna kombination av lokal kompetens och avancerad automation s
 Den ledning som tar kontroll över sina processer tar också kontroll över sin framtid.
 
 För dig som vill förstå vad autonoma arbetsflöden kan innebära för just er organisation går det bra att boka en diskret rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

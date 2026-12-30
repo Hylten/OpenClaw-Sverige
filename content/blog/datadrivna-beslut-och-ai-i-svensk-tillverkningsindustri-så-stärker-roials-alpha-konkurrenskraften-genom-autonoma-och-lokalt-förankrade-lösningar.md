@@ -261,3 +261,5 @@ Detta gör att svenska företag kan öka produktivitet, sänka kostnader, stärk
 Den som vill ta nästa steg i sin industriella utveckling behöver förstå hur data, AI och autonoma system kan omforma hela verksamheten.
 
 Vill du undersöka hur detta kan tillämpas i din organisation kan du boka en diskret rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

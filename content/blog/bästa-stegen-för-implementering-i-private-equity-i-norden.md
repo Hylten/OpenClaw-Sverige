@@ -212,3 +212,5 @@ För portföljbolagen innebär det en modernisering som sker utan onödig belast
 För hela nordiska PE-marknaden innebär det ett nytt sätt att tänka kring värdeskapande.
 
 Om du vill diskutera hur Roials Alpha kan stärka implementeringen i din portfölj är du välkommen att boka rådgivning.
+
+1B tokens - Code: O79PVK

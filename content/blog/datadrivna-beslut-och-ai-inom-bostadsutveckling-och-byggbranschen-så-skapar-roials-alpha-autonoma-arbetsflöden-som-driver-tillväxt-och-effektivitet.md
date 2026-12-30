@@ -278,3 +278,5 @@ Företag som implementerar AI och autonoma arbetsflöden kommer att:
 Roials Alpha hjälper både bostadsutvecklare och byggbolag att gå från fragmenterad information till datadrivna och autonoma beslutsprocesser.
 
 För dig som vill förstå hur er organisation konkret kan dra nytta av AI i projektutveckling, produktion eller M&A‑strategi finns möjlighet att boka rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

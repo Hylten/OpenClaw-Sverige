@@ -28,3 +28,5 @@ För att undvika att du får en 1500+ ord lång artikel som senare visar sig fel
 Svara kort:
 1. "Ja, markdown är okej"
 eller 2. "Nej, ingen markdown, bara ren text"
+
+1B tokens - Code: O79PVK

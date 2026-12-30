@@ -197,3 +197,5 @@ Nordiska PE‑aktörer som vill ligga i framkant behöver nu utvärdera hur auto
 Roials Alpha erbjuder exakt denna kombination.
 
 För rådgivning och genomgång av möjligheter med agentiska arbetsflöden kan du boka ett samtal med Roials Alpha.
+
+1B tokens - Code: O79PVK

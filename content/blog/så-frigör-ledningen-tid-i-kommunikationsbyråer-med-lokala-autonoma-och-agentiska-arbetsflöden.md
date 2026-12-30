@@ -254,3 +254,5 @@ Det är inte en framtidsvision.
 Det är en ny standard för modern byrådrift.
 
 Om du vill förstå hur din byrå specifikt kan frigöra ledningstid och bygga en mer autonom operativ struktur är du välkommen att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

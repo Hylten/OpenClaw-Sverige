@@ -68,3 +68,5 @@ Små företag har kortast beslutsvägar. Inga kommittéer, inga legacy-system, i
 ## Sammanfattning
 
 En AI-agent är en kedja av personuppgiftsbehandlingar och GDPR gäller för varje steg. Fyra kontrollpunkter avgör om kedjan är laglig: syfte, minimering, lagringsplats och mänsklig tillsyn. Börja med en process, dokumentera och bygg vidare. Ansvaret ligger hos företaget och det går inte att avtala bort.
+
+1B tokens - Code: O79PVK

@@ -265,3 +265,5 @@ Det är en ny form av operativ stabilitet som blir en konkurrensfördel.
 ## Nästa steg Organisationer som vill minska risk, höja effektivitet och skapa en mer autonom verksamhet kan boka en rådgivning med Roials Alpha för att analysera vilka flöden som kan automatiseras först och hur det påverkar lönsamheten.
 
 Boka gärna en kostnadsfri rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

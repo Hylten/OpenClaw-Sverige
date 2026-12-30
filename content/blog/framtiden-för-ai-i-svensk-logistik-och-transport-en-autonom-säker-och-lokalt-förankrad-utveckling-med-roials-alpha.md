@@ -211,3 +211,5 @@ Roials Alpha står för en ny modell där avancerad AI kombineras med lokal kont
 För företag som vill ligga i framkant är tiden att agera nu.
 
 För att diskutera hur er organisation kan dra nytta av nästa generations autonoma AI är ni välkomna att boka rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

@@ -251,3 +251,5 @@ Roials Alpha erbjuder denna kombination och har etablerat sig som en nyckelpartn
 Organisationer som tar steget till lokala och autonoma AI‑lösningar kommer att få ett betydande försprång i M&A‑processer och i hur portföljbolag utvecklas.
 
 Vill du veta hur lokal AI kan implementeras i din organisation kan du boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

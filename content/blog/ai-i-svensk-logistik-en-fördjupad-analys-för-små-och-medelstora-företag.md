@@ -158,3 +158,5 @@ Omställningen kommer inte att ske genom snabba tekniska språng utan genom ett 
 Den som arbetar systematiskt med att införa AI i lagerstyrning, transportoptimering, kommunikation och riskhantering kan skapa en mer flexibel och hållbar logistikstruktur. Denna utveckling sker inte i ett snabbt tempo, utan genom genomtänkta steg där varje arbetsflöde byggs med tydlig funktion och mätbar effekt.
 
 AI i svensk logistik är mindre ett teknikskifte och mer ett organisationsskifte. För mindre företag är detta en möjlighet att stärka sin konkurrenskraft genom att förenkla sina processer och skapa en mer motståndskraftig verksamhet i en tid av förändring.
+
+1B tokens - Code: O79PVK

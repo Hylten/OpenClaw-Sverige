@@ -240,3 +240,5 @@ Genom att frigöra tid från administration, koordinering och datainsamling kan 
 Roials Alpha erbjuder en trygg, lokal och industriellt förankrad väg till denna transformation genom autonoma system och agentiska arbetsflöden som skapar konkret värde från dag ett.
 
 Vill du veta hur mycket tid din ledningsgrupp kan frigöra genom autonoma arbetsflöden är du välkommen att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

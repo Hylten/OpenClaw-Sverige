@@ -255,3 +255,5 @@ Roials Alpha erbjuder en lokalt anpassad och trygg lösning som skapar ordning, 
 När marknaden fortsätter att öka i hastighet blir automatisering inte ett val, utan en nödvändighet.
 
 För att få en konkret genomgång av hur automatisering kan tillämpas i just er verksamhet kan ni boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

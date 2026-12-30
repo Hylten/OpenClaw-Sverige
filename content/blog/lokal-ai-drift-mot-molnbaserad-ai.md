@@ -251,3 +251,5 @@ Men i det långa perspektivet är ägd AI en central del av modern företagsstyr
 Lokal AI drift är inte en trend.
 
 Det är ett strukturellt beslut som bygger robusthet och integritet.
+
+1B tokens - Code: O79PVK

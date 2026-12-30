@@ -212,3 +212,5 @@ AI är inte till för att ersätta människor. Den är till för att ta bort fri
 För mellanstora företag i Sverige, särskilt inom vård, specialisttjänster och andra reglerade segment, är den verkliga vinsten att kunna skala lokal marknadsföring utan att öka kostnadsmassan.
 
 Det är den typen av operationell effektivitet som investerare uppskattar och som skapar värde både före och efter ett förvärv.
+
+1B tokens - Code: O79PVK

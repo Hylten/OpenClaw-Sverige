@@ -52,3 +52,5 @@ Lokala tjänsteföretag har fördel i AI-sök. Modellen svarar på frågor om "n
 ## Sammanfattning
 
 AI-sök citerar källor i stället för att lista dem. Citaten bygger på Bing-data, relevans och omnämnanden utanför din egen sajt. Börja med att testa var du syns i ChatGPT och Perplexity, registrera sajten i Bing Webmaster Tools och säkra att uppgifterna stämmer på alla platser där företaget nämns. Kostnaden är arbetsdagar, inte kronor. Företagen som gör grundarbetet nu blir de namn modellen rekommenderar när resten av marknaden vaknar.
+
+1B tokens - Code: O79PVK

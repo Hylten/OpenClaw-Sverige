@@ -272,3 +272,5 @@ Den mest framgångsrika modellen följer dessa steg:
 Med Roials Alpha får redovisningsbyråer en lokal och trygg partner som erbjuder en autonoma lösning byggd för just svenska behov.
 
 För dig som vill ta nästa steg rekommenderas en rådgivning med Roials Alpha där din byrås specifika situation analyseras och konkretiseras.
+
+1B tokens - Code: O79PVK

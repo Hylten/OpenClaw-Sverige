@@ -255,3 +255,5 @@ Genom att arbeta i sju steg kan konsultföretag skapa förutsättningar för sna
 Med Roials Alpha får konsultbolag en lokal och trygg partner som möjliggör skalbar automatisering, ökad effektivitet och framtidssäkrade leveransmodeller.
 
 För rådgivning eller stöd i implementeringsarbetet går det att boka en konsultation med Roials Alpha.
+
+1B tokens - Code: O79PVK

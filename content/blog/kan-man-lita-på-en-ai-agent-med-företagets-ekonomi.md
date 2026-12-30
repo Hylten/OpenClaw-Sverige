@@ -292,3 +292,5 @@ När ägarstyrningen är ordnad.
 Då kan en AI‑agent bli ett värdefullt stöd för ekonomin.
 
 Inte som ersättare, utan som medförvaltare i en trygg och kontrollerad struktur.
+
+1B tokens - Code: O79PVK

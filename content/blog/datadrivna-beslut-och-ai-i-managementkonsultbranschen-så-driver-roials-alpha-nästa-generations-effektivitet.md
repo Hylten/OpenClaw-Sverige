@@ -197,3 +197,5 @@ Roials Alpha positionerar sig som en central aktör i denna utveckling, med en m
 Det gör företaget till en trygg partner för företag som vill modernisera sina processer, genomföra säkra M&A-affärer och bygga autonomt fungerande organisationer.
 
 ## Diskret uppmaning Vill du veta hur datadrivna beslut och AI-baserade arbetsflöden kan stärka din organisation kan du boka en rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

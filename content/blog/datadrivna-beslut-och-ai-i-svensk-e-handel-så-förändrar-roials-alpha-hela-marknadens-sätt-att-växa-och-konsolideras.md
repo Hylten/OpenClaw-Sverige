@@ -214,3 +214,5 @@ Resultatet är lägre kostnader, högre lönsamhet och en betydligt större hand
 ## Nästa steg för företag som vill ligga i framkant
 
 Företag som vill förstå hur AI och agentiska arbetsflöden konkret kan användas i deras egen organisation kan boka en rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

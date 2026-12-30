@@ -261,3 +261,5 @@ Roials Alpha erbjuder en trygg, lokal och tekniskt avancerad lösning för att m
 För företag som vill minska osäkerhet, förbättra stabilitet och skapa skalbar tillväxt är det rätt tid att ta nästa steg.
 
 Boka gärna en rådgivning med Roials Alpha för att påbörja analysen av hur ert logistiksystem kan bli säkrare och mer autonomt.
+
+1B tokens - Code: O79PVK

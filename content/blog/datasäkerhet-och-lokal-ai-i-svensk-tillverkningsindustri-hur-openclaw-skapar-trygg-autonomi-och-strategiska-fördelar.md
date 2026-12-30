@@ -293,3 +293,5 @@ Detta är inte bara en teknisk investering.
 Det är en affärsstrategisk förstärkning av företagets förmåga att fungera, växa och förbli självständigt i en tid där digitalt beroende annars ökar.
 
 Vill ni veta hur lokal AI kan implementeras i er verksamhet är ni välkomna att boka en diskret rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

@@ -333,3 +333,5 @@ Resultatet blir högre marginaler, bättre arbetsmiljö och möjlighet att växa
 Roials Alpha erbjuder expertis, lokalt stöd och verksamhetsnära arbetsflöden som möjliggör en modern och konkurrenskraftig byråmodell.
 
 Vill du se hur din byrå konkret kan minska overhead och skapa skalbara arbetsflöden, boka gärna en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

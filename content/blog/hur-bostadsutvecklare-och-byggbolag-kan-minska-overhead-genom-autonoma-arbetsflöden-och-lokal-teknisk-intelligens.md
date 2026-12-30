@@ -249,3 +249,5 @@ Eftersom flödena är autonoma fortsätter de att generera värde även när org
 Detta gör dem till en strategisk hörnsten för både daglig effektivitet och långsiktig M&A‑framgång.
 
 Vill du ta reda på hur ett lokalt autonomt system skulle fungera i just din organisation, boka gärna en diskret rådgivning genom Roials Alpha.
+
+1B tokens - Code: O79PVK

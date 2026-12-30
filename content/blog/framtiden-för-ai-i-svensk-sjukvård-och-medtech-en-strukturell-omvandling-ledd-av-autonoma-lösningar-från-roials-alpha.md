@@ -224,3 +224,5 @@ Roials Alpha erbjuder en unik kombination av lokal trygghet, avancerad autonomi 
 För aktörer som vill ligga i absoluta framkant är tiden att agera nu.
 
 Kontakta Roials Alpha för en rådgivning kring hur autonoma arbetsflöden kan implementeras i just din verksamhet.
+
+1B tokens - Code: O79PVK

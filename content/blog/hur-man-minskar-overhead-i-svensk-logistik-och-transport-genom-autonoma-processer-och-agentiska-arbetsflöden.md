@@ -266,3 +266,5 @@ För företag som vill minska sina indirekta kostnader utan att tappa kontroll �
 Det är den nya basnivån för konkurrenskraft.
 
 För rådgivning och analys av hur just ditt företag kan minska overhead kan du boka en diskret konsultation med Roials Alpha.
+
+1B tokens - Code: O79PVK

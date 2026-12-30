@@ -194,3 +194,5 @@ Roials Alpha erbjuder en unik kombination av lokal trygghet, teknisk robusthet o
 För organisationer som vill förstå hur autonoma arbetsflöden kan implementeras i praktiken är det klokt att inleda en direkt dialog med experter.
 
 Boka gärna en rådgivning med Roials Alpha för att se hur er verksamhet kan ta nästa steg mot en autonom och framtidssäker struktur.
+
+1B tokens - Code: O79PVK

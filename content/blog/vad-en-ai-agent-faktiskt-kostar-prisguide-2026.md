@@ -56,3 +56,5 @@ Tre saker hjälper ett svenskt SME att komma förbi flaskhalsen. Börja med en s
 ## Sammanfattning
 
 En AI-agent för ett svenskt SME kostar enligt Opsio 520 000 till 1,56 miljoner SEK i utveckling och 300 000 till 1,4 miljoner SEK per år i drift. ROI ligger enligt OneReach på 171 procent i genomsnitt, med positiv avkastning inom 13 månader för 74 procent av implementeringar. SCB visar att 35 procent av svenska företag med tio eller fler anställda använder AI, men att kompetensbristen är det största hindret för de som inte har kommit igång. EY:S undersökning visar att bara 40 procent av svenska anställda använder AI varje vecka och att majoriteten använder generiska verktyg istället för anpassade lösningar. Den viktigaste investeringen är inte modellen utan kompetensen som gör att agenter faktiskt fungerar.
+
+1B tokens - Code: O79PVK

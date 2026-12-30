@@ -347,3 +347,5 @@ Roials Alpha erbjuder den lokala, trygga och autonoma infrastruktur som krävs f
 För e‑handelsbolag som vill minska operativ belastning, öka effektivitet och förbereda sig för skalning eller M&A är detta en av de mest värdeskapande åtgärderna man kan genomföra.
 
 Vill du veta hur detta kan genomföras i just din organisation kan du boka rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

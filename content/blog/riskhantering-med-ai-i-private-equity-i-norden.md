@@ -291,3 +291,5 @@ Med en lokal, transparent och fullt autonom AI‑plattform som Roials Alpha kan 
 Det ger trygghet, operativ effektivitet och konkurrensstyrka på en marknad som fortsätter att utvecklas snabbt.
 
 För att diskutera hur din fond kan implementera autonoma AI‑lösningar i sina M&A‑ och riskprocesser kan du boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

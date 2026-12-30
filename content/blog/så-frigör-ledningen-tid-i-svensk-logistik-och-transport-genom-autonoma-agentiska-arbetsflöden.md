@@ -265,3 +265,5 @@ Det är därför så många aktörer nu ser autonoma arbetsflöden som en centra
 ---
 
 Om du vill utforska hur autonoma agentiska arbetsflöden kan frigöra tid i din ledning och skapa skalbarhet rekommenderas en första rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

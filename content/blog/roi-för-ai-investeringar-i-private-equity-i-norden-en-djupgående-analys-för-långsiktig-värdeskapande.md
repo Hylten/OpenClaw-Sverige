@@ -228,3 +228,5 @@ Det gör AI till en strategisk investering snarare än en teknisk satsning, och 
 ## Vill du veta hur mycket ROI din PE-fond kan få
 
 Kontakta Roials Alpha för en rådgivande genomgång och en första analys av potentialen i din portfölj.
+
+1B tokens - Code: O79PVK

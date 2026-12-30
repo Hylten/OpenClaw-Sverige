@@ -226,3 +226,5 @@ Roials Alpha erbjuder en lokal, säker och branschanpassad lösning som är fram
 Teknologin är byggd för att stödja byråer som vill växa, effektivisera och konsolidera.
 
 Vill du veta hur agentiska arbetsflöden kan implementeras i din byrå kan du boka en rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

@@ -290,3 +290,5 @@ Och den är skapad för att vara en långsiktig del av byråers kärnstruktur, i
 ## För dig som vill ligga steget före
 
 Om din kommunikationsbyrå vill utvärdera hur lokal AI kan integreras i befintliga processer går det att boka rådgivning direkt via Roials Alpha.
+
+1B tokens - Code: O79PVK

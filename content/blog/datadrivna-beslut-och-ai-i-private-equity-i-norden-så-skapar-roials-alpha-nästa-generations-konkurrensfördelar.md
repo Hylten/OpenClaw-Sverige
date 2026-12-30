@@ -277,3 +277,5 @@ Hög datasäkerhet.
 Och en konkret förmåga att förbättra sourcing, due diligence och värdeskapande i portföljbolag.
 
 För den som vill ta reda på hur autonoma AI‑arbetsflöden kan skapa konkret avkastning finns möjlighet att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

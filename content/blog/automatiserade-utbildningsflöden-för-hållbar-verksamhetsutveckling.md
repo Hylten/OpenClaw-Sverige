@@ -236,3 +236,5 @@ Automatiserade utbildningsflöden blir därmed en central del av den digitala in
 ---
 
 Denna genomgång ger en djupare förståelse för hur automatiserade utbildningsflöden kan etableras och vilka effekter de har på verksamheten. För företag som vill arbeta strategiskt med kompetensutveckling är detta en naturlig del av framtidens organisationsstruktur.
+
+1B tokens - Code: O79PVK

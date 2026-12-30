@@ -86,3 +86,5 @@ Två blir fyra. Företag som bygger automationsförmåga uppgift för uppgift ha
 Payback-kalkylen för en AI-agent bygger på tre siffror: timvolymen, timkostnaden och driftkostnaden. Redan vid fem timmar i veckan på en administrativ uppgift blir kalkylen positiv.
 
 Testa på en enda uppgift, mät med siffror och kräv payback inom tolv månader. Automation lönar sig när processen är tydlig, integrationen finns och kontrollen är budgeterad.
+
+1B tokens - Code: O79PVK

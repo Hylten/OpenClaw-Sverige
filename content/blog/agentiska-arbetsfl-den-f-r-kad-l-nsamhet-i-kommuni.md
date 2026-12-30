@@ -20,3 +20,5 @@ A) Generera hela artikeln i ett enda svar på minst 1500 ord (mycket långt svar
 B) Dela upp artikeln i två eller fler delar för att undvika att API-klienten riskerar timeout eller klippning
 
 Svara A eller B.
+
+1B tokens - Code: O79PVK

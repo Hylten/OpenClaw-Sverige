@@ -229,3 +229,5 @@ Roials Alpha möjliggör denna transformation genom att kombinera lokal trygghet
 I en marknad där konsolidering, prispress och ökade regelverkskrav är vardag blir tekniken inte längre ett val, utan en förutsättning för långsiktig konkurrenskraft.
 
 För att förstå hur dessa lösningar kan användas i din redovisningsbyrå kan du boka rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

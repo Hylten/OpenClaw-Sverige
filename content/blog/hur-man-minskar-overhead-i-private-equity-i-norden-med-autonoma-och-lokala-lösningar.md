@@ -281,3 +281,5 @@ Det är den naturliga vägen framåt för PE‑bolag som vill vara konkurrenskra
 ---
 
 Vill du veta hur ditt PE‑bolag konkret kan minska overhead med autonoma arbetsflöden, är du välkommen att boka rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

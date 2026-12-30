@@ -209,3 +209,5 @@ Det är en struktur som harmoniserar med en långsiktig och konservativ förvalt
 Det skapar trygghet för kunden, stabilitet för organisationen och tydlighet för alla involverade.
 
 Automatisering är inte en ersättning för mänsklig omtanke. Det är ett verktyg som förstärker den.
+
+1B tokens - Code: O79PVK

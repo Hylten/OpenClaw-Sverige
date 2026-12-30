@@ -293,3 +293,5 @@ För vårdbolag som vill växa genom förvärv eller effektivisering är tiden a
 
 
 Inte genom stora visioner. Utan genom konkreta användningsfall, tydlig styrning och strukturer som håller både operativt och regulatoriskt.
+
+1B tokens - Code: O79PVK

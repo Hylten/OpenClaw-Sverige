@@ -302,3 +302,5 @@ Roials Alpha befinner sig i spetsen av denna utveckling och erbjuder en lokal, t
 Den nordiska private equity‑branschen kommer att präglas av dem som vågar integrera dessa lösningar tidigt och konsekvent.
 
 Vill du förstå hur autonoma arbetsflöden konkret kan förändra din investeringsprocess är du välkommen att boka rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

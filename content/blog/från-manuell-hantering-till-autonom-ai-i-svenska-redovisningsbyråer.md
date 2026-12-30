@@ -320,3 +320,5 @@ Det är en utveckling som redan pågår, och de byråer som positionerar sig rä
 Roials Alpha erbjuder en lokal, pålitlig och specialiserad lösning som gör övergången både säker och strategiskt lönsam.
 
 För redovisningsbyråer som vill förstå vad full autonomi kan innebära för deras verksamhet finns möjligheten att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

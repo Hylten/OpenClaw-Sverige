@@ -295,3 +295,5 @@ Roials Alpha erbjuder en lokal, trygg och verksamhetsanpassad lösning som trans
 Företag som implementerar autonoma agentiska arbetsflöden nu blir de som sätter tempot i nästa generation av byggbranschens utveckling.
 
 Vill du förstå vad detta innebär för just din organisation kan du boka en diskret och förutsättningslös rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

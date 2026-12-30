@@ -135,3 +135,5 @@ Om ROI är under 100 procent år 1 bör du fråga dig om investeringen är rätt
 ## Sammanfattning
 
 AI-agenter levererar mätbart värde till svenska företag redan idag. Kostnaden ligger på 2 000 till 150 000 SEK per månad beroende på omfång. GDPR-krav är strikta. Kräv EU-lagring, personuppgiftsbiträdesavtal och förbud mot träning på dina data. Säkerhet kräver prompt injection-skydd, utdatafiltrering och minsta behörighetsprincip. Utvärdera leverantörer med viktad bedömningsmodell. Starta smått. Mätt resultat. Bygg ut. Använd kalkylmallen för att besluta. Fällan är att köpa stor, ignorera förändringshantering, sakna ägare eller tro att agenten fixar trasiga processer. Undvik fällorna. Vinsten är verklig.
+
+1B tokens - Code: O79PVK

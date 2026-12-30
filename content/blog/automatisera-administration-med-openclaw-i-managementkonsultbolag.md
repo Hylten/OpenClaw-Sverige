@@ -200,3 +200,5 @@ Det ger ökad produktivitet, högre kvalitet, bättre lönsamhet och en mer skal
 För konsultbolag som vill framtidssäkra sin verksamhet är detta ett av de mest strategiskt viktiga stegen man kan ta idag.
 
 Kontakta Roials Alpha för att boka rådgivning och se hur autonoma arbetsflöden kan implementeras i er organisation.
+
+1B tokens - Code: O79PVK

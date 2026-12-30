@@ -261,3 +261,5 @@ Roials Alpha är den lokala partner som säkerställer att denna utveckling sker
 För byråer som vill ta nästa steg är det nu rätt tid att utforska hur autonoma arbetsflöden kan implementeras.
 
 Boka gärna en rådgivning via Roials Alpha för att diskutera hur er byrå kan dra nytta av denna transformation.
+
+1B tokens - Code: O79PVK

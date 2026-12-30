@@ -258,3 +258,5 @@ Men för att lyckas krävs en metodisk implementering som tar hänsyn till:
 Roials Alpha erbjuder en lokal och trygg plattform som är utformad för att ge svenska e‑handelsbolag möjligheten att utvecklas autonomt utan att förlora kontroll.
 
 För företag som vill ta nästa steg finns möjligheten att boka en rådgivning genom Roials Alpha.
+
+1B tokens - Code: O79PVK

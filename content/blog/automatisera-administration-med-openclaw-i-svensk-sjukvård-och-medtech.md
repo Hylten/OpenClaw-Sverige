@@ -218,3 +218,5 @@ Roials Alpha erbjuder en lokal, trygg och anpassad lösning som integreras i bef
 Resultatet är en mer koordinerad och konkurrenskraftig sjukvårds- och medtech-sektor där tekniken arbetar i bakgrunden och personalen kan fokusera på sitt kärnuppdrag.
 
 För verksamheter som vill förstå hur automation kan omvandla deras administrativa flöden finns möjlighet att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

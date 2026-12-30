@@ -210,3 +210,5 @@ Nyckeln ligger i tre principer:
 De banker som följer dessa principer skapar operativ stabilitet och kan hantera mer avancerade affärer, utan att belasta organisationen ytterligare.
 
 Det är en utveckling som inte kommer att bromsa in. Den kommer snarare att bli en ny standard för hur svensk bankverksamhet fungerar.
+
+1B tokens - Code: O79PVK

@@ -260,3 +260,5 @@ Det är en teknik som gör det möjligt att skala verksamheten, öka lönsamhete
 För redovisningsbyråer som vill stärka sin position är det nu rätt tid att ta steget.
 
 För rådgivning och fördjupad analys är du välkommen att kontakta Roials Alpha.
+
+1B tokens - Code: O79PVK

@@ -163,3 +163,5 @@ Intern effektivisering är därför inte en valfri förbättring, det är en nö
 Genom att kombinera strukturerade arbetsflöden, minimalistiska processer och AI agenter som hanterar det monotona, blir organisationen mer förutsägbar och mer hållfast.
 
 Det är en grund som bär långt in i framtiden.
+
+1B tokens - Code: O79PVK

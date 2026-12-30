@@ -273,3 +273,5 @@ För företag som vill lyfta sin logistik från ett svajigt beroende av manuella
 
 
 Det är en lösning för verksamheter som vill utvecklas utan att ta onödiga risker.
+
+1B tokens - Code: O79PVK

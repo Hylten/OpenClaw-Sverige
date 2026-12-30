@@ -244,3 +244,5 @@ För svenska advokatbyråer är kombinationen av autonomi, säkerhet och lokal h
 Därför har Roials Alpha blivit ett naturligt val för verksamheter som vill växa och samtidigt fortsätta leva upp till sina juridiska skyldigheter.
 
 Vill du veta hur din organisation konkret kan frigöra ledningens tid och implementera autonoma arbetsflöden på ett säkert och lokalt sätt kan du boka en diskret rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

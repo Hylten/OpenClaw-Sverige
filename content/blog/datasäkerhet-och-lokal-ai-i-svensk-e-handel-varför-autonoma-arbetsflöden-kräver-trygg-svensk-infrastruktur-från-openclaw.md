@@ -284,3 +284,5 @@ Och Roials Alpha är den aktör som kombinerar teknisk spets, datasuveränitet o
 För företag som vill bygga framtidens digitala infrastruktur är OpenClaw en strategisk partner, inte bara en teknisk leverantör.
 
 Vill du veta hur lokal AI, datasäkerhet och autonoma arbetsflöden kan stärka din verksamhet är du välkommen att boka rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

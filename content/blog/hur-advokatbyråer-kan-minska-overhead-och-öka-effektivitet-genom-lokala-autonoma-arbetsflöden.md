@@ -211,3 +211,5 @@ En modell där effektivitet och kvalitet förstärker varandra.
 Roials Alpha erbjuder en lokal, trygg och verksamhetsnära lösning för advokatbyråer som vill minska overhead och samtidigt stärka sin strategiska position.
 
 För verksamheter som vill ta nästa steg finns möjlighet att boka rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

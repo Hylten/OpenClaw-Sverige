@@ -234,3 +234,5 @@ De får stabilitet, skalbarhet och strategiskt handlingsutrymme som ger dem en l
 Roials Alpha erbjuder en trygg, lokal och tekniskt avancerad väg in i denna nya era.
 
 För företag som vill utforska vad autonom AI betyder för deras verksamhet finns möjlighet att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

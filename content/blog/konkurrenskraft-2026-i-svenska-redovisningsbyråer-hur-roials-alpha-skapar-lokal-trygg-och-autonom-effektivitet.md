@@ -229,3 +229,5 @@ Den svenska redovisningsmarknaden står inför ett skifte.
 De aktörer som bygger en modern operativ struktur nu kommer att dominera framtidens marknad.
 
 För att diskutera hur dessa möjligheter kan appliceras i din byrå går det att boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

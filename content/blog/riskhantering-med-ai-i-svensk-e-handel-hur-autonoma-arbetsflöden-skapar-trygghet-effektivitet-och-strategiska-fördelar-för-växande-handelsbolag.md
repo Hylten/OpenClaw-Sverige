@@ -325,3 +325,5 @@ Roials Alpha erbjuder denna typ av lösning: lokal, transparent och framtidssäk
 För företag som vill minska risker och samtidigt öka sin operativa effektivitet är det nu ett naturligt steg att utforska hur autonoma arbetsflöden kan bli en del av deras strategi.
 
 Vill du veta hur detta kan se ut i din verksamhet kan du boka en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

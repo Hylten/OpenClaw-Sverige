@@ -202,3 +202,5 @@ Roials Alpha erbjuder just denna modell.
 Genom att kombinera lokal kontroll, agentiska arbetsflöden och en framtidssäker teknisk arkitektur blir det möjligt att skapa en mer effektiv, mer förutsägbar och mer mänsklig vård.
 
 För organisationer inom vård och medtech som vill ta nästa steg finns möjligheten att utforska potentialen i en rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

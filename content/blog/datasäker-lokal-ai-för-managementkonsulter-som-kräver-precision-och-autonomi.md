@@ -232,3 +232,5 @@ Roials Alpha erbjuder en lösning som gör det möjligt för konsulter att:
 Detta är vägen mot en tryggare och mer effektiv konsultbransch, där kvalitet och datasuveränitet går hand i hand.
 
 För organisationer och konsultteam som vill utforska hur lokal AI kan stärka deras konkurrenskraft finns möjlighet att boka en rådgivande genomgång via Roials Alpha.
+
+1B tokens - Code: O79PVK

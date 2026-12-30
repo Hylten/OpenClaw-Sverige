@@ -122,3 +122,5 @@ Svenska småföretag har en fördel ingen annan marknad har. Tillgång till euro
 ## Sammanfattning
 
 AI-piloter dör av ledarskapsskäl, inte av tekniska skäl. Brist på ägare, otydliga mål och trasiga processer dödar fler projekt än dåliga modeller någonsin gör. Börja med en mätbar smärta, kartlägg processen och utse en ägare med mandat. Automatisera först när processen fungerar manuellt. Skydda data från dag ett och planera för underhåll. De bolag som följer den ordningen får automation som lever. De som inte gör det får en pilot som dör, oavsett hur bra verktyget är.
+
+1B tokens - Code: O79PVK

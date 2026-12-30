@@ -349,3 +349,5 @@ Roials Alpha är den aktör som gör detta tillämpbart i praktiken, med fokus p
 För advokatbyråer som vill ligga i framkant är detta nästa steg i digital modernisering.
 
 Vill du veta hur agentiska arbetsflöden kan implementeras i din verksamhet är du välkommen att boka rådgivning med Roials Alpha.
+
+1B tokens - Code: O79PVK

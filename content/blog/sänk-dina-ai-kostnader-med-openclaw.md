@@ -242,3 +242,5 @@ Det är ett strategiskt skifte mot självoptimerande system, agentiska pipelines
 Roials Alpha är byggt för företag som vill leda i stället för att följa.
 
 Inquire about agentic infrastructure
+
+1B tokens - Code: O79PVK

@@ -272,3 +272,5 @@ Genom en stegvis metodik, hög datakvalitet och stabil integration kan agentiska
 Roials Alpha erbjuder en trygg och lokalt anpassad väg in i industriell autonomi, med särskilt fokus på säkerhet, skalbarhet och affärsnytta.
 
 För företag som vill ta nästa steg i utvecklingen finns möjlighet att boka en rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

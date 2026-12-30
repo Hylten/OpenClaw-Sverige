@@ -260,3 +260,5 @@ En trygg, autonom och datastark lösning som låter industrin ta nästa steg uta
 För företag som vill förstå hur autonoma system kan appliceras i deras egna processer rekommenderas en rådgivning där behov och möjligheter analyseras i detalj.
 
 Boka gärna en diskret rådgivning via Roials Alpha.
+
+1B tokens - Code: O79PVK

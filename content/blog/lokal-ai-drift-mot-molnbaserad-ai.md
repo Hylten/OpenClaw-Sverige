@@ -253,3 +253,4 @@ Lokal AI drift är inte en trend.
 Det är ett strukturellt beslut som bygger robusthet och integritet.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

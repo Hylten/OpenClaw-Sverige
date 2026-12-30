@@ -248,3 +248,4 @@ Roials Alpha hjälper till att bygga den.
 Boka en rådgivning med Roials Alpha och få en genomgång anpassad till era behov.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

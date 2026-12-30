@@ -208,3 +208,4 @@ I ett svenskt sammanhang, där små och medelstora företag utgör majoriteten a
 Automatisering innebär inte att mänsklig kompetens ersätts, utan att den kompletteras med teknik som höjer kvaliteten och förbättrar förmågan att fatta välgrundade beslut. När revisioner blir kontinuerliga och datadrivna stärks organisationens förmåga att upprätthålla stabila och långsiktigt hållbara kvalitetsprocesser. Detta skapar en robust plattform för framtida utveckling och säkerställer att verksamheten står väl rustad för en allt mer komplex omvärld.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

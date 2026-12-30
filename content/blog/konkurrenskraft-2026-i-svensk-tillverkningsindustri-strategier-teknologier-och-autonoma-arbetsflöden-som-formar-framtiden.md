@@ -275,3 +275,4 @@ För företag som vill stärka sin konkurrenskraft inför 2026 är det läge att
 Kontakta Roials Alpha för rådgivning och för att påbörja resan mot en mer autonom och konkurrenskraftig industri.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

@@ -265,3 +265,4 @@ OpenClaw erbjuder en struktur som gör denna typ av införande möjlig även fö
 AI är inte en ersättning för mänsklig kompetens. Det är ett stöd som kan ge kommunal verksamhet bättre förutsättningar att möta framtidens krav på service, kvalitet och transparens.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

@@ -201,3 +201,4 @@ Roials Alpha kombinerar lokal teknik, autonomitet och juridisk förståelse i en
 ## Diskret uppmaning För advokatbyråer och juridiska avdelningar som vill utforska möjligheter till autonom administration finns möjlighet att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

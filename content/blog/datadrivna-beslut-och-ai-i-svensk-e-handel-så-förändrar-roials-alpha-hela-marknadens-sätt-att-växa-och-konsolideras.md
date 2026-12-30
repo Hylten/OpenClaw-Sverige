@@ -216,3 +216,4 @@ Resultatet är lägre kostnader, högre lönsamhet och en betydligt större hand
 Företag som vill förstå hur AI och agentiska arbetsflöden konkret kan användas i deras egen organisation kan boka en rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

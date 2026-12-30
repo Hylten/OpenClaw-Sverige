@@ -230,3 +230,4 @@ Det gör AI till en strategisk investering snarare än en teknisk satsning, och 
 Kontakta Roials Alpha för en rådgivande genomgång och en första analys av potentialen i din portfölj.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

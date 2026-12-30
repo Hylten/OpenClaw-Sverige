@@ -264,3 +264,4 @@ Företag som investerar i dessa system idag bygger grunden för en starkare och 
 För dig som vill förstå hur ditt företag konkret kan dra nytta av denna utveckling finns möjligheten att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

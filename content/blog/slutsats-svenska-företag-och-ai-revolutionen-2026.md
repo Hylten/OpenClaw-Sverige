@@ -118,3 +118,4 @@ Frågan är inte längre om AI bör användas.
 Frågan är hur ägare säkerställer att tekniken tjänar det långsiktiga syftet, och inte skapar nya osynliga risker.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

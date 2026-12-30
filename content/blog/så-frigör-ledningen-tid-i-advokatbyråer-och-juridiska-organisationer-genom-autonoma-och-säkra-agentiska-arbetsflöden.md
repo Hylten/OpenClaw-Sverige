@@ -246,3 +246,4 @@ Därför har Roials Alpha blivit ett naturligt val för verksamheter som vill v�
 Vill du veta hur din organisation konkret kan frigöra ledningens tid och implementera autonoma arbetsflöden på ett säkert och lokalt sätt kan du boka en diskret rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

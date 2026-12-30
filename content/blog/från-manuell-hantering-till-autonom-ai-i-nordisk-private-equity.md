@@ -281,3 +281,4 @@ Det är precis här Roials Alpha positionerar sig som en ledande aktör.
 ## Diskret uppmaning För Private Equity-aktörer som vill utforska hur autonoma agentiska arbetsflöden kan användas i sina transaktioner, portföljbolag och operativa processer finns möjlighet att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

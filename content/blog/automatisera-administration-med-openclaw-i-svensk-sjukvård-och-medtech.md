@@ -220,3 +220,4 @@ Resultatet är en mer koordinerad och konkurrenskraftig sjukvårds- och medtech-
 För verksamheter som vill förstå hur automation kan omvandla deras administrativa flöden finns möjlighet att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

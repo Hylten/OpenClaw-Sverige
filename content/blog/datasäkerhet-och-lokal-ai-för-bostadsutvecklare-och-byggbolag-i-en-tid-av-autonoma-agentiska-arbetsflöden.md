@@ -335,3 +335,4 @@ För organisationer som vill ligga före utvecklingen är det nu läge att utvä
 Vill du förstå hur autonoma AI‑arbetsflöden kan stärka din organisation är du välkommen att boka rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

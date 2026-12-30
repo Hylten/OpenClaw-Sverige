@@ -301,3 +301,4 @@ För de konsultbolag som vill stärka sina marginaler, vinna fler M&A-uppdrag oc
 ## Diskret uppmaning För den som vill förstå hur agentiska arbetsflöden kan införas i den egna verksamheten finns möjlighet att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

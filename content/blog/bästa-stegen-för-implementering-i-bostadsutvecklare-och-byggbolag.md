@@ -264,3 +264,4 @@ Det skapar en mer stabil, förutsägbar och skalbar verksamhet.
 För bostadsutvecklare och byggbolag som vill ta nästa steg finns möjligheten att boka en rådgivning med Roials Alpha för en första analys av potentialen i den egna organisationen.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

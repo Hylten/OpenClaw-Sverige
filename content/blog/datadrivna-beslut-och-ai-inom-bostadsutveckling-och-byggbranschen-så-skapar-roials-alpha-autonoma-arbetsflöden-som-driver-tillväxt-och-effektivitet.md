@@ -280,3 +280,4 @@ Roials Alpha hjälper både bostadsutvecklare och byggbolag att gå från fragme
 För dig som vill förstå hur er organisation konkret kan dra nytta av AI i projektutveckling, produktion eller M&A‑strategi finns möjlighet att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

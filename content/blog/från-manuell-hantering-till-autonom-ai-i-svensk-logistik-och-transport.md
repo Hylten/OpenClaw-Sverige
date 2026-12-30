@@ -249,3 +249,4 @@ För företag som vill ligga i framkant är det nu rätt tid att ta steget.
 ## Diskret inbjudan För att diskutera hur autonoma arbetsflöden kan implementeras i just er verksamhet går det att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

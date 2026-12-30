@@ -251,3 +251,4 @@ Detta gör dem till en strategisk hörnsten för både daglig effektivitet och l
 Vill du ta reda på hur ett lokalt autonomt system skulle fungera i just din organisation, boka gärna en diskret rådgivning genom Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

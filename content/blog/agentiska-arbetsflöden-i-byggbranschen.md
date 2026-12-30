@@ -183,3 +183,4 @@ Särskilt små och medelstora företag får här en möjlighet att ta del av ava
 Tekniken är inte en ersättare för mänsklig kompetens, utan ett stöd som skapar utrymme för mer genomtänkt projektledning, fördjupad kunddialog och högre kvalitet i utförandet. För en bransch där tidskrav, säkerhet och ekonomisk stabilitet står i centrum är agentiska arbetsflöden ett verktyg med potential att bli en självklar del av framtidens byggprocesser.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

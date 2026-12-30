@@ -151,3 +151,4 @@ Det mesta tyder på att den svenska tillverkningsindustrin står inför en perio
 Samtidigt är det viktigt att tekniken införs med omtanke. AI fungerar bäst när den kompletterar mänsklig erfarenhet och kunskap. Med rätt balans mellan mänsklig styrning och digital automatisering kan svenska små och mellanstora tillverkare stärka sin konkurrenskraft och skapa ett långsiktigt hållbart produktionslandskap.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

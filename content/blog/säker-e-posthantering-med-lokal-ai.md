@@ -325,3 +325,4 @@ Företag som arbetar med transaktioner, vårdverksamheter eller integritetskäns
 Lokal AI gör att båda kan uppnås samtidigt.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

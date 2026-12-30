@@ -293,3 +293,4 @@ Det gör att logistik- och transportföretag kan ta kontroll över framtiden och
 För organisationer som vill ta nästa steg finns möjligheten att boka en rådgivning med Roials Alpha och utvärdera hur lokal AI kan stärka deras verksamhet.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

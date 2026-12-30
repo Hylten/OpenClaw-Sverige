@@ -243,3 +243,4 @@ Det blir en strategisk tillgång som stärker både effektivitet, M&A-arbete och
 ## Diskret uppmaning Om din organisation vill förstå hur autonom AI kan minska risk, öka skalbarhet och förbättra styrningen är du välkommen att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

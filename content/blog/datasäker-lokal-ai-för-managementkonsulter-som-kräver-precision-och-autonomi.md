@@ -234,3 +234,4 @@ Detta är vägen mot en tryggare och mer effektiv konsultbransch, där kvalitet 
 För organisationer och konsultteam som vill utforska hur lokal AI kan stärka deras konkurrenskraft finns möjlighet att boka en rådgivande genomgång via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

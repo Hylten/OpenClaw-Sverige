@@ -203,3 +203,4 @@ Genom att låta loggarna genereras automatiskt, analyseras kontinuerligt och age
 Automatiserade produktionsloggar är inte bara ett tekniskt verktyg. De är en del av ett större skifte mot mer datadrivna, hållbara och motståndskraftiga arbetsflöden i svensk industri. För företag som vill utvecklas långsiktigt är de ett naturligt steg på vägen mot en modern och trygg produktion.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

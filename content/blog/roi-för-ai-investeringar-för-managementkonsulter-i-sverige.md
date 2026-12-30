@@ -247,3 +247,4 @@ Roials Alpha erbjuder en lokal, trygg och högpresterande plattform som möjligg
 För den som vill förstå hur den egna verksamhetens ROI skulle påverkas rekommenderas en rådgivande genomgång med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

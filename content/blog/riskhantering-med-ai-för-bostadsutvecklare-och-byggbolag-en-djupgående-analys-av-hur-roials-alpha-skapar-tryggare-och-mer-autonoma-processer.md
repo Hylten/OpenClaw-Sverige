@@ -208,3 +208,4 @@ Företag som tar steget in i denna typ av datadriven AI får både en konkurrens
 Vill du förstå hur dessa arbetsflöden kan implementeras i din organisation är du välkommen att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

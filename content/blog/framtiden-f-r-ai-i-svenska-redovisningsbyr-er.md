@@ -30,3 +30,4 @@ Svara kort:
 eller 2. "Nej, ingen markdown, bara ren text"
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

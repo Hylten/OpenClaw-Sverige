@@ -367,3 +367,4 @@ Det är inte bara ett teknikskifte. Det är en omvandling av hela verksamheten.
 Vill du förstå hur autonoma arbetsflöden kan användas i just din organisation, boka gärna en diskret rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

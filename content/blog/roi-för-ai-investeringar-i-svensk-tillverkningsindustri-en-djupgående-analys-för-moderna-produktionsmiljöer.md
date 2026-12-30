@@ -281,3 +281,4 @@ Roials Alpha erbjuder den lokala, autonoma och långsiktiga lösningen som kräv
 För företag som vill förstå sin egen potential och skapa en konkret plan för AI-driven värdetillväxt går det att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

@@ -286,3 +286,4 @@ För företag som vill bygga framtidens digitala infrastruktur är OpenClaw en s
 Vill du veta hur lokal AI, datasäkerhet och autonoma arbetsflöden kan stärka din verksamhet är du välkommen att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

@@ -202,3 +202,4 @@ För konsultbolag som vill framtidssäkra sin verksamhet är detta ett av de mes
 Kontakta Roials Alpha för att boka rådgivning och se hur autonoma arbetsflöden kan implementeras i er organisation.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

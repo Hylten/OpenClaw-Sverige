@@ -162,3 +162,4 @@ I takt med att tekniken blir mer tillgänglig, och särskilt i takt med att AI�
 Genom att skapa en sammanhängande och självövervakande struktur kan företag säkerställa att varje ny medarbetare får en likvärdig introduktion, samtidigt som den administrativa bördan minskar. Automatiserade onboarding‑processer är därför inte enbart ett tekniskt stöd, utan en del av en större utveckling mot stabilare, mer transparenta och mer framtidssäkra arbetsformer.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

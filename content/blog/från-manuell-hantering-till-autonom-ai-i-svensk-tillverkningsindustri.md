@@ -249,3 +249,4 @@ Det är denna kombination av teknik och lokalt ansvar som gör att allt fler ind
 Om ditt företag vill förstå hur autonom AI kan skapa konkret lönsamhet och strukturell konkurrenskraft är du välkommen att boka rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

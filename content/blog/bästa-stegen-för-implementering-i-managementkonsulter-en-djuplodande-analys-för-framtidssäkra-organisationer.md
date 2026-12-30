@@ -257,3 +257,4 @@ Med Roials Alpha får konsultbolag en lokal och trygg partner som möjliggör sk
 För rådgivning eller stöd i implementeringsarbetet går det att boka en konsultation med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

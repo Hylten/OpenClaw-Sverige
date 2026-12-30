@@ -160,3 +160,4 @@ Den som arbetar systematiskt med att införa AI i lagerstyrning, transportoptime
 AI i svensk logistik är mindre ett teknikskifte och mer ett organisationsskifte. För mindre företag är detta en möjlighet att stärka sin konkurrenskraft genom att förenkla sina processer och skapa en mer motståndskraftig verksamhet i en tid av förändring.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

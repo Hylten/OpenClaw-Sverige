@@ -189,3 +189,4 @@ För många småföretag kan detta vara skillnaden mellan att vara reaktiv eller
 Tekniken ersätter inte den professionella bedömningen, men den stärker den. I en tid där datamängderna växer och de administrativa kraven ökar blir denna samverkan mellan människa och AI en central del av ett modernt och hållfast ekonomiarbete.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

@@ -253,3 +253,4 @@ Organisationer som tar steget till lokala och autonoma AI‑lösningar kommer at
 Vill du veta hur lokal AI kan implementeras i din organisation kan du boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

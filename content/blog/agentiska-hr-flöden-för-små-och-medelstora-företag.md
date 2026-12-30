@@ -227,3 +227,4 @@ Det centrala är att se tekniken som en strukturerande och avlastande funktion, 
 Det är denna kombination av mänsklig kompetens och avancerad digital styrning som formar nästa steg i HR‑utvecklingen. För mindre och medelstora svenska företag innebär detta en möjlighet att etablera en nivå av ordning, säkerhet och kvalitet som tidigare främst var förbehållen större organisationer. Agentiska arbetsflöden bidrar därmed till att höja den operativa stabiliteten, vilket i sin tur skapar mer utrymme för ett mer strategiskt, långsiktigt och hållbart HR‑arbete.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

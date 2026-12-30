@@ -183,3 +183,4 @@ Med tydliga arbetsflöden, kontinuerlig analys och stöd för operativa beslut k
 Denna utveckling sker stegvis men visar redan idag att automatiserad kundinsikt är på väg att bli en central del av hur svenska företag driver sin verksamhet på ett mer informerat och hållbart sätt.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

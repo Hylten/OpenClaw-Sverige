@@ -241,3 +241,4 @@ Automatiseringen är inte en ersättning för klinisk bedömning eller mänsklig
 Automatiserade arbetsflöden representerar därmed en realistisk och praktiskt tillämpbar väg framåt för svensk vård, där teknik och mänsklig kompetens samverkar för att skapa en mer robust och hållbar verksamhet.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

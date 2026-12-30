@@ -204,3 +204,4 @@ Genom att kombinera lokal kontroll, agentiska arbetsflöden och en framtidssäke
 För organisationer inom vård och medtech som vill ta nästa steg finns möjligheten att utforska potentialen i en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

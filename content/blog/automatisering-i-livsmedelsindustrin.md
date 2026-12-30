@@ -205,3 +205,4 @@ Med rätt implementation kan automatiseringen:
 Det viktigaste är att börja i liten skala, arbeta strukturerat och använda teknik som är anpassad för små och medelstora verksamheters behov. På så sätt kan automatisering bli ett naturligt och värdefullt inslag i den svenska livsmedelsindustrins utveckling.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

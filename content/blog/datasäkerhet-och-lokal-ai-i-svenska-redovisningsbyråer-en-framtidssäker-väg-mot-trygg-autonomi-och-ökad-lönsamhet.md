@@ -231,3 +231,4 @@ Roials Alpha erbjuder den plattform som gör detta möjligt.
 ## Diskret uppmaning För redovisningsbyråer som vill utvärdera hur lokal AI kan stärka deras datasäkerhet och skalbarhet går det att boka en rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

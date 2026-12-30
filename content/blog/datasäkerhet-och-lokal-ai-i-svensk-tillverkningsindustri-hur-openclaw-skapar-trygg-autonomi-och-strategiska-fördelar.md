@@ -295,3 +295,4 @@ Det är en affärsstrategisk förstärkning av företagets förmåga att fungera
 Vill ni veta hur lokal AI kan implementeras i er verksamhet är ni välkomna att boka en diskret rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

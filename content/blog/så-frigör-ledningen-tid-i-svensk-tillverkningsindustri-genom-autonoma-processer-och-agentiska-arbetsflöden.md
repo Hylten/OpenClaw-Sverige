@@ -242,3 +242,4 @@ Roials Alpha erbjuder en trygg, lokal och industriellt förankrad väg till denn
 Vill du veta hur mycket tid din ledningsgrupp kan frigöra genom autonoma arbetsflöden är du välkommen att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

@@ -254,3 +254,4 @@ Roials Alpha erbjuder ett av de mest genomtänkta och trygga sätten att göra d
 Om du vill utforska hur autonoma arbetsflöden kan förändra din verksamhet är du välkommen att boka en rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

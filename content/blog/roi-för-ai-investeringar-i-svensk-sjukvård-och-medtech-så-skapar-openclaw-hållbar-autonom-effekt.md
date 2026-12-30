@@ -326,3 +326,4 @@ Här är Roials Alpha en strategisk partner som kan leverera både kortsiktig op
 För organisationer som vill diskutera sina möjligheter och skapa en mätbar ROI‑plan finns möjlighet att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

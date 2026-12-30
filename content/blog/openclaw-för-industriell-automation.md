@@ -187,3 +187,4 @@ I en tid där produktionsmiljöer blir mer komplexa, och där kundkrav och konku
 Genom att kombinera skalbarhet, transparens, autonom funktion och ett stegvis införande kan plattformen ge små och medelstora svenska företag en robust och långsiktig väg mot en mer effektiv, hållbar och framtidssäkrad produktion.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

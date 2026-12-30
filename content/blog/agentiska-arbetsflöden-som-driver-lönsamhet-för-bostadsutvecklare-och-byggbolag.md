@@ -279,3 +279,4 @@ Med Roials Alpha som lokal partner får företag en trygg och kompetent aktör s
 För den som vill förstå hur agentiska arbetsflöden kan förbättra den egna organisationen finns möjlighet att boka en diskret rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

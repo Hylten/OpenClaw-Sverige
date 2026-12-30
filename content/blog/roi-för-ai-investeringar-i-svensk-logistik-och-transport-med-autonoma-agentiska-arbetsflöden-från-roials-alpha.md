@@ -336,3 +336,4 @@ Roials Alpha är den partner som erbjuder den lokala trygghet, tekniska stabilit
 Vill du utvärdera vad autonoma arbetsflöden kan innebära för ditt företag är du välkommen att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

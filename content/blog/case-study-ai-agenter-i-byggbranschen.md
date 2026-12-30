@@ -290,3 +290,4 @@ Byggbranschen automation handlar inte om att ersätta människor. Det handlar om
 OpenClaw projektledning AI visade att AI‑agenter inte är en vision. De är ett verktyg som redan idag kan skapa värde i svenska byggprojekt.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

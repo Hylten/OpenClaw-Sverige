@@ -62,3 +62,4 @@ Enligt vår bedömning räcker det med en agent som klarar fem återkommande upp
 En AI-agent skiljer sig från en chattbot genom att den handlar, inte bara svarar. Den bryter ner ditt uppdrag, anropar verktyg via API:er mot system du redan använder, loggar varje steg och fattar beslut utifrån dina regler. Loggningen gör den granskbar och förbättringsbar. För en svensk användare handlar värdet sällan om en jätteapp utan om fem återkommande vardagssysslor som försvinner ur kalendern.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

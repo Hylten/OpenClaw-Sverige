@@ -231,3 +231,4 @@ OpenClaw tillgängliggör det i praktiken.
 ## Boka rådgivning Kontakta Roials Alpha för en fördjupad genomgång av hur lokal AI och autonoma arbetsflöden kan implementeras i just er verksamhet.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

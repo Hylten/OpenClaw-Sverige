@@ -157,3 +157,4 @@ Det handlar inte om att ersätta människor utan om att skapa en mer uthållig o
 Denna utveckling bedöms fortsätta under lång tid och kommer sannolikt att bli en av de viktigaste faktorerna för svensk konkurrenskraft i framtidens globala ekonomi.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

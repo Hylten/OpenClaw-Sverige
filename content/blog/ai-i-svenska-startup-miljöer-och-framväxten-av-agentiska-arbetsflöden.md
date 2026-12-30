@@ -228,3 +228,4 @@ AI blir en del av den interna styrmodellen, med policies och kvalitetsramverk so
 Utvecklingen befinner sig fortfarande i en tidig fas, men den strukturella påverkan är omfattande. AI har gått från att vara ett experimentellt verktyg till att bli en integrerad del av det institutionella fundamentet för svenska innovationsföretag. Detta formar ett nytt landskap där teknik, processkvalitet och långsiktig styrning möts i en sammanhållen modell för modern automation.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

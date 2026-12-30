@@ -304,3 +304,4 @@ Den nordiska private equity‑branschen kommer att präglas av dem som vågar in
 Vill du förstå hur autonoma arbetsflöden konkret kan förändra din investeringsprocess är du välkommen att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

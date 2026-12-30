@@ -371,3 +371,4 @@ För advokatbyråer som vill ligga i framkant är det nu rätt läge att utvärd
 Vill du förstå hur din byrå kan maximera sin ROI med AI i praktiken, boka gärna en diskret och kostnadsfri rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

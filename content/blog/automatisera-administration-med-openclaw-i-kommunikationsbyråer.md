@@ -279,3 +279,4 @@ Den lokala svenska närvaron och de transparenta tekniska lösningarna gör plat
 För den som vill veta mer om hur autonom administration kan anpassas efter egna processer finns möjlighet att boka en rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

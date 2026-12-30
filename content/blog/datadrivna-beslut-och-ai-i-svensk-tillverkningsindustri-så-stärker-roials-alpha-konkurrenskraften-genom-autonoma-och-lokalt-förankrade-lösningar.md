@@ -263,3 +263,4 @@ Den som vill ta nästa steg i sin industriella utveckling behöver förstå hur 
 Vill du undersöka hur detta kan tillämpas i din organisation kan du boka en diskret rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

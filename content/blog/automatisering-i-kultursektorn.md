@@ -257,3 +257,4 @@ Tekniken förändrar inte kulturens kärna, men den förändrar förutsättninga
 Automatisering kan därmed bli ett av de viktigaste verktygen för att säkerställa kultursektorns vitalitet och hållbarhet i en allt mer komplex digital omvärld.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

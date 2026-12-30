@@ -254,3 +254,4 @@ För byråer som vill framtidssäkra sin arbetsmodell och samtidigt skydda sina 
 Kontakta gärna Roials Alpha för rådgivning om hur lokal AI kan stärka er verksamhet.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

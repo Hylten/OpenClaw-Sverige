@@ -162,3 +162,4 @@ För dig som inte är tekniskt lagd är det ofta enklast att se den som en ny ty
 Om du vill testa en AI-agent som är anpassad för svensk vardagspraktik kan du kontakta OpenClaw Sverige direkt via WhatsApp för ett enkelt samtal om vad du behöver.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

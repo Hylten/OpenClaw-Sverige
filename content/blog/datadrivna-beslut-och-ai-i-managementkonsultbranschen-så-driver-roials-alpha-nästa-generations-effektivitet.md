@@ -199,3 +199,4 @@ Det gör företaget till en trygg partner för företag som vill modernisera sin
 ## Diskret uppmaning Vill du veta hur datadrivna beslut och AI-baserade arbetsflöden kan stärka din organisation kan du boka en rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

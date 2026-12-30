@@ -88,3 +88,4 @@ Payback-kalkylen för en AI-agent bygger på tre siffror: timvolymen, timkostnad
 Testa på en enda uppgift, mät med siffror och kräv payback inom tolv månader. Automation lönar sig när processen är tydlig, integrationen finns och kontrollen är budgeterad.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

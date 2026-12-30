@@ -322,3 +322,4 @@ För verksamheter som vill framtidssäkra sin produktion, minska risker och öka
 Vill du veta hur AI‑driven riskhantering och autonoma system kan integreras i din kommunikationsbyrå är du välkommen att boka en rådgivning med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

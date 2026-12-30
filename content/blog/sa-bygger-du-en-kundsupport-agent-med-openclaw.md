@@ -114,3 +114,4 @@ Lägg till ett penetrationstest av kunskapsbasen. Försök själv få agenten at
 En kundsupport-agent med OpenClaw byggs i sju steg: samla dokumentation, konfigurera agenten, koppla vektordatabas, sätt eskaleringsregel, testa mot verkliga frågor, öppna kanaler, sätt upp loggning. Kostnaden för 2 000 konversationer per månad ligger enligt vår bedömning på 7 500 till 17 000 SEK i månaden, mot 60 000 till 90 000 SEK för motsvarande mänsklig personal. GDPR-risker är konkreta: dataprocessoravtal, överföringsprövning för tredjeland, rätt till radering ur vektordatabas och dataminimering. ROI-räkneexemplet visar payback på 1 till 3 månader för en typisk svensk SME. Börja med en chattwidget, granska svaren manuellt den första månaden och bygg ut först när grunden fungerar.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

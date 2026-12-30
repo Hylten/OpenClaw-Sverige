@@ -200,3 +200,4 @@ För små och medelstora företag i Sverige innebär detta en möjlighet att ska
 Automatiseringen gör arbetsmiljöuppföljningen till en integrerad del av verksamheten och skapar bättre förutsättningar för både medarbetare och ledning att tillsammans utveckla en trygg och hållbar arbetsplats.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

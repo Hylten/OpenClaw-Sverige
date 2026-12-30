@@ -197,3 +197,4 @@ För byråer som vill modernisera sin verksamhet utan att offra kontroll, integr
 För rådgivning och genomlysning av hur automation kan implementeras i din byrå går det bra att boka ett samtal med Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

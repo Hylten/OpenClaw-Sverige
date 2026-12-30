@@ -204,3 +204,4 @@ I en tid där industriell konkurrenskraft snabbt omdefinieras kan rätt AI‑par
 För företag som vill stärka sin motståndskraft och framtidssäkra sin produktion finns möjlighet att boka rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

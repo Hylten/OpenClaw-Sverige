@@ -274,3 +274,4 @@ Roials Alpha erbjuder en trygg och lokalt anpassad väg in i industriell autonom
 För företag som vill ta nästa steg i utvecklingen finns möjlighet att boka en rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

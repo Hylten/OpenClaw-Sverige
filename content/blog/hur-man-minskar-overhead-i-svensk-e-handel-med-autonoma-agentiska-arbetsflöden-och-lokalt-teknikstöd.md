@@ -313,3 +313,4 @@ Roials Alpha erbjuder en lokal, trygg och helt autonom lösning som förenar tek
 För den som vill se hur autonoma arbetsflöden konkret kan minska overhead i den egna verksamheten går det att boka en diskret rådgivning via Roials Alpha.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

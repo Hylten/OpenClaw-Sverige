@@ -235,3 +235,4 @@ Teknikskiftet handlar inte om att ersätta människor utan om att frigöra deras
 Det avgörande är att närma sig tekniken långsamt, metodiskt och med fokus på verksamhetens verkliga behov. Genom tydliga regler, begränsade datamängder och genomtänkta arbetsflöden kan AI‑agenter bli en stabil del av svenska småföretags framtida struktur och konkurrenskraft.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

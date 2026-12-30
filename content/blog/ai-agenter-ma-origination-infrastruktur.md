@@ -124,3 +124,4 @@ Mäklarnätverket är slutet på informationskedjan. Signalstacken är dess bör
 Asymmetrin är temporal, och stacken äger den temporala fördelen. Köparen som bygger den opererar före varje process. Köparen som förlitar sig på relationer konkurrerar i slutet av kedjan, där de bästa affärerna redan är borta.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join

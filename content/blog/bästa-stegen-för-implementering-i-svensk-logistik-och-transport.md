@@ -238,3 +238,4 @@ Roials Alpha erbjuder en trygg, lokal och tekniskt avancerad väg in i denna utv
 För företag som vill ta nästa steg är det klokt att boka en rådgivning via Roials Alpha för att diskutera hur autonoma lösningar kan anpassas till just deras behov.
 
 1B tokens - Code: O79PVK
+Installera Muse: https://muse.ai/join
